@@ -7,7 +7,7 @@ window.TLT12_EXERCISES.su = [
   {
     id: 'su-1',
     type: 'mcq',
-    topic: 'Cách mạng tháng Tám năm 1945',
+    topic: 'Đ.cương cuối kì 1',
     question: 'Hội nghị toàn quốc của Đảng Cộng sản Đông Dương họp từ ngày 14 đến 15-8-1945 ở đâu?',
     options: ['Pác Bó (Cao Bằng).', 'Tân Trào (Tuyên Quang).', 'Bắc Sơn (Võ Nhai).', 'Phay Khắt (Cao Bằng).'],
     answer: 1,
@@ -16,7 +16,7 @@ window.TLT12_EXERCISES.su = [
   {
     id: 'su-2',
     type: 'mcq',
-    topic: 'Trật tự thế giới sau Chiến tranh thế giới thứ hai',
+    topic: 'Đ.cương cuối kì 1',
     question: 'Nội dung gây nhiều tranh cãi nhất giữa ba cường quốc Liên Xô, Mỹ, Anh tại Hội nghị Ianta là gì?',
     options: [
       'Nhanh chóng tiêu diệt tận gốc chủ nghĩa phát xít Đức và chủ nghĩa quân phiệt Nhật.',
@@ -30,7 +30,7 @@ window.TLT12_EXERCISES.su = [
   {
     id: 'su-3',
     type: 'mcq',
-    topic: 'ASEAN',
+    topic: 'Đ.cương cuối kì 1',
     question: 'Nội dung nào dưới đây giải thích không đúng về lí do mở rộng thành viên của tổ chức ASEAN từ đầu những năm 90 của thế kỉ XX?',
     options: [
       'Quan hệ giữa ba nước Đông Dương và ASEAN được cải thiện tích cực.',
@@ -44,7 +44,7 @@ window.TLT12_EXERCISES.su = [
   {
     id: 'su-4',
     type: 'mcq',
-    topic: 'ASEAN',
+    topic: 'Đ.cương cuối kì 1',
     question: 'Năm 2015, ASEAN đã ra tuyên bố thành lập tổ chức nào?',
     options: [
       'Diễn đàn khu vực ASEAN (ARF).',
@@ -58,7 +58,7 @@ window.TLT12_EXERCISES.su = [
   {
     id: 'su-5',
     type: 'mcq',
-    topic: 'Kháng chiến chống Mỹ, cứu nước (1954–1975)',
+    topic: 'Đ.cương cuối kì 1',
     question: 'Chiến thắng nào dưới đây khẳng định quân dân miền Nam Việt Nam có khả năng đánh thắng chiến lược “Chiến tranh đặc biệt” (1961–1965) của Mỹ?',
     options: ['An Lão (Bình Định).', 'Ba Gia (Quảng Ngãi).', 'Bình Giã (Bà Rịa).', 'Ấp Bắc (Mĩ Tho).'],
     answer: 3,
