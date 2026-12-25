@@ -1,21 +1,21 @@
 /**
  * Bài tập môn TOÁN (TLT12)
- * Hỗ trợ 3 dạng câu hỏi chuẩn THPTQG:
- *  - type: 'mcq'   (4 lựa chọn A, B, C, D) -> answer: 0 | 1 | 2 | 3 (hoặc 'A'..'D')
- *  - type: 'tf'    (Đúng / Sai 4 ý a, b, c, d) -> statements: [{ text, answer: true|false }]
- *  - type: 'short' (Trả lời ngắn) -> answer: '2.5' (hỗ trợ cả dấu . và ,)
  *
- * Ví dụ:
- * window.TLT12_EXERCISES.toan = [
- *   {
- *     id: 'toan-1',
- *     type: 'mcq',
- *     topic: 'Hàm số',
- *     question: 'Đạo hàm của $y = x^3$ là:',
- *     options: ['$x^2$', '$3x^2$', '$3x$', '$x^4/4$'],
- *     answer: 1,
- *     explanation: 'Áp dụng $(x^n)\' = n x^{n-1}$.',
- *   },
- * ];
+ * Mỗi chủ đề là một ngăn chứa riêng: đặt tên ngăn bằng thuộc tính topic.
+ * Các câu hỏi cùng topic sẽ tự được gom vào cùng một chủ đề trong giao diện.
+ * Không tạo object lồng nhau; hệ thống đọc danh sách câu hỏi dạng mảng.
+ *
+ * Ví dụ thêm câu hỏi:
+ * {
+ *   id: 'toan-chuong1-1',
+ *   type: 'mcq', // 'mcq' | 'tf' | 'short'
+ *   topic: 'Chương 1 — Tên chủ đề',
+ *   question: 'Nội dung câu hỏi...',
+ *   options: ['A', 'B', 'C', 'D'],
+ *   answer: 0,
+ * }
  */
-window.TLT12_EXERCISES.toan = [];
+window.TLT12_EXERCISES.toan = [
+  // Ngăn chứa chủ đề 1: thêm câu hỏi với topic: 'Tên chủ đề'
+  // Ngăn chứa chủ đề 2: thêm câu hỏi với topic: 'Tên chủ đề'
+];
