@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Tài liệu học tập TLT12 — Luyện bài tập (4 lựa chọn, Đúng/Sai, Trả lời ngắn) và tra cứu công thức 6 môn Toán, Lí, Sử, Sinh, KTPL, Địa lí." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <title>Tài liệu học tập TLT12</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX (optional online math rendering; degrades gracefully offline) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved or preferred theme before paint to prevent flash
+    (function () {
+      try {
+        var saved = localStorage.getItem('tlt12-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Bỏ qua đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="brand" id="btn-home" aria-label="Về trang chủ TLT12">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+            <path d="M9 7h6" />
+            <path d="M9 11h4" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">TLT12</span>
+          <span class="brand-sub">Tài liệu học tập</span>
+        </span>
+      </button>
+
+      <nav class="header-nav" aria-label="Chuyển nhanh chế độ">
+        <button type="button" class="nav-pill" data-nav="baitap">Bài tập</button>
+        <button type="button" class="nav-pill" data-nav="congthuc">Công thức</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btn-theme" aria-label="Chuyển giao diện sáng hoặc tối" title="Đổi giao diện sáng/tối">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-content" tabindex="-1">
+    <!-- Dynamic view container rendered by app.js -->
+    <div id="app" class="container"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Tài liệu học tập TLT12 — Hỗ trợ PC &amp; Điện thoại</span>
+      <span class="footer-note">Tiến độ được lưu tự động trên thiết bị của bạn</span>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Central registry + subject data files (works both offline file:// and GitHub Pages) -->
+  <script src="data/subjects.js"></script>
+
+  <!-- Bài tập từng môn (bạn dán code bài tập vào các file này sau) -->
+  <script src="data/bai-tap/toan.js"></script>
+  <script src="data/bai-tap/li.js"></script>
+  <script src="data/bai-tap/su.js"></script>
+  <script src="data/bai-tap/sinh.js"></script>
+  <script src="data/bai-tap/ktpl.js"></script>
+  <script src="data/bai-tap/diali.js"></script>
+
+  <!-- Công thức từng môn (bạn dán code công thức vào các file này sau) -->
+  <script src="data/cong-thuc/toan.js"></script>
+  <script src="data/cong-thuc/li.js"></script>
+  <script src="data/cong-thuc/su.js"></script>
+  <script src="data/cong-thuc/sinh.js"></script>
+  <script src="data/cong-thuc/ktpl.js"></script>
+  <script src="data/cong-thuc/diali.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
