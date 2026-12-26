@@ -241,13 +241,13 @@ window.TLT12_EXERCISES.diali = [
   },
   {
     id: 'diali-b1-short-2', type: 'short', topic: 'Đề 1 (Bài 1–3)',
-    question: 'Giả sử một tàu biển đang ngoài khơi, có vị trí cách đường cơ sở 35 hải lí, vậy con tàu đó cách ranh giới ngoài của vùng đặc quyền kinh tế theo đường chim bay là bao nhiêu km? (Làm tròn kết quả đến hàng đơn vị của km).',
+    question: 'một tàu biển cách đường cơ sở 35 hải lí, vậy con tàu đó cách ranh giới ngoài của vùng đặc quyền kinh tế theo đường chim bay là bao nhiêu km? (Làm tròn kết quả đến hàng đơn vị của km).',
     answer: '306',
     explanation: '(Bài 1) Khoảng cách theo hải lí: 200 − 35 = 165 hải lí. Đổi ra km: 165 × 1,852 = 305,58 ≈ 306 km.'
   },
   {
     id: 'diali-b1-short-3', type: 'short', topic: 'Đề 1 (Bài 1–3)',
-    question: 'Một máy bay khởi hành, cất cánh từ TP. Hồ Chí Minh (Việt Nam) lúc 5 giờ sáng ngày 06/4/2014, đến Béc-lin (Đức) lúc 5 giờ sáng ngày 06/4/2014. Như vậy máy bay đã bay mất mấy giờ? Biết tại TP. Hồ Chí Minh (Việt Nam) là múi giờ số 7, Béc-lin (Đức) là múi giờ số 1 (làm tròn kết quả đến hàng đơn vị của giờ).',
+    question: 'Một máy bay khởi hành, cất cánh từ TP. Hồ Chí Minh (múi 7) lúc 5 giờ sáng, đến Béc-lin (múi 1) lúc 10 giờ sáng. Như vậy máy bay đã bay mất mấy giờ? Biết tại Việt Nam sớm hơn đức 6h, Béc-lin (Đức) là múi giờ số 1 (làm tròn kết quả đến hàng đơn vị của giờ).',
     answer: '11',
     explanation: '(Bài 1) Việt Nam sớm hơn Đức: 7 − 1 = 6 giờ. Theo gợi ý đáp án đề gốc (đến Đức lúc 10 giờ sáng): giờ Việt Nam là 10 + 6 = 16 giờ → thời gian bay = 16 − 5 = 11 giờ.'
   },
@@ -259,7 +259,7 @@ window.TLT12_EXERCISES.diali = [
   },
   {
     id: 'diali-b1-short-5', type: 'short', topic: 'Đề 1 (Bài 1–3)',
-    question: 'Một bản đồ có tỉ lệ 1: 2 000 000, khoảng cách giữa 2 điểm A và B trên bản đồ là 1,5 cm. Tính khoảng cách thực tế giữa 2 điểm (làm tròn kết quả đến hàng đơn vị của km).',
+    question: 'Một bản đồ có tỉ lệ 2 000 000cm, khoảng cách giữa 2 điểm A và B trên bản đồ là 1,5 cm. Tính khoảng cách thực tế (làm tròn kết quả đến hàng đơn vị của km).',
     answer: '30',
     explanation: '(Bài 1) 1 cm trên bản đồ ứng với 2 000 000 cm = 20 km thực tế. Khoảng cách thực tế = 1,5 × 20 = 30 km.'
   },
