@@ -1028,11 +1028,12 @@ code {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px 10px;
 }
 
 .select-box {
   min-height: 40px;
+  max-width: 100%;
   padding: 6px 12px;
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--border);
@@ -1040,6 +1041,66 @@ code {
   color: var(--text);
   font-size: 0.86rem;
   font-weight: 600;
+}
+
+.shuffle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease), color 0.15s var(--ease);
+}
+
+.shuffle-btn svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.shuffle-btn:hover:not(:disabled) {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+
+.shuffle-btn.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--on-primary);
+}
+
+.shuffle-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 639px) {
+  .quiz-controls {
+    width: 100%;
+  }
+
+  .quiz-controls .select-box {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .quiz-controls .shuffle-btn {
+    flex: 0 0 auto;
+  }
+
+  .quiz-controls .segmented {
+    margin-left: auto;
+  }
 }
 
 .segmented {

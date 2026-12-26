@@ -1,0 +1,8 @@
+{
+  "name": "Tài liệu học tập TLT12",
+  "description": "Tài liệu học tập TLT12 — Luyện bài tập (4 lựa chọn, Đúng/Sai, Trả lời ngắn) và tra cứu công thức 6 môn Toán, Lí, Sử, Sinh, KTPL, Địa lí.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

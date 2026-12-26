@@ -90,6 +90,7 @@
     x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
     copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>',
     rotate: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
+    shuffle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg>',
     chevronDown: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>',
     math: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>',
     physics: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.5"/><path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"/><path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"/></svg>',
@@ -111,6 +112,7 @@
     quizTypeFilter: 'all', // all | mcq | tf | short
     quizTopicFilter: 'all',
     quizMode: 'practice', // practice | exam
+    questionsShuffled: false,
     questions: [],
     currentIndex: 0,
     answers: {}, // qId -> number | {0:bool,1:bool,...} | string
@@ -295,18 +297,61 @@
     return getRealFormulas(state.subjectId);
   }
 
-  function rebuildQuizQuestions() {
+  function shuffleArray(list) {
+    var arr = list.slice();
+    for (var i = arr.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = arr[i];
+      arr[i] = arr[j];
+      arr[j] = tmp;
+    }
+    if (arr.length > 1) {
+      var unchanged = arr.every(function (item, idx) { return item === list[idx]; });
+      if (unchanged) {
+        var first = arr[0];
+        arr[0] = arr[1];
+        arr[1] = first;
+      }
+    }
+    return arr;
+  }
+
+  function getFilteredQuizPool() {
     var pool = getActiveExercisesPool();
-    state.questions = pool.filter(function (q) {
+    return pool.filter(function (q) {
       if (state.quizTypeFilter !== 'all' && q.type !== state.quizTypeFilter) return false;
       if (state.quizTopicFilter !== 'all' && (q.topic || 'Chung') !== state.quizTopicFilter) return false;
       return true;
     });
+  }
+
+  function rebuildQuizQuestions() {
+    var filtered = getFilteredQuizPool();
+    // Only reorder questions; never modify options (A/B/C/D) or statements
+    state.questions = state.questionsShuffled ? shuffleArray(filtered) : filtered;
     state.currentIndex = 0;
     state.answers = {};
     state.checked = {};
     state.submitted = false;
     state.reviewOnlyWrong = false;
+  }
+
+  function toggleShuffleQuestions() {
+    if (state.questionsShuffled) {
+      state.questions = getFilteredQuizPool();
+      state.questionsShuffled = false;
+      state.currentIndex = 0;
+      showToast('Đã tắt trộn câu hỏi.');
+      render();
+      return;
+    }
+    if (state.questions.length <= 1) return;
+    // Shuffle question list only, preserving A/B/C/D options and existing answers (keyed by q.id)
+    state.questions = shuffleArray(state.questions);
+    state.questionsShuffled = true;
+    state.currentIndex = 0;
+    showToast('Đã bật trộn câu hỏi (giữ nguyên đáp án ABCD).');
+    render();
   }
 
   /* ------------------------------------------------------------------------
@@ -334,6 +379,7 @@
         state.subjectId = parts[1];
         state.quizTypeFilter = 'all';
         state.quizTopicFilter = 'all';
+        state.questionsShuffled = false;
         rebuildQuizQuestions();
       } else {
         state.view = 'baitap';
@@ -782,12 +828,20 @@
       ? '<button type="button" class="btn btn-accent" id="btn-check-q">Kiểm tra đáp án</button>'
       : '';
 
+    var shuffleControlsHtml =
+      '<button type="button" class="shuffle-btn' + (state.questionsShuffled ? ' is-active' : '') + '" id="btn-shuffle-questions"' +
+      ' aria-pressed="' + (state.questionsShuffled ? 'true' : 'false') + '"' +
+      (filtered.length <= 1 && !state.questionsShuffled ? ' disabled' : '') +
+      ' title="Bật/tắt đổi vị trí câu hỏi (giữ nguyên đáp án A, B, C, D)" aria-label="Bật hoặc tắt trộn câu hỏi, giữ nguyên đáp án A B C D">' +
+      ICONS.shuffle + '<span>' + (state.questionsShuffled ? 'Trộn câu: Bật' : 'Trộn câu: Tắt') + '</span></button>';
+
     appEl.innerHTML =
       '<section class="view-enter ' + subject.colorClass + '">' +
       '  <div class="view-top">' +
       '    <button type="button" class="back-btn" data-go="#/bai-tap">' + ICONS.arrowLeft + '<span>Chọn môn</span></button>' +
       '    <div class="quiz-controls">' +
       topicSelect +
+      shuffleControlsHtml +
       '      <div class="segmented" role="group" aria-label="Chế độ làm bài">' +
       '        <button type="button" class="' + (state.quizMode === 'practice' ? 'is-active' : '') + '" data-qmode="practice">Luyện tập</button>' +
       '        <button type="button" class="' + (state.quizMode === 'exam' ? 'is-active' : '') + '" data-qmode="exam">Làm đề</button>' +
@@ -1045,6 +1099,7 @@
       state.demoMode = true;
       state.quizTypeFilter = 'all';
       state.quizTopicFilter = 'all';
+      state.questionsShuffled = false;
       rebuildQuizQuestions();
       render();
       return;
@@ -1059,6 +1114,7 @@
     }
     if (e.target.closest('#btn-exit-demo')) {
       state.demoMode = false;
+      state.questionsShuffled = false;
       if (state.view === 'quiz') rebuildQuizQuestions();
       render();
       return;
@@ -1077,6 +1133,10 @@
       state.quizMode = qModeBtn.getAttribute('data-qmode');
       state.checked = {};
       render();
+      return;
+    }
+    if (e.target.closest('#btn-shuffle-questions')) {
+      toggleShuffleQuestions();
       return;
     }
     if (e.target.closest('#btn-reset-filter')) {
