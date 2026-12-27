@@ -1,10 +1,14 @@
 /**
  * Bài tập môn ĐỊA LÍ (TLT12)
- * Chuyển từ file "ĐỀ CƯƠNG 12 NĂM 2027" — Bài 1 đến Bài 9 (286 câu)
- * Chia thành 3 đề (mỗi đề 3 bài):
+ * Chuyển từ file "ĐỀ CƯƠNG 12 NĂM 2027" — Bài 1 đến Bài 15 (461 câu)
+ * Chia thành 5 đề (mỗi đề 3 bài):
  *   - 'Đề 1 (Bài 1–3)': 114 câu (85 MCQ, 16 Đúng/Sai, 13 Trả lời ngắn)
  *   - 'Đề 2 (Bài 4–6)': 83 câu (57 MCQ, 13 Đúng/Sai, 13 Trả lời ngắn)
  *   - 'Đề 3 (Bài 7–9)': 89 câu (65 MCQ, 12 Đúng/Sai, 12 Trả lời ngắn)
+ *   - 'Đề 4 (Bài 10–12)': 89 câu (64 MCQ, 14 Đúng/Sai, 11 Trả lời ngắn)
+ *     (Lưu ý: Bài 10 câu 10 trong PDF chỉ in phương án A nên lược bỏ)
+ *   - 'Đề 5 (Bài 13–15)': 86 câu (62 MCQ, 13 Đúng/Sai, 11 Trả lời ngắn)
+ *     (Lưu ý: Bài 13 PDF đánh số nhảy 17→28; Bài 14 PDF thiếu câu 5)
  */
 window.TLT12_EXERCISES.diali = [
   // =========================================================================
@@ -2181,5 +2185,1348 @@ window.TLT12_EXERCISES.diali = [
     question: 'Diện tích cây cao su ở vùng Đông Nam Bộ năm 2010 là 441,4 nghìn ha, năm 2021 là 547,6 nghìn ha. Vậy tốc độ tăng trưởng diện tích cây cao su của vùng Đông Nam Bộ năm 2021 so với năm 2010 là bao nhiêu phần trăm? (làm tròn kết quả đến hàng đơn vị của %).',
     answer: '24',
     explanation: '(Bài 9) Mức tăng = [(547,6 / 441,4) − 1] × 100% ≈ 24,06% ≈ 24%.'
+  },
+
+  // =========================================================================
+  // ĐỀ 4 (BÀI 10–12): TỔ CHỨC LÃNH THỔ NÔNG NGHIỆP, CƠ CẤU & MỘT SỐ NGÀNH CN
+  // =========================================================================
+
+  // --- BÀI 10: TỔ CHỨC LÃNH THỔ NÔNG NGHIỆP (14 MCQ, 4 TF, 3 SHORT) ---
+  {
+    id: 'diali-b10-mcq-1', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Hình thức tổ chức lãnh thổ nông nghiệp nào sau đây là kết quả tất yếu của kinh tế hộ gia đình gắn với sản xuất hàng hoá?',
+    options: ['Nông trường quốc doanh.', 'Hợp tác xã nông nghiệp.', 'Trang trại nông nghiệp.', 'Vùng nông nghiệp.'],
+    answer: 2,
+    explanation: '(Bài 10) Trang trại phát triển gắn liền với nền kinh tế sản xuất hàng hoá từ kinh tế hộ gia đình.'
+  },
+  {
+    id: 'diali-b10-mcq-2', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Trang trại ở nước ta phân thành những nhóm nào?',
+    options: ['Trang trại nông nghiệp chuyên canh, trang trại chăn nuôi.', 'Trang trại nông nghiệp chuyên ngành, trang trại tổng hợp.', 'Trang trại nông nghiệp trồng trọt, trang trại chăn nuôi.', 'Trang trại nông nghiệp nuôi trồng, trang trại lâm nghiệp.'],
+    answer: 1,
+    explanation: '(Bài 10) Trang trại ở nước ta được phân thành hai nhóm: trang trại nông nghiệp chuyên ngành và trang trại nông nghiệp tổng hợp.'
+  },
+  {
+    id: 'diali-b10-mcq-3', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Phát biểu nào sau đây đúng với đặc điểm, mục đích của hình thức trang trại trong nông nghiệp?',
+    options: ['Không thuê mướn lao động.', 'Mục đích sản xuất hàng hóa.', 'Quy mô sản xuất còn nhỏ lẻ.', 'Mục đích tự cung tự cấp.'],
+    answer: 1,
+    explanation: '(Bài 10) Trang trại hoạt động tự chủ để sản xuất ra các loại sản phẩm hàng hoá phù hợp với yêu cầu thị trường.'
+  },
+  {
+    id: 'diali-b10-mcq-4', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Trong giai đoạn hiện nay, vùng nào có nhiều trang trại nhất cả nước là',
+    options: ['Đồng bằng sông Cửu Long.', 'Đông Nam Bộ.', 'Đồng bằng sông Hồng.', 'Duyên hải miền Trung.'],
+    answer: 2,
+    explanation: '(Bài 10) Theo đáp án đề gốc: C (Đồng bằng sông Hồng là vùng có số lượng trang trại lớn nhất cả nước, nổi bật là trang trại chăn nuôi).'
+  },
+  {
+    id: 'diali-b10-mcq-5', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Hạn chế hiện nay của kinh tế trang trại là',
+    options: ['phát triển mang tính tự phát, không có quy hoạch.', 'ít thu hút vốn đầu tư, chưa áp dụng nhiều công nghệ.', 'nguồn lực còn hạn chế, hiệu quả kinh tế chưa cao.', 'nhân công còn hạn chế, chưa có quy hoạch bài bản.'],
+    answer: 0,
+    explanation: '(Bài 10) Theo đáp án đề gốc: A (kinh tế trang trại ở một số nơi còn phát triển tự phát, thiếu quy hoạch đồng bộ).'
+  },
+  {
+    id: 'diali-b10-mcq-6', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Hiện nay việc xây dựng các vùng chuyên canh còn gặp khó khăn nào?',
+    options: ['Quy hoạch sản xuất lỏng lẻo, cơ sở hạ tầng thiếu đồng bộ.', 'Sản xuất còn nhỏ lẻ manh mún, vốn đầu tư còn hạn chế.', 'Thiếu nhân lực chất lượng, ứng dụng kĩ thuật vẫn chưa cao.', 'Kĩ thuật sản xuất còn hạn chế, thiếu chính sách quan tâm.'],
+    answer: 3,
+    explanation: '(Bài 10) Theo đáp án bảng đề gốc: D.'
+  },
+  {
+    id: 'diali-b10-mcq-7', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Quyết định 391/QĐ-TTg về khu nông nghiệp công nghệ cao được ban hành vào năm nào?',
+    options: ['2000', '2004', '2010', '2015'],
+    answer: 0,
+    explanation: '(Bài 10) Theo bảng đáp án PDF: A (2000). Lưu ý: câu 13 cùng bài ghi năm 2004.'
+  },
+  {
+    id: 'diali-b10-mcq-8', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Lĩnh vực nào không được đề cập trong các khu nông nghiệp công nghệ cao?',
+    options: ['Trồng trọt.', 'Chăn nuôi.', 'Thủy sản.', 'Chế biến thực phẩm.'],
+    answer: 3,
+    explanation: '(Bài 10) Theo đáp án bảng đề gốc: D (Chế biến thực phẩm).'
+  },
+  {
+    id: 'diali-b10-mcq-9', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Các khu nông nghiệp công nghệ cao phân bố chủ yếu ở đâu?',
+    options: ['Bắc Trung Bộ.', 'Nam Trung Bộ.', 'Đông Nam Bộ.', 'Trung du và miền núi Bắc Bộ.'],
+    answer: 2,
+    explanation: '(Bài 10) Theo đáp án đề gốc: C (Đông Nam Bộ, nơi có hạ tầng phát triển và thu hút đầu tư mạnh).'
+  },
+  {
+    id: 'diali-b10-mcq-11', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Khu nông nghiệp công nghệ cao ở Đà Lạt (Lâm Đồng) nổi tiếng về lĩnh vực sản xuất nào?',
+    options: ['Lúa gạo công nghệ cao.', 'Rau và hoa công nghệ cao.', 'Thủy sản công nghệ cao.', 'Chăn nuôi gia súc tập trung.'],
+    answer: 1,
+    explanation: '(Bài 10) Khu nông nghiệp công nghệ cao Lâm Đồng nổi tiếng về sản xuất rau, hoa chất lượng cao.'
+  },
+  {
+    id: 'diali-b10-mcq-12', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Đâu là thách thức lớn nhất khi phát triển các khu nông nghiệp công nghệ cao ở Việt Nam?',
+    options: ['Thiếu lao động phổ thông.', 'Vốn đầu tư và công nghệ.', 'Thiếu sự hỗ trợ từ Chính phủ.', 'Nhu cầu thị trường còn thấp.'],
+    answer: 1,
+    explanation: '(Bài 10) Phát triển khu nông nghiệp công nghệ cao đòi hỏi nguồn vốn đầu tư rất lớn và trình độ công nghệ hiện đại.'
+  },
+  {
+    id: 'diali-b10-mcq-13', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Quyết định số 391/QĐ-TTg (2004) của Chính phủ liên quan đến nội dung nào sau đây?',
+    options: ['Quy hoạch các vùng chuyên canh cây trồng.', 'Thành lập trung tâm nghiên cứu nông nghiệp.', 'Phát triển khu nông nghiệp công nghệ cao.', 'Xuất khẩu nông sản sang thị trường châu Âu.'],
+    answer: 2,
+    explanation: '(Bài 10) Quyết định số 391/QĐ-TTg liên quan đến phát triển khu nông nghiệp công nghệ cao.'
+  },
+  {
+    id: 'diali-b10-mcq-14', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Các khu nông nghiệp công nghệ cao ở Việt Nam chủ yếu tập trung vào những lĩnh vực nào?',
+    options: ['Cây công nghiệp, thủy sản ứng dụng công nghệ.', 'Trồng trọt, chăn nuôi, thủy sản ứng dụng công nghệ.', 'Lương thực, bông và động vật quý hiếm.', 'Nhiên liệu sinh học và chế biến nông sản.'],
+    answer: 1,
+    explanation: '(Bài 10) Theo danh mục các khu NNCNC ở Việt Nam, các lĩnh vực chủ yếu gồm trồng trọt, chăn nuôi và thủy sản ứng dụng công nghệ cao.'
+  },
+  {
+    id: 'diali-b10-mcq-15', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Nhận định nào sau đây đúng với sự phân bố của các khu nông nghiệp công nghệ cao ở Việt Nam?',
+    options: ['Phân bố đều giữa các vùng, ưu tiên miền núi và hải đảo.', 'Tập trung chủ yếu ở các vùng ven biển phục vụ xuất khẩu.', 'Chủ yếu ở vùng đồng bằng, nơi có điều kiện về cơ sở hạ tầng.', 'Tập trung ở các tỉnh miền núi để khai thác tiềm năng đất đai.'],
+    answer: 2,
+    explanation: '(Bài 10) Các khu nông nghiệp công nghệ cao phân bố chủ yếu ở vùng đồng bằng, nơi có cơ sở hạ tầng thuận lợi.'
+  },
+  // Bài 10 — Phần II: Đúng / Sai (4 câu)
+  {
+    id: 'diali-b10-tf-1', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Trang trại ở nước ta bắt đầu phát triển gắn liền với nền kinh tế sản xuất hàng hoá. Đến năm 2024, cả nước có 26 111 trang trại. Cùng với xu hướng chuyển dịch của ngành nông nghiệp, số lượng và cơ cấu trang trại theo lĩnh vực hoạt động cũng có sự thay đổi."',
+    statements: [
+      { text: 'Hiện nay, ở nước ta có nhiều loại trang trại khác nhau, chiếm tỉ lệ cao nhất là các trang trại chăn nuôi.', answer: true },
+      { text: 'Phát triển các trang trại góp phần tận dụng tài nguyên, bảo vệ môi trường và có hiệu quả kinh tế cao.', answer: true },
+      { text: 'Các trang trại mang lại ý nghĩa lớn cho các vùng nông thôn là giải quyết phần lớn việc làm cho lao động.', answer: false },
+      { text: 'Đẩy mạnh phát triển mô hình trang trại giúp các địa phương quy hoạch, hình thành vùng chuyên canh cây trồng, vật nuôi.', answer: true }
+    ],
+    explanation: '(Bài 10) a) Đúng (năm 2021 trang trại chăn nuôi chiếm 54,6%). b) Đúng. c) Sai (lao động chủ yếu là chủ trang trại và thành viên gia đình). d) Đúng.'
+  },
+  {
+    id: 'diali-b10-tf-2', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Hiện nay, trên địa bàn huyện Gia Lâm đã hình thành một số chuỗi liên kết sản xuất có hiệu quả như chuỗi sản xuất, tiêu thụ rau, củ, hoa, quả tại Hợp tác xã dịch vụ tổng hợp Văn Đức, Hợp tác xã rau sạch Chử Tâm, Hợp tác xã rau Tùng Anh..." (Nguồn: kinhtedothi.vn)',
+    statements: [
+      { text: 'Hợp tác xã không phải là một hình thức tổ chức lãnh thổ nông nghiệp.', answer: false },
+      { text: 'Điều này thể hiện mức độ chuyên môn hóa sâu về sản phẩm.', answer: true },
+      { text: 'Chuỗi liên kết sản xuất tạo ra nguồn nguyên liệu tập trung để phát triển công nghiệp chế biến.', answer: true },
+      { text: 'Hoạt động của các hợp tác xã tạo điều kiện chuyên môn hoá lao động.', answer: true }
+    ],
+    explanation: '(Bài 10) a) Sai (hợp tác xã là một hình thức tổ chức sản xuất/lãnh thổ nông nghiệp). b, c, d đúng.'
+  },
+  {
+    id: 'diali-b10-tf-3', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Tại Đồng bằng sông Cửu Long, mô hình trang trại thông minh đang phát triển mạnh mẽ. Trang trại thông minh là một ví dụ xuất sắc về sự hội tụ giữa nông nghiệp và công nghệ. Tại đây, nông dân áp dụng các giải pháp hiện đại như Internet of Things (IoT), máy móc tự động và trí tuệ nhân tạo (AI) để tối ưu hóa sản xuất."',
+    statements: [
+      { text: 'Các trang trại thông minh ở Đồng bằng sông Cửu Long được xếp vào loại trang trại nông nghiệp tổng hợp.', answer: false },
+      { text: 'Các trang trại thông minh sử dụng hoàn toàn công nghệ hiện đại.', answer: false },
+      { text: 'Trang trại thông minh ứng dụng chuyển đổi số trong khâu tiêu thụ nông sản.', answer: true },
+      { text: 'Trang trại thông minh góp phần phát triển bền vững cho nền nông nghiệp.', answer: true }
+    ],
+    explanation: '(Bài 10) a) Sai. b) Sai (kết hợp linh hoạt, chưa hoàn toàn tự động 100%). c, d đúng.'
+  },
+  {
+    id: 'diali-b10-tf-4', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Hai vùng có số lượng trang trại nhiều nhất là Đồng bằng sông Hồng và Đồng bằng sông Cửu Long. Ở Đồng bằng sông Hồng, trang trại chăn nuôi chiếm tỉ trọng cao; trong khi ở Đồng bằng sông Cửu Long, trang trại nuôi trồng thuỷ sản chiếm tỉ trọng lớn."',
+    statements: [
+      { text: 'Số lượng trang trại phân bố không đều theo lãnh thổ, tập trung nhiều ở các vùng đồng bằng.', answer: true },
+      { text: 'Đồng bằng sông Cửu Long có số lượng trang trại thủy sản lớn chủ yếu do có ngành nuôi trồng thủy sản phát triển nhất cả nước.', answer: true },
+      { text: 'Phát triển mô hình trang trại góp phần đưa nền nông nghiệp nước ta tiến lên sản xuất hàng hóa, tạo nguồn hàng xuất khẩu.', answer: true },
+      { text: 'Các trang trại còn nhiều khó khăn, trong đó khó khăn lớn nhất là còn chưa thu hút được nhiều vốn đầu tư nước ngoài.', answer: false }
+    ],
+    explanation: '(Bài 10) a, b, c đúng. d) Sai (theo đáp án đề gốc: S).'
+  },
+  // Bài 10 — Phần III: Trả lời ngắn (3 câu)
+  {
+    id: 'diali-b10-short-1', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Số lượng trâu năm 2020 của Bắc Trung Bộ là 1 293,9 nghìn con, đến năm 2021 là 1 195,5 nghìn con. Vậy trâu ở Bắc Trung Bộ năm 2023 giảm bao nhiêu % so với năm 2020? (Làm tròn kết quả đến hàng đơn vị của %)',
+    answer: '7.6',
+    explanation: '(Bài 10) Tỉ lệ giảm = [(1 293,9 − 1 195,5) / 1 293,9] × 100% ≈ 7,6%. (Lưu ý: bảng đáp án PDF ghi 7,6 — làm tròn 1 chữ số thập phân).'
+  },
+  {
+    id: 'diali-b10-short-2', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Năm 2023, cả nước có 14 039 trang trại chăn nuôi, trong đó Đồng bằng sông Hồng chiếm 40,55%. Cho biết năm 2023, Đồng bằng sông Hồng có bao nhiêu trang trại chăn nuôi? (Làm tròn kết quả đến hàng đơn vị).',
+    answer: '5693',
+    explanation: '(Bài 10) Số trang trại chăn nuôi ở ĐBSH = 14 039 × 40,55% = 5 692,8145 ≈ 5 693 trang trại.'
+  },
+  {
+    id: 'diali-b10-short-3', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Năm 2023, sản lượng lúa của Đồng bằng sông Cửu Long là 24 156,4 nghìn tấn, được gieo trồng trên 3 838,6 nghìn ha đất nông nghiệp. Tính năng suất gieo trồng lúa cả năm 2023 của Đồng bằng sông Cửu Long (làm tròn kết quả đến 1 số thập phân của đơn vị tấn/ha).',
+    answer: '6.3',
+    explanation: '(Bài 10) Năng suất = 24 156,4 / 3 838,6 ≈ 6,293 ≈ 6,3 tấn/ha.'
+  },
+
+  // --- BÀI 11: CƠ CẤU NGÀNH CÔNG NGHIỆP (23 MCQ, 5 TF, 4 SHORT) ---
+  {
+    id: 'diali-b11-mcq-1', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Tác động lớn nhất của quá trình công nghiệp hóa đến nền kinh tế nước ta là',
+    options: ['chuyển dịch cơ cấu kinh tế.', 'tạo thị trường có sức mua lớn.', 'tăng thu nhập cho người dân.', 'tạo việc làm cho người lao động.'],
+    answer: 0,
+    explanation: '(Bài 11) Tác động lớn nhất của công nghiệp hoá đến nền kinh tế là thúc đẩy chuyển dịch cơ cấu kinh tế.'
+  },
+  {
+    id: 'diali-b11-mcq-2', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cơ cấu công nghiệp chuyển dịch theo hướng tích cực nhằm phù hợp với',
+    options: ['quá trình công nghiệp hóa, hiện đại hóa đất nước.', 'xu thế toàn cầu hóa và gia tăng số người nhập cư.', 'tác động của biến đổi khí hậu, dân số tăng nhanh.', 'sự phát triển kinh tế, khai thác nguồn tài nguyên.'],
+    answer: 0,
+    explanation: '(Bài 11) Xu hướng chuyển dịch cơ cấu công nghiệp diễn ra tích cực nhằm phù hợp với quá trình công nghiệp hoá, hiện đại hoá đất nước.'
+  },
+  {
+    id: 'diali-b11-mcq-3', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Theo cách phân loại hiện hành, ngành công nghiệp nước ta có',
+    options: ['2 nhóm với 28 ngành.', '4 nhóm với 34 ngành.', '3 nhóm với 29 ngành.', '5 nhóm với 31 ngành.'],
+    answer: 1,
+    explanation: '(Bài 11) Ngành công nghiệp nước ta được chia thành 4 nhóm ngành với 34 ngành công nghiệp cấp 2.'
+  },
+  {
+    id: 'diali-b11-mcq-4', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Nhân tố nào sau đây là chủ yếu làm cho cơ cấu ngành của công nghiệp nước ta tương đối đa dạng?',
+    options: ['Sự phân hóa lãnh thổ công nghiệp ngày càng sâu.', 'Nhiều thành phần kinh tế cùng tham gia sản xuất.', 'Nguồn nguyên, nhiên liệu nhiều loại và phong phú.', 'Trình độ người lao động ngày càng được nâng cao.'],
+    answer: 2,
+    explanation: '(Bài 11) Nguồn nguyên, nhiên liệu phong phú, nhiều loại là nguyên nhân chủ yếu khiến cơ cấu ngành công nghiệp nước ta tương đối đa dạng.'
+  },
+  {
+    id: 'diali-b11-mcq-5', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cơ cấu sản phẩm công nghiệp của nước ta ngày càng đa dạng chủ yếu là để',
+    options: ['phù hợp hơn với yêu cầu của thị trường.', 'khai thác tốt hơn thế mạnh về khoáng sản.', 'tận dụng tối đa nguồn vốn từ nước ngoài.', 'sử dụng có hiệu quả hơn nguồn lao động.'],
+    answer: 0,
+    explanation: '(Bài 11) Chuyển dịch theo hướng đa dạng hoá sản phẩm nhằm phù hợp với yêu cầu của thị trường và tăng cường hiệu quả đầu tư.'
+  },
+  {
+    id: 'diali-b11-mcq-6', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cơ cấu ngành công nghiệp của nước ta đang có sự chuyển dịch theo hướng',
+    options: ['tăng tỉ trọng công nghiệp chế biến, chế tạo.', 'giảm tỉ trọng công nghiệp chế biến, chế tạo.', 'giảm tỉ trọng ngành công nghiệp khai khoáng.', 'tăng tỉ trọng ngành công nghiệp khai thác.'],
+    answer: 0,
+    explanation: '(Bài 11) Xu hướng chung là giảm tỉ trọng khai khoáng, tăng tỉ trọng công nghiệp chế biến, chế tạo (từ 86,2% năm 2010 lên 93,0% năm 2021). Theo bảng đáp án PDF: A.'
+  },
+  {
+    id: 'diali-b11-mcq-7', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngành công nghiệp chế biến, chế tạo chuyển dịch theo hướng',
+    options: ['đa dạng hoá, phát triển các ngành mũi nhọn.', 'tập trung vào một số ngành công nghiệp chính.', 'giảm sự đa dạng, tập trung vào các ngành nhỏ.', 'chuyển dịch chậm, tập trung ngành trọng điểm.'],
+    answer: 0,
+    explanation: '(Bài 11) Nhóm ngành công nghiệp chế biến, chế tạo chuyển dịch theo hướng vừa đa dạng hoá, vừa chú trọng phát triển các ngành mũi nhọn.'
+  },
+  {
+    id: 'diali-b11-mcq-8', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngành công nghiệp sẽ được chú trọng đầu tư trong thời gian tới là',
+    options: ['các ngành công nghiệp cần nhiều nguyên vật liệu.', 'các ngành công nghiệp có hàm lượng kĩ thuật cao.', 'công nghiệp dệt và sản xuất trang phục, giày, dép.', 'các ngành công nghiệp có lợi thế về tài nguyên.'],
+    answer: 1,
+    explanation: '(Bài 11) Cơ cấu công nghiệp chuyển dịch từ ngành sử dụng nhiều lao động sang các ngành công nghiệp công nghệ cao, hàm lượng kĩ thuật cao.'
+  },
+  {
+    id: 'diali-b11-mcq-9', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Chuyển dịch cơ cấu công nghiệp theo ngành hướng tới',
+    options: ['tăng cường việc khai thác các loại tài nguyên.', 'phát triển các ngành công nghiệp cần lao động.', 'giảm phụ thuộc vào việc khai thác tài nguyên.', 'phát triển nền kinh tế theo cơ chế thị trường.'],
+    answer: 2,
+    explanation: '(Bài 11) Chuyển dịch cơ cấu công nghiệp gắn với đổi mới mô hình tăng trưởng, giảm phụ thuộc vào khai thác tài nguyên, hướng tới phát triển bền vững.'
+  },
+  {
+    id: 'diali-b11-mcq-10', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cơ cấu ngành công nghiệp nước ta có sự chuyển dịch rõ rệt nhằm mục tiêu chủ yếu nào sau đây?',
+    options: ['Thúc đẩy tăng trưởng kinh tế và bảo vệ môi trường.', 'Khai thác hợp lí những nguồn tài nguyên thiên nhiên.', 'Tạo điều kiện để hội nhập vào thị trường thế giới.', 'Tạo thuận lợi cho việc chuyển dịch cơ cấu lao động.'],
+    answer: 2,
+    explanation: '(Bài 11) Theo đáp án đề gốc: C (tạo điều kiện để nước ta hội nhập vào thị trường thế giới).'
+  },
+  {
+    id: 'diali-b11-mcq-11', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Sự chuyển dịch cơ cấu công nghiệp theo ngành hiện nay là kết quả của quá trình',
+    options: ['tái cấu trúc, nội địa hoá sản phẩm.', 'hiện đại hóa sản xuất và đô thị hóa.', 'hiện đại hóa quy trình sản xuất.', 'đa dạng hóa sản phẩm công nghiệp.'],
+    answer: 0,
+    explanation: '(Bài 11) Chuyển dịch cơ cấu công nghiệp theo ngành hiện nay là kết quả của quá trình tái cấu trúc, nội địa hoá sản phẩm và hội nhập quốc tế.'
+  },
+  {
+    id: 'diali-b11-mcq-12', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Việc mở rộng sự tham gia của các thành phần kinh tế vào hoạt động công nghiệp nhằm',
+    options: ['đa dạng hóa sản phẩm và đa dạng hoá sản xuất.', 'phát huy mọi tiềm năng cho việc phát triển sản xuất.', 'giảm bớt sự phụ thuộc vào nền kinh tế Nhà nước.', 'hạn chế thành phần kinh tế có vốn đầu tư nước ngoài.'],
+    answer: 1,
+    explanation: '(Bài 11) Việc mở rộng sự tham gia của nhiều thành phần kinh tế nhằm phát huy mọi tiềm năng của đất nước cho phát triển sản xuất.'
+  },
+  {
+    id: 'diali-b11-mcq-13', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Nhà nước nắm quyền quản lí các ngành công nghiệp nào sau đây?',
+    options: ['Công nghiệp sản xuất lương thực thực phẩm và đồ uống.', 'Công nghiệp khai thác than, dầu thô và khí tự nhiên.', 'Công nghiệp sản xuất đồ gỗ và các sản phẩm từ gỗ.', 'Công nghiệp sản xuất đồ gia dụng và sản phẩm khác.'],
+    answer: 1,
+    explanation: '(Bài 11) Kinh tế Nhà nước quản lí các ngành có ý nghĩa đặc biệt quan trọng gắn với tài nguyên và an ninh quốc phòng như khai thác than, dầu thô, khí tự nhiên, sản xuất điện.'
+  },
+  {
+    id: 'diali-b11-mcq-14', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Nhà nước quản lí các ngành công nghiệp có ý nghĩa đặc biệt quan trọng gắn với tài nguyên và an ninh quốc phòng để',
+    options: ['kiểm soát giá cả trên thị trường đảm bảo tính ổn định.', 'bảo vệ tốt hơn quyền lợi và lợi ích của người lao động.', 'đảm bảo an ninh quốc gia và sử dụng hiệu quả tài nguyên.', 'thúc đẩy sự phát triển của các ngành công nghiệp khác.'],
+    answer: 2,
+    explanation: '(Bài 11) Mục đích nhằm đảm bảo an ninh quốc gia, an ninh năng lượng và sử dụng hiệu quả nguồn tài nguyên.'
+  },
+  {
+    id: 'diali-b11-mcq-15', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Kinh tế khu vực có vốn đầu tư nước ngoài chú trọng vào ngành công nghiệp nào?',
+    options: ['Sản xuất máy vi tính.', 'Sản xuất nông sản.', 'Sản xuất đồ gỗ.', 'Sản xuất dệt may.'],
+    answer: 0,
+    explanation: '(Bài 11) Khu vực có vốn đầu tư nước ngoài chú trọng vào các ngành công nghiệp công nghệ cao có giá trị gia tăng lớn như sản xuất sản phẩm điện tử, máy vi tính.'
+  },
+  {
+    id: 'diali-b11-mcq-16', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Kinh tế khu vực có vốn đầu tư nước ngoài chú trọng trong các ngành công nghiệp công nghệ cao, có giá trị gia tăng lớn nhằm',
+    options: ['đẩy mạnh xuất khẩu.', 'đáp ứng nhu cầu nội địa.', 'giảm thiểu nhập khẩu.', 'ứng dụng công nghệ số.'],
+    answer: 0,
+    explanation: '(Bài 11) Khu vực FDI tập trung vào ngành công nghệ cao, giá trị gia tăng lớn nhằm đẩy mạnh xuất khẩu.'
+  },
+  {
+    id: 'diali-b11-mcq-17', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngành công nghiệp nước ta có chính sách gì để thu hút vốn đầu tư nước ngoài?',
+    options: ['Khuyến khích sản xuất đa ngành nghề.', 'Tăng cường mở rộng loại hình đào tạo.', 'Nâng cao trình độ cho người lao động.', 'Đầu tư mặt bằng hạ tầng công nghệ cao.'],
+    answer: 3,
+    explanation: '(Bài 11) Theo đáp án đề gốc: D (đầu tư mặt bằng hạ tầng công nghệ cao).'
+  },
+  {
+    id: 'diali-b11-mcq-18', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Các chính sách khuyến khích đầu tư từ nước ngoài đã mang lại điều gì cho công nghiệp Việt Nam?',
+    options: ['Trình độ nguồn nhân lực và nguồn vốn đầu tư.', 'Tiến bộ khoa học kĩ thuật và trình độ lao động.', 'Áp dụng công nghệ và tăng nguồn vốn đầu tư.', 'Trình độ nguồn nhân lực và mở rộng thị trường.'],
+    answer: 2,
+    explanation: '(Bài 11) Theo đáp án đề gốc: C (áp dụng công nghệ và tăng nguồn vốn đầu tư).'
+  },
+  {
+    id: 'diali-b11-mcq-19', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Khu công nghệ cao nào sau đây thuộc vùng Đồng bằng sông Hồng?',
+    options: ['Khu công nghệ cao Đồng Nai.', 'Khu công nghệ cao Đà Nẵng.', 'Khu công nghệ cao TP. Hồ Chí Minh.', 'Khu công nghệ cao Hoà Lạc.'],
+    answer: 3,
+    explanation: '(Bài 11) Khu công nghệ cao Hoà Lạc (Hà Nội) thuộc vùng Đồng bằng sông Hồng.'
+  },
+  {
+    id: 'diali-b11-mcq-20', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Mục đích của việc hình thành và phát triển các cụm liên kết công nghiệp là',
+    options: ['tăng cường nhu cầu nội địa.', 'tăng cường phát triển du lịch.', 'tạo tổ hợp công nghiệp lớn.', 'thúc đẩy quá trình đô thị hóa.'],
+    answer: 2,
+    explanation: '(Bài 11) Các cụm liên kết công nghiệp giúp hình thành nhóm sản phẩm chuyên môn hoá và tạo các tổ hợp công nghiệp quy mô lớn, hiệu quả cao.'
+  },
+  {
+    id: 'diali-b11-mcq-21', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Hiện nay, các khu công nghiệp, khu công nghệ cao được phát huy hiệu quả nhằm',
+    options: ['thu hút nguồn vốn đầu tư, công nghệ mới và lao động phổ thông.', 'thu hút lao động phổ thông, công nghệ và kinh nghiệm quản lí.', 'thu hút vốn đầu tư, lao động phổ thông và kinh nghiệm quản lí.', 'thu hút vốn đầu tư, công nghệ và kinh nghiệm quản lí hiện đại.'],
+    answer: 3,
+    explanation: '(Bài 11) Các khu công nghiệp, khu công nghệ cao nhằm thu hút vốn đầu tư, công nghệ và kinh nghiệm quản lí hiện đại.'
+  },
+  {
+    id: 'diali-b11-mcq-22', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Mục đích chính của việc hình thành hệ thống các khu công nghiệp chủ đạo tại Việt Nam là gì?',
+    options: ['Đẩy mạnh phát triển du lịch, chuyển dịch cơ cấu kinh tế.', 'Tạo sự phát triển công nghiệp, chuyển dịch cơ cấu kinh tế.', 'Xây dựng các khu đô thị, đẩy mạnh phát triển công nghiệp.', 'Tăng sản xuất nông nghiệp, gắn với công nghiệp chế biến.'],
+    answer: 1,
+    explanation: '(Bài 11) Mục đích chính là tạo động lực phát triển công nghiệp và chuyển dịch cơ cấu kinh tế.'
+  },
+  {
+    id: 'diali-b11-mcq-23', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cơ cấu công nghiệp theo lãnh thổ có sự chuyển dịch nhằm mục đích chủ yếu nào sau đây?',
+    options: ['Khai thác hợp lí khoáng sản, tài nguyên đất.', 'Khai thác hiệu quả thế mạnh của từng vùng.', 'Sử dụng hiệu quả tài nguyên, khí hậu.', 'Phân bố lại nguồn lao động, nguồn vốn lớn.'],
+    answer: 1,
+    explanation: '(Bài 11) Chuyển dịch cơ cấu công nghiệp theo lãnh thổ nhằm khai thác hiệu quả thế mạnh của từng vùng, phát triển tập trung và bền vững.'
+  },
+  // Bài 11 — Phần II: Đúng / Sai (5 câu)
+  {
+    id: 'diali-b11-tf-1', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Huy động hiệu quả mọi nguồn lực từ các thành phần kinh tế trong nước và từ bên ngoài để phát triển, tái cơ cấu ngành công nghiệp theo hướng hiện đại..." (Nguồn: Quyết định số 879/QĐ-TTg của Thủ tướng Chính phủ)',
+    statements: [
+      { text: 'Ngành công nghiệp nước ta đang chuyển dịch theo hướng tăng tỉ trọng khu vực kinh tế có vốn đầu tư nước ngoài.', answer: true },
+      { text: 'Hiện nay, thành phần kinh tế ngoài Nhà nước chiếm tỉ trọng lớn nhất trong cơ cấu giá trị sản xuất công nghiệp.', answer: false },
+      { text: 'Thành phần kinh tế có vốn đầu tư nước ngoài tập trung phát triển các ngành công nghiệp có nhiều tiềm năng và lợi thế của nước ta như dệt may giày dép...', answer: false },
+      { text: 'Giải pháp huy động nguồn vốn đầu tư nước ngoài giúp thúc đẩy sự phát triển các ngành công nghiệp công nghệ cao.', answer: true }
+    ],
+    explanation: '(Bài 11) a) Đúng (51,4% năm 2010 lên 59,1% năm 2021). b) Sai (khu vực FDI chiếm tỉ trọng lớn nhất). c) Sai (dệt may, giày dép là thế mạnh của kinh tế ngoài Nhà nước). d) Đúng.'
+  },
+  {
+    id: 'diali-b11-tf-2', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Tỷ trọng giá trị tăng thêm trong GDP toàn nền kinh tế của ngành công nghiệp khai khoáng và công nghiệp chế biến chế tạo đã có những chuyển biến tích cực... để hướng đến phát triển bền vững trong tương lai." (Nguồn: tapchicongsan.org)',
+    statements: [
+      { text: 'Dựa vào tính chất tác động đến đối tượng lao động, ngành công nghiệp nước ta được chia thành 2 nhóm ngành là công nghiệp khai khoáng và công nghiệp chế biến chế tạo.', answer: false },
+      { text: 'Cơ cấu ngành công nghiệp nước ta chuyển dịch theo hướng tăng tỉ trọng của nhóm ngành khai khoáng.', answer: false },
+      { text: 'Nhóm ngành công nghiệp chế biến chế tạo có sự chuyển dịch theo hướng vừa đa dạng hóa vừa chú trọng phát triển các ngành mũi nhọn.', answer: true },
+      { text: 'Sự chuyển dịch cơ cấu ngành công nghiệp diễn ra theo xu hướng tích cực nhằm đáp ứng nhu cầu của thị trường trong nước, khu vực và thế giới.', answer: true }
+    ],
+    explanation: '(Bài 11) a) Sai (chia thành 4 nhóm ngành với 34 ngành cấp 2). b) Sai (giảm tỉ trọng khai khoáng). c, d đúng.'
+  },
+  {
+    id: 'diali-b11-tf-3', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Công nghiệp chế biến, chế tạo là động lực cho phát triển của nền kinh tế nước ta trong thời gian vừa qua. Tuy nhiên, xét theo chỉ tiêu MVA/người (giá trị gia tăng ngành chế biến, chế tạo), thì nước ta vẫn còn một khoảng cách lớn với thế giới và các nước đứng đầu trong ASEAN." (Nguồn: vioit.org.vn)',
+    statements: [
+      { text: 'Cơ cấu ngành công nghiệp nước ta chuyển dịch theo hướng tăng tỉ trọng nhóm ngành công nghiệp chế biến, chế tạo.', answer: true },
+      { text: 'Ngành công nghiệp chế biến, chế tạo đóng vai trò chủ chốt dẫn dắt tăng trưởng của nền kinh tế nước nhà.', answer: true },
+      { text: 'Tốc độ chuyển dịch cơ cấu ngành công nghiệp nước ta khá nhanh tuy nhiên tốc độ chuyển dịch nội bộ cơ cấu ngành công nghiệp chế biến, chế tạo còn chậm.', answer: false },
+      { text: 'Cần duy trì tăng trưởng xuất khẩu các sản phẩm chế biến, chế tạo có lợi thế so sánh phù hợp với nhu cầu của thị trường thế giới.', answer: true }
+    ],
+    explanation: '(Bài 11) a, b, d đúng. c) Sai (theo đáp án đề gốc: S).'
+  },
+  {
+    id: 'diali-b11-tf-4', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Phân bố công nghiệp đang có sự chuyển dịch theo vùng nhưng phải đáp ứng yêu cầu về bảo vệ môi trường, an ninh quốc phòng. Phát triển công nghiệp ở những vùng có lợi thế về vị trí địa lí, giao thông, tài nguyên, lao động... hoặc có khả năng trở thành động lực tăng trưởng."',
+    statements: [
+      { text: 'Việc chuyển dịch cơ cấu lãnh thổ công nghiệp chỉ nhằm mục đích đáp ứng yêu cầu bảo vệ môi trường, an ninh quốc phòng.', answer: false },
+      { text: 'Chuyển dịch cơ cấu lãnh thổ kinh tế chủ yếu ưu tiên vùng có cơ sở vật chất hạ tầng hiện đại.', answer: false },
+      { text: 'Việc ưu tiên phát triển công nghiệp tại vùng có lợi thế về vị trí địa lí, giao thông, tài nguyên và lao động là một chiến lược hợp lí.', answer: true },
+      { text: 'Phân bố không gian công nghiệp nước ta cần hướng đến phù hợp với yêu cầu cơ cấu lại các ngành công nghiệp, phát triển tập trung, không dàn đều.', answer: true }
+    ],
+    explanation: '(Bài 11) a, b sai (không chỉ vì môi trường/ANQP mà còn nhằm khai thác lợi thế các vùng). c, d đúng.'
+  },
+  {
+    id: 'diali-b11-tf-5', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Triển vọng tương lai của ngành công nghiệp Việt Nam bao gồm sự nhấn mạnh hơn nữa vào tính bền vững, với các ngành công nghiệp tập trung vào việc giảm tác động môi trường và cải thiện hiệu quả năng lượng." (Nguồn: Savills Industrial)',
+    statements: [
+      { text: 'Ngành công nghiệp Việt Nam trong tương lai hướng tới tính bền vững và bảo vệ môi trường.', answer: true },
+      { text: 'Việc đổi mới và tiến bộ công nghệ có ảnh hưởng rất lớn, đồng thời góp phần thúc đẩy sự tăng trưởng và chuyển dịch liên tục trong ngành.', answer: true },
+      { text: 'Hiện nay, việc đẩy mạnh khai thác và sử dụng khoáng sản than, dầu khí cho thấy sự phù hợp với xu hướng chuyển dịch cơ cấu công nghiệp theo ngành của nước ta.', answer: false },
+      { text: 'Dựa trên sự thay đổi của ngành công nghiệp từ đó đưa ra các chính sách phù hợp, đảm bảo quá trình phát triển của ngành phù hợp với tình hình phát triển của đất nước.', answer: true }
+    ],
+    explanation: '(Bài 11) a, b, d đúng. c) Sai (xu hướng hiện nay là giảm khai khoáng, tăng chế biến chế tạo và năng lượng tái tạo).'
+  },
+  // Bài 11 — Phần III: Trả lời ngắn (4 câu)
+  {
+    id: 'diali-b11-short-1', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Năm 2010 giá trị sản xuất công nghiệp nước ta là 3 045,6 nghìn tỉ đồng, năm 2021 giá trị sản xuất công nghiệp là 13 026,8 nghìn tỉ đồng. Tính tốc độ tăng trưởng giá trị sản xuất ngành công nghiệp của nước ta năm 2021 so với năm 2010 (làm tròn kết quả đến hàng đơn vị của %).',
+    answer: '428',
+    explanation: '(Bài 11) Tốc độ tăng trưởng = (13 026,8 / 3 045,6) × 100% ≈ 427,73% ≈ 428%.'
+  },
+  {
+    id: 'diali-b11-short-2', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Năm 2023 vốn đầu tư trực tiếp nước ngoài được cấp giấy phép cho ngành công nghiệp chế biến, chế tạo là 283 693,5 triệu USD, số dự án đầu tư là 16 900 dự án. Tính số vốn trung bình trên 1 dự án (làm tròn kết quả đến số thập phân thứ nhất của triệu USD/dự án).',
+    answer: '16.8',
+    explanation: '(Bài 11) Vốn trung bình = 283 693,5 / 16 900 ≈ 16,79 ≈ 16,8 triệu USD/dự án.'
+  },
+  {
+    id: 'diali-b11-short-3', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Năm 2023 tổng vốn đầu tư vào các ngành kinh tế của khu vực nhà nước là 609 889 nghìn tỉ đồng trong đó công nghiệp khai khoáng chiếm 6 089 nghìn tỉ đồng. Tính tỉ trọng vốn đầu tư của nhà nước vào ngành công nghiệp khai khoáng (làm tròn kết quả đến hàng đơn vị của %).',
+    answer: '1',
+    explanation: '(Bài 11) Tỉ trọng = (6 089 / 609 889) × 100% ≈ 0,998% ≈ 1%.'
+  },
+  {
+    id: 'diali-b11-short-4', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Tổng giá trị sản xuất công nghiệp nước ta năm 2021 là 13 026,8 nghìn tỉ đồng, trong đó Đồng bằng sông Hồng chiếm 37,9%, Đồng bằng sông Cửu Long chiếm 8,2%. Giá trị sản xuất công nghiệp Đồng bằng sông Hồng gấp mấy lần Đồng bằng sông Cửu Long? (Làm tròn kết quả đến số thập phân thứ nhất của lần).',
+    answer: '4.6',
+    explanation: '(Bài 11) Số lần = 37,9 / 8,2 ≈ 4,62 ≈ 4,6 lần.'
+  },
+
+  // --- BÀI 12: ĐẶC ĐIỂM PHÁT TRIỂN VÀ PHÂN BỐ MỘT SỐ NGÀNH CÔNG NGHIỆP (27 MCQ, 5 TF, 4 SHORT) ---
+  {
+    id: 'diali-b12-mcq-1', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Sản lượng công nghiệp khai thác than ở nước ta tăng nhanh trong vài năm trở lại đây là do',
+    options: ['mở rộng thị trường, đầu tư trang thiết bị hiện đại.', 'chính sách phát triển công nghiệp của Nhà nước.', 'nước ta phát triển mạnh các nhà máy nhiệt điện.', 'thu hút được nguồn vốn đầu tư nước ngoài lớn.'],
+    answer: 0,
+    explanation: '(Bài 12) Theo mục kiến thức vận dụng tr.93: sản lượng than tăng nhanh do mở rộng thị trường tiêu thụ và đầu tư trang thiết bị hiện đại (nhu cầu nhiệt điện tăng cũng là nguyên nhân quan trọng).'
+  },
+  {
+    id: 'diali-b12-mcq-2', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Dầu khí nước ta tập trung nhiều nhất trong bể trầm tích',
+    options: ['sông Hồng.', 'Nam Côn Sơn.', 'Cửu Long.', 'Thổ Chu - Mã Lai.'],
+    answer: 2,
+    explanation: '(Bài 12) Hai bể trầm tích có trữ lượng, khả năng khai thác lớn nhất là bể Cửu Long và bể Nam Côn Sơn (trong đó Cửu Long khai thác dầu thô lớn nhất). (Lưu ý: bảng đáp án Phần I trong PDF bị lệch so với câu hỏi).'
+  },
+  {
+    id: 'diali-b12-mcq-3', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ở vùng trũng Cửu Long có các mỏ dầu là',
+    options: ['Hồng Ngọc, Rạng Đông, Bạch Hổ và Lan Tây.', 'Hồng Ngọc, Rạng Đông, Bạch Hổ và Đại Hùng.', 'Hồng Ngọc, Rạng Đông, Bạch Hổ và Rồng.', 'Hồng Ngọc, Rạng Đông, Bạch Hổ và Tiền Hải.'],
+    answer: 2,
+    explanation: '(Bài 12) Các mỏ dầu thuộc bể Cửu Long gồm: Bạch Hổ, Rồng, Rạng Đông, Hồng Ngọc (Đại Hùng và Lan Tây thuộc Nam Côn Sơn; Tiền Hải thuộc sông Hồng). (Lưu ý: bảng đáp án Phần I trong PDF bị lệch).'
+  },
+  {
+    id: 'diali-b12-mcq-4', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Công nghiệp khai thác dầu khí của nước ta phân bố chủ yếu ở vùng nào sau đây?',
+    options: ['Đồng bằng sông Cửu Long.', 'Đông Nam Bộ.', 'Trung du và miền núi Bắc Bộ.', 'Bắc Trung Bộ.'],
+    answer: 1,
+    explanation: '(Bài 12) Dầu thô được khai thác chủ yếu ở thềm lục địa phía nam (gắn với vùng Đông Nam Bộ). (Lưu ý: bảng đáp án Phần I trong PDF bị lệch).'
+  },
+  {
+    id: 'diali-b12-mcq-5', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngành điện ở Việt Nam đang phụ thuộc nhiều vào nguồn năng lượng nào sau đây?',
+    options: ['Điện gió, điện than.', 'Điện mặt trời, điện sinh khối.', 'Nhiệt điện than, dầu khí.', 'Điện sinh khối, dầu mỏ.'],
+    answer: 2,
+    explanation: '(Bài 12) Nhiệt điện (than, dầu, khí) chiếm tỉ trọng cao nhất trong cơ cấu sản lượng điện (56,2% năm 2021). (Lưu ý: bảng đáp án Phần I trong PDF bị lệch).'
+  },
+  {
+    id: 'diali-b12-mcq-6', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Tiềm năng thủy điện của nước ta tập trung chủ yếu ở hệ thống sông',
+    options: ['Đồng Nai.', 'Hồng.', 'Bé.', 'Cả.'],
+    answer: 1,
+    explanation: '(Bài 12) Hệ thống sông Hồng có tiềm năng thủy điện lớn nhất cả nước (Sơn La 2 400 MW, Hoà Bình 1 920 MW, Lai Châu 1 200 MW). (Lưu ý: bảng đáp án Phần I trong PDF bị lệch).'
+  },
+  {
+    id: 'diali-b12-mcq-7', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Tiềm năng thuỷ điện của nước ta tập trung chủ yếu ở vùng',
+    options: ['Đồng bằng sông Hồng.', 'Tây Nguyên.', 'Bắc Trung Bộ.', 'Trung du và miền núi Bắc Bộ.'],
+    answer: 3,
+    explanation: '(Bài 12) Vùng có tiềm năng thuỷ điện lớn nhất nước ta là Trung du và miền núi Bắc Bộ. (Lưu ý: bảng đáp án Phần I trong PDF bị lệch).'
+  },
+  {
+    id: 'diali-b12-mcq-8', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Việc khai thác tiềm năng thủy điện ở nước ta còn gặp nhiều khó khăn do',
+    options: ['sông ngòi nước ta ngắn và dốc.', 'sự phân mùa của khí hậu nước ta.', 'trình độ khoa học kĩ thuật thấp.', 'hàm lượng dòng chảy cát bùn lớn.'],
+    answer: 1,
+    explanation: '(Bài 12) Khó khăn chủ yếu khi khai thác thủy điện là sự phân mùa của khí hậu làm lưu lượng nước sông thay đổi mạnh giữa mùa mưa và mùa khô. (Lưu ý: bảng đáp án Phần I trong PDF bị lệch).'
+  },
+  {
+    id: 'diali-b12-mcq-9', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Nguyên nhân chính hạn chế sự phát triển các nhà máy nhiệt điện chạy bằng than ở phía Nam nước ta là',
+    options: ['vị trí xa các nguồn nguyên liệu.', 'việc xây dựng đòi hỏi vốn lớn.', 'dễ gây ra ô nhiễm môi trường.', 'nhu cầu về điện không cao.'],
+    answer: 0,
+    explanation: '(Bài 12) Nguồn than đá tập trung chủ yếu ở phía Bắc (Quảng Ninh) nên phía Nam bị hạn chế do vị trí xa nguồn nhiên liệu than. (Lưu ý: bảng đáp án Phần I trong PDF bị lệch).'
+  },
+  {
+    id: 'diali-b12-mcq-10', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Một trong những giải pháp để giảm ô nhiễm không khí từ nhà máy nhiệt điện là lựa chọn vị trí xây dựng nhà máy',
+    options: ['xa khu dân cư và thiết kế ống khói cao.', 'gần nguồn nguyên liệu và chú ý thiết kế.', 'ở vùng núi và chú ý thiết kế ống khói.', 'xa nguồn nước và thiết kế ống khói cao.'],
+    answer: 0,
+    explanation: '(Bài 12) Xây dựng nhà máy xa khu dân cư kết hợp thiết kế ống khói cao, xử lí khí thải giúp giảm ô nhiễm không khí cho người dân.'
+  },
+  {
+    id: 'diali-b12-mcq-11', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Sản lượng điện của nước ta ngày càng tăng chủ yếu là do nguyên nhân nào sau đây?',
+    options: ['Nhiều tiềm năng để phát triển, vốn đầu tư lớn, nhu cầu ngành kinh tế.', 'Sự phát triển kinh tế, mức sống được nâng cao, có tiềm năng phát triển.', 'Được sử dụng rộng rãi trong sinh hoạt, vốn đầu tư ngành điện lực lớn.', 'Nguồn vốn lớn, chất lượng cuộc sống được nâng cao, nhiều sông, suối.'],
+    answer: 1,
+    explanation: '(Bài 12) Sản lượng điện ngày càng tăng do sự phát triển kinh tế, mức sống người dân nâng cao và có tiềm năng phát triển đa dạng (mục kiến thức vận dụng tr.94).'
+  },
+  {
+    id: 'diali-b12-mcq-12', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Thách thức chính mà ngành công nghiệp năng lượng điện gió đang phải đối mặt là',
+    options: ['thiếu hụt nguồn nguyên liệu, ứng dụng khoa học công nghệ.', 'nhu cầu tiêu dùng giảm sút, giá thành sản xuất sản phẩm cao.', 'cải tiến giảm giá sản xuất, nhu cầu tiêu dùng ngày càng tăng.', 'quản lý hiệu quả phát triển, tìm vị trí thuận lợi đặt nhà máy.'],
+    answer: 3,
+    explanation: '(Bài 12) Thách thức chính của điện gió là quản lí hiệu quả quy hoạch, hạ tầng truyền tải và tìm vị trí thuận lợi đặt nhà máy (nhu cầu tiêu dùng thực tế đang tăng, không giảm).'
+  },
+  {
+    id: 'diali-b12-mcq-13', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngoài điện gió và điện mặt trời, ngành điện nước ta còn đầu tư vào nguồn năng lượng tái tạo nào sau đây?',
+    options: ['Điện than.', 'Điện hạt nhân.', 'Điện sinh khối.', 'Điện khí đốt.'],
+    answer: 2,
+    explanation: '(Bài 12) Điện sinh khối (và điện rác thải) là nguồn năng lượng tái tạo đang được đầu tư bên cạnh điện gió, điện mặt trời.'
+  },
+  {
+    id: 'diali-b12-mcq-14', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Để đảm bảo an ninh năng lượng quốc gia, ngành điện nước ta đang chú trọng vào việc',
+    options: ['kiểm soát phát thải khí nhà kính.', 'phát triển nguồn năng lượng tái tạo.', 'xây thêm các nhà máy nhiệt điện than.', 'giảm giá điện cho người tiêu dùng.'],
+    answer: 1,
+    explanation: '(Bài 12) Ngành điện chú trọng phát triển mạnh các nguồn năng lượng sạch, năng lượng tái tạo và thủy điện để đảm bảo an ninh năng lượng bền vững.'
+  },
+  {
+    id: 'diali-b12-mcq-15', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Lợi thế giúp ngành công nghiệp sản xuất sản phẩm điện tử, máy vi tính dễ thu hút vốn đầu tư trực tiếp từ nước ngoài?',
+    options: ['Nguồn lao động trẻ, trình độ nâng cao.', 'Thành tựu cách mạng công nghiệp lần 4.', 'Nguồn lao động dồi dào, giá lao động rẻ.', 'Tăng cường hợp tác và hội nhập quốc tế.'],
+    answer: 0,
+    explanation: '(Bài 12) Điều kiện phát triển nổi bật của ngành điện tử, máy vi tính là nguồn lao động trẻ, trình độ ngày càng nâng cao (tr.90 & tr.94).'
+  },
+  {
+    id: 'diali-b12-mcq-16', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngành công nghiệp sản xuất sản phẩm điện tử, máy vi tính ở nước ta hiện nay có đặc điểm',
+    options: ['là ngành còn non trẻ, chiếm tỉ trọng thấp.', 'phát triển mạnh nhờ nguồn lao động dồi dào.', 'phát triển ở nơi thu hút được nhiều vốn đầu tư.', 'sản phẩm chủ yếu đáp ứng thị trường trong nước.'],
+    answer: 2,
+    explanation: '(Bài 12) Ngành điện tử, máy vi tính phát triển mạnh tại các địa phương có lợi thế hạ tầng, lao động và thu hút được nhiều vốn FDI (như ĐBSH và ĐNB). (Tỉ trọng hiện đứng đầu — 25,3% năm 2021).'
+  },
+  {
+    id: 'diali-b12-mcq-17', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cơ cấu ngành sản xuất sản phẩm điện tử, máy vi tính gồm',
+    options: ['linh kiện điện tử, sản xuất máy vi tính, thiết bị và dụng cụ quang học.', 'sản xuất máy móc điện tử, thiết bị ngoại vi của máy vi tính, máy móc.', 'sản xuất linh kiện điện tử, sản xuất máy kéo và điện thoại di động.', 'thiết bị điện dân dụng, thiết bị và dụng cụ quang học, các máy móc.'],
+    answer: 0,
+    explanation: '(Bài 12) Sản phẩm đa dạng gồm linh kiện điện tử, máy vi tính, điện thoại di động, thiết bị điện dân dụng, thiết bị và dụng cụ quang học (tr.91).'
+  },
+  {
+    id: 'diali-b12-mcq-18', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Công nghiệp sản xuất, chế biến thực phẩm và sản xuất đồ uống ở nước ta là ngành',
+    options: ['công nghiệp mới, dựa vào nguồn nguyên liệu nhập khẩu.', 'phát triển mạnh nhất ở vùng Trung du và miền núi Bắc Bộ.', 'sản phẩm chủ yếu phục vụ cho nhu cầu người dân trong nước.', 'ưu tiên phát triển các sản phẩm chủ lực, có tính cạnh tranh cao.'],
+    answer: 3,
+    explanation: '(Bài 12) Ngành sản xuất, chế biến thực phẩm định hướng ưu tiên chế biến các sản phẩm nông nghiệp và thuỷ sản chủ lực, có khả năng cạnh tranh cao (tr.92).'
+  },
+  {
+    id: 'diali-b12-mcq-19', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngành công nghiệp sản xuất, chế biến thực phẩm và đồ uống có xu hướng',
+    options: ['tập trung vào phát triển công nghiệp chế biến ở miền Trung.', 'khuyến khích phát triển các vùng nguyên liệu trên cả nước.', 'mở rộng sản xuất công nghiệp chế biến ở miền Tây Nam Bộ.', 'khuyến khích đầu tư vào các vùng nguyên liệu quy mô lớn.'],
+    answer: 3,
+    explanation: '(Bài 12) Định hướng phát triển là khuyến khích đầu tư phát triển vùng nguyên liệu quy mô lớn để đảm bảo nguyên liệu đầu vào đạt chuẩn cho chế biến (tr.92 & tr.94).'
+  },
+  {
+    id: 'diali-b12-mcq-20', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Ngành công nghiệp sản xuất đồ uống rượu, bia, nước ngọt thường phân bố ở',
+    options: ['nơi đông công nhân.', 'gần nguồn nguyên liệu.', 'các thành phố lớn.', 'gần đường giao thông.'],
+    answer: 2,
+    explanation: '(Bài 12) Các cơ sở sản xuất đồ uống phân bố tập trung ở các đô thị/thành phố lớn (gắn thị trường tiêu thụ) hoặc gần nguồn nước khoáng (tr.92 & tr.95).'
+  },
+  {
+    id: 'diali-b12-mcq-21', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Lợi thế để phát triển ngành công nghiệp dệt, may và sản xuất giày, dép ở nước ta là',
+    options: ['nguồn lao động dồi dào.', 'cơ sở hạ tầng hiện đại.', 'chiến lược xuất khẩu.', 'sản xuất hàng loạt.'],
+    answer: 0,
+    explanation: '(Bài 12) Ngành dệt, may và giày, dép có điều kiện phát triển thuận lợi nhờ nguồn lao động dồi dào và thị trường tiêu thụ rộng lớn (tr.92–93).'
+  },
+  {
+    id: 'diali-b12-mcq-22', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Sản phẩm chính của ngành công nghiệp dệt, may là',
+    options: ['sản xuất giày thể thao và dép.', 'sản xuất máy tính và điện tử.', 'sản xuất vải sợi và quần áo.', 'sản xuất ô tô và xe máy.'],
+    answer: 2,
+    explanation: '(Bài 12) Sản phẩm chính của ngành dệt, may là sợi, vải, quần áo (tr.92).'
+  },
+  {
+    id: 'diali-b12-mcq-23', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Trong cơ cấu hàng xuất khẩu, ngành công nghiệp dệt, may và sản xuất giày, dép',
+    options: ['chiếm tỉ trọng cao trong tổng cơ cấu giá trị xuất khẩu.', 'chủ yếu mở rộng xuất khẩu sang các nước láng giềng.', 'tập trung xây dựng mở rộng thị trường trong nước.', 'không đóng góp đáng kể vào tổng giá trị xuất khẩu.'],
+    answer: 0,
+    explanation: '(Bài 12) Các sản phẩm dệt, may và giày, dép là những mặt hàng xuất khẩu chủ lực, chiếm tỉ trọng cao trong tổng giá trị xuất khẩu của nước ta.'
+  },
+  {
+    id: 'diali-b12-mcq-24', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Công nghiệp dệt, may và sản xuất giày, dép ở nước ta phân bố chủ yếu ở',
+    options: ['Trung du miền núi Bắc Bộ và Tây Nguyên.', 'Đông Nam Bộ và Đồng bằng sông Hồng.', 'Duyên hải Nam Trung Bộ và Bắc Trung Bộ.', 'Đông Nam Bộ và Đồng bằng sông Cửu Long.'],
+    answer: 1,
+    explanation: '(Bài 12) Công nghiệp dệt, may và giày, dép tập trung nhiều nhất ở Đông Nam Bộ và Đồng bằng sông Hồng (tr.92–93).'
+  },
+  {
+    id: 'diali-b12-mcq-25', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Các thị trường xuất khẩu chủ yếu của ngành công nghiệp dệt, may và sản xuất giày, dép của nước ta là',
+    options: ['Trung Quốc, Brazil và Nam Phi.', 'Nhật Bản, Hàn Quốc và Phi-líp-pin.', 'Liên bang Nga, EU và ASEAN.', 'Hoa Kì, New Zealand và Ấn Độ.'],
+    answer: 2,
+    explanation: '(Bài 12) Theo tr.92, Việt Nam đẩy mạnh khai thác các thị trường truyền thống (Trung Quốc, các nước ASEAN) và tiềm năng (Liên bang Nga, EU, Nhật Bản...).'
+  },
+  {
+    id: 'diali-b12-mcq-26', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Năng lượng gió so với các nguồn năng lượng truyền thống như than, khí đốt và dầu mỏ có điểm mạnh nào sau đây?',
+    options: ['Giá thành cao hơn, lượng khí phát thải thấp hơn.', 'Phát thải CO2 thấp hơn, quy trình sản xuất an toàn.', 'Khả năng cung cấp lớn hơn, quy mô sản xuất nhỏ.', 'Quy mô sản xuất nhỏ hơn, lượng khí phát thải thấp.'],
+    answer: 1,
+    explanation: '(Bài 12) Năng lượng gió là năng lượng sạch, tái tạo, có lượng phát thải CO₂ rất thấp và quy trình sản xuất an toàn hơn nhiên liệu hoá thạch.'
+  },
+  {
+    id: 'diali-b12-mcq-27', type: 'mcq', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Một trong những thách thức chính mà ngành công nghiệp sản xuất sản phẩm điện tử, máy vi tính đang đối diện là',
+    options: ['giảm chi phí sản xuất, nâng cao năng suất sản phẩm.', 'tăng trưởng nhanh chóng, mở rộng thị trường tiêu thụ sản phẩm.', 'điều chỉnh chuỗi cung ứng, thiếu hụt nguồn nhân lực kĩ thuật.', 'tăng cường khả năng cạnh tranh, giảm thiểu rủi ro trong sản xuất.'],
+    answer: 2,
+    explanation: '(Bài 12) Ngành điện tử, máy vi tính đang đối mặt với thách thức điều chỉnh chuỗi cung ứng toàn cầu và thiếu hụt nguồn nhân lực kĩ thuật trình độ cao.'
+  },
+  // Bài 12 — Phần II: Đúng / Sai (5 câu)
+  {
+    id: 'diali-b12-tf-1', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Từ điểm mốc khai thác mở khí đầu tiên vào tháng 6/1981 và khai thác tấn dầu thô đầu tiên ngày 26/6/1986, đến nay ở trong nước, PVN đã và đang triển khai hoạt động khai thác dầu khí tại 36 mỏ với 21 hợp đồng dầu khí trong vùng đặc quyền kinh tế 200 hải lý của thềm lục địa Việt Nam." (Nguồn: tapchicongthuong.vn)',
+    statements: [
+      { text: 'Ngành công nghiệp dầu khí có lịch sử phát triển sớm hơn công nghiệp khai thác than.', answer: false },
+      { text: 'Dầu khí được khai thác chủ yếu ở bể Cửu Long và bể Sông Hồng.', answer: false },
+      { text: 'Việc áp dụng các công nghệ hiện đại trong khai thác dầu khí góp phần làm gia tăng hiệu quả và sự an toàn, giảm thất thoát tài nguyên, ô nhiễm môi trường.', answer: true },
+      { text: 'Cần phát triển ngành công nghiệp dầu khí theo hướng tăng cường chế biến sâu để đảm bảo nguồn năng lượng quốc gia.', answer: true }
+    ],
+    explanation: '(Bài 12) a) Sai (muộn hơn công nghiệp khai thác than). b) Sai (chủ yếu ở bể Cửu Long và bể Nam Côn Sơn). c, d đúng.'
+  },
+  {
+    id: 'diali-b12-tf-2', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Việt Nam thuộc danh sách các nước có tiềm năng lớn để đầu tư thêm các nguồn năng lượng tái tạo mới như điện mặt trời, điện gió, điện sinh khối, điện sóng biển và khí sinh học Biogas, bên cạnh các nguồn năng lượng sẵn có như điện khí tự nhiên lỏng LNG, thủy điện và điện than." (Nguồn: tapchitaichinh.vn)',
+    statements: [
+      { text: 'Cơ cấu nguồn điện nước ta bao gồm thủy điện và nhiệt điện.', answer: false },
+      { text: 'Nước ta có nhiều tiềm năng để phát triển công nghiệp sản xuất điện gồm tiềm năng về thủy điện, nhiệt điện, năng lượng tái tạo.', answer: true },
+      { text: 'Hiện nay, điện mặt trời và điện gió phát triển mạnh ở phía nam nước ta.', answer: true },
+      { text: 'Phát triển năng lượng tái tạo giúp giảm lệ thuộc vào nhiên liệu hóa thạch, giảm thiểu tác động đến môi trường, thúc đẩy kinh tế phát triển.', answer: true }
+    ],
+    explanation: '(Bài 12) a) Sai (còn có năng lượng tái tạo và nguồn khác). b, c, d đúng.'
+  },
+  {
+    id: 'diali-b12-tf-3', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Đắk Lắk một trong những nơi đang bùng phát các dự án điện mặt trời mái nhà. Lãnh đạo Sở Công Thương tỉnh Đắk Lắk cho hay, đối với 28 trang trại nông nghiệp được kiểm tra, có nhiều nơi chưa triển khai hoạt động sản xuất nông nghiệp. Thậm chí, các chủ trang trại sang nhượng quyền sử dụng đất, thuê đất và đăng kí xây dựng rồi cho người khác thuê lắp điện mặt trời mái nhà." (Nguồn: solar-nhatrang.com)',
+    statements: [
+      { text: 'Nhiều dự án điện mặt trời mái nhà xây dựng trái phép trên đất nông nghiệp.', answer: true },
+      { text: 'Điều này gây khó khăn cho việc quản lý nhà nước.', answer: true },
+      { text: 'Điện mặt trời phát triển chủ yếu ở Bắc Trung Bộ, Tây Nguyên và Đồng bằng sông Hồng.', answer: false },
+      { text: 'Dịch vụ vận hành, bảo dưỡng sẽ giúp các hệ thống điện mặt trời hoạt động ổn định, tối ưu hiệu suất.', answer: true }
+    ],
+    explanation: '(Bài 12) a, b, d đúng. c) Sai (điện mặt trời phát triển chủ yếu ở Duyên hải Nam Trung Bộ, Tây Nguyên và ĐBSCL).'
+  },
+  {
+    id: 'diali-b12-tf-4', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Việt Nam có vị trí cao trên thế giới về sản lượng giày dép với các sản phẩm rất đa dạng như giày dép da, giày vải, giày thể thao. Các công ty lớn đang từng bước đưa rô bốt và công nghệ in 3D vào sản xuất. Ngành công nghiệp giày dép phân bố rộng khắp cả nước, đặc biệt ở các đô thị lớn như Hà Nội, Thành phố Hồ Chí Minh và Cần Thơ."',
+    statements: [
+      { text: 'Các sản phẩm của ngành khá đa dạng như giày dép da, giày vải, giày thể thao, sợi...', answer: false },
+      { text: 'Ngành đang được đẩy mạnh tự động hoá và có sự thay đổi phương thức cung ứng nguyên, phụ liệu.', answer: true },
+      { text: 'Sản xuất giày, dép chưa trở thành mặt hàng xuất khẩu chủ lực của đất nước.', answer: false },
+      { text: 'Ngành phát triển nhanh nhờ điều kiện thuận lợi về lao động, thị trường tiêu thụ.', answer: true }
+    ],
+    explanation: '(Bài 12) a) Sai (sợi là sản phẩm của ngành dệt, không phải giày dép). b, d đúng. c) Sai (giày dép đã trở thành mặt hàng xuất khẩu chủ lực).'
+  },
+  {
+    id: 'diali-b12-tf-5', type: 'tf', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho thông tin sau:\n"Công nghệ in 3D đã mở ra khả năng thiết kế và sản xuất các sản phẩm với độ chính xác cao và độ phức tạp mà các phương pháp truyền thống không thể đạt được. Từ việc tạo ra các mẫu sợi tinh vi, đến thiết kế và hiệu ứng dệt, công nghệ in 3D giúp tạo ra các sản phẩm đáp ứng nhu cầu thẩm mỹ và chức năng của khách hàng." (Nguồn: Hội thảo và Diễn đàn công nghệ Formnext, 3D Print Expo)',
+    statements: [
+      { text: 'Áp dụng công nghệ in 3D giúp tối ưu hóa quá trình sản xuất.', answer: true },
+      { text: 'Sản phẩm chính của ngành dệt may là sợi, vải.', answer: true },
+      { text: 'Điều này giúp ngành dệt may nâng cao năng lực về quản lí chuỗi cung ứng, chuỗi giá trị, thiết kế và xây dựng thương hiệu.', answer: true },
+      { text: 'Nước ta cần đẩy mạnh khai thác các thị trường xuất khẩu tiềm năng, đẩy mạnh gia công sản phẩm quần áo thời trang xuất khẩu.', answer: false }
+    ],
+    explanation: '(Bài 12) a, b, c đúng. d) Sai (chuyển từ gia công sang thiết kế và sản xuất quần áo thời trang xuất khẩu).'
+  },
+  // Bài 12 — Phần III: Trả lời ngắn (4 câu)
+  {
+    id: 'diali-b12-short-1', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Cho bảng số liệu sản lượng giày, dép da và giày thể thao năm 2019 và 2024 (triệu đôi): Giày, dép da: 2019 là 301,8; 2024 là 880,0. Giày thể thao: 2019 là 332,1; 2024 là 953,1.\nCăn cứ vào bảng số liệu, cho biết tốc độ tăng trưởng năm 2024 so với năm 2019 của giày, dép da cao hơn giày thể thao bao nhiêu % (làm tròn kết quả đến 1 số thập phân của %).',
+    answer: '4.6',
+    explanation: '(Bài 12) Giày, dép da: (880,0 / 301,8) × 100% ≈ 291,58%. Giày thể thao: (953,1 / 332,1) × 100% ≈ 286,99%. Chênh lệch = 291,58 − 286,99 = 4,59% ≈ 4,6%.'
+  },
+  {
+    id: 'diali-b12-short-2', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Sản lượng dầu thô khai thác của nước ta năm 2024 đạt 10 412,3 nghìn tấn, trong đó khai thác dầu thô có nguồn đầu tư nước ngoài đạt 10 388,3 nghìn tấn. Tính tỉ trọng dầu thô khai thác có nguồn đầu tư nước ngoài năm 2023 (làm tròn kết quả đến 1 chữ số thập phân của %).',
+    answer: '99.8',
+    explanation: '(Bài 12) Tỉ trọng = (10 388,3 / 10 412,3) × 100% ≈ 99,77% ≈ 99,8%.'
+  },
+  {
+    id: 'diali-b12-short-3', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Nguồn phát thải năng lượng của nước ta năm 2023 ở mức 272,4 triệu tấn CO2, dân số nước ta năm 2023 là 100,3 triệu người. Tính mức phát thải năng lượng bình quân đầu người ở nước ta năm 2023 (làm tròn kết quả đến hàng đơn vị của kg CO2/người).',
+    answer: '2716',
+    explanation: '(Bài 12) Bình quân = (272,4 × 10^9 kg) / (100,3 × 10^6 người) ≈ 2 715,85 ≈ 2 716 kg CO₂/người.'
+  },
+  {
+    id: 'diali-b12-short-4', type: 'short', topic: 'Đề 4 (Bài 10–12)',
+    question: 'Năm 2023, dân số Việt Nam đạt mốc 100,3 triệu người. Nguồn năng lượng sản xuất và nhập khẩu để tiêu thụ trong năm ở mức 280,6 tỉ kWh. Cho biết mức tiêu thụ điện bình quân của 1 người dân trong năm 2023 là bao nhiêu kWh (làm tròn kết quả hàng đơn vị của kWh/người).',
+    answer: '2798',
+    explanation: '(Bài 12) Bình quân = (280,6 × 10^9 kWh) / (100,3 × 10^6 người) ≈ 2 797,61 ≈ 2 798 kWh/người.'
+  },
+
+  // =========================================================================
+  // ĐỀ 5 (BÀI 13–15): TỔ CHỨC LÃNH THỔ CN, DỊCH VỤ, GTVT & BƯU CHÍNH VIỄN THÔNG
+  // =========================================================================
+
+  // --- BÀI 13: TỔ CHỨC LÃNH THỔ CÔNG NGHIỆP (18 MCQ, 4 TF, 3 SHORT) ---
+  {
+    id: 'diali-b13-mcq-1', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Tổ chức lãnh thổ công nghiệp nước ta có vai trò',
+    options: ['là một trong những công cụ trong sự nghiệp công nghiệp hóa, hiện đại hóa.', 'đưa nước ta từ nền nông nghiệp lạc hậu thành nước công nghiệp phát triển.', 'đẩy mạnh sự phát triển của các ngành, các vùng công nghiệp trên cả nước.', 'mở rộng khu công nghiệp, khu chế xuất, khu công nghệ cao quy mô lớn.'],
+    answer: 0,
+    explanation: '(Bài 13) Tổ chức lãnh thổ công nghiệp đóng vai trò quan trọng trong sự nghiệp công nghiệp hoá, hiện đại hoá đất nước.'
+  },
+  {
+    id: 'diali-b13-mcq-2', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nước ta xây dựng các khu công nghiệp tập trung chủ yếu nhằm mục đích',
+    options: ['hợp tác giữa các ngành công nghiệp.', 'sản xuất để phục vụ tiêu dùng.', 'thu hút vốn đầu tư nước ngoài.', 'phân hóa lãnh thổ công nghiệp.'],
+    answer: 2,
+    explanation: '(Bài 13) Một trong những vai trò hàng đầu của khu công nghiệp là thu hút nguồn vốn đầu tư lớn trong và ngoài nước.'
+  },
+  {
+    id: 'diali-b13-mcq-3', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Yếu tố quan trọng ảnh hưởng đến sự phát triển và phân bố các khu chế xuất của nước ta hiện nay là',
+    options: ['hiệu quả kinh tế, xã hội, môi trường.', 'hiệu quả thu hút vốn đầu tư nước ngoài.', 'hiệu quả sử dụng và khai thác tài nguyên.', 'hiệu quả về bảo vệ an ninh - quốc phòng.'],
+    answer: 0,
+    explanation: '(Bài 13) Theo mục kiến thức vận dụng tr.100: yếu tố quan trọng ảnh hưởng đến phát triển và phân bố khu chế xuất là hiệu quả kinh tế, xã hội, môi trường và vị trí địa lí thuận lợi.'
+  },
+  {
+    id: 'diali-b13-mcq-4', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các khu công nghiệp của nước ta tập trung nhiều nhất ở',
+    options: ['Đồng bằng sông Hồng.', 'Nam Trung Bộ.', 'Đông Nam Bộ.', 'Đồng bằng sông Cửu Long.'],
+    answer: 2,
+    explanation: '(Bài 13) Các khu công nghiệp tập trung nhiều nhất ở Đông Nam Bộ (đứng đầu cả nước) và Đồng bằng sông Hồng.'
+  },
+  {
+    id: 'diali-b13-mcq-5', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Tỉnh có số lượng khu công nghiệp nhiều nhất hiện nay là',
+    options: ['Bình Dương, Bình Phước.', 'Đồng Nai, Bình Dương.', 'Bà Rịa - Vũng Tàu, Cần Thơ.', 'Tây Ninh, Bà Rịa - Vũng Tàu.'],
+    answer: 1,
+    explanation: '(Bài 13) Các tỉnh có nhiều khu công nghiệp đang hoạt động nhất là Đồng Nai, Bình Dương (kế đến TP. Hồ Chí Minh, Long An, Bắc Ninh).'
+  },
+  {
+    id: 'diali-b13-mcq-6', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Việc hình thành các khu công nghiệp tập trung ở nước ta còn hạn chế chủ yếu do',
+    options: ['ít tài nguyên khoáng sản.', 'cơ sở hạ tầng hạn chế.', 'thiếu lao động có trình độ.', 'nước ta có nhiều thiên tai.'],
+    answer: 1,
+    explanation: '(Bài 13) Ở nhiều vùng, việc hình thành khu công nghiệp tập trung còn hạn chế do cơ sở hạ tầng hạn chế và vị trí địa lí không thuận lợi.'
+  },
+  {
+    id: 'diali-b13-mcq-7', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Ở nhiều vùng của nước ta, việc hình thành các khu công nghiệp tập trung còn hạn chế là do',
+    options: ['tài nguyên khoáng sản còn ít.', 'thiếu lao động có trình độ cao.', 'vị trí địa lí không thuận lợi.', 'bị cạnh tranh bởi các vùng khác.'],
+    answer: 2,
+    explanation: '(Bài 13) Theo mục kiến thức vận dụng tr.101: hạn chế do vị trí địa lí không thuận lợi và cơ sở hạ tầng hạn chế.'
+  },
+  {
+    id: 'diali-b13-mcq-8', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Hiện nay các khu công nghiệp được vận hành và quản lý theo mô hình',
+    options: ['doanh nghiệp số, ban quản lí số.', 'ban quản lí số, hành chính số.', 'doanh nghiệp số, chính phủ số.', 'ban quản lí số, chính phủ số.'],
+    answer: 2,
+    explanation: '(Bài 13) Các khu công nghiệp hiện nay vận hành và quản lí theo mô hình doanh nghiệp số và chính phủ số (tr.99 & tr.101).'
+  },
+  {
+    id: 'diali-b13-mcq-9', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Khu công nghệ cao có vai trò gì trong việc phát triển khoa học công nghệ?',
+    options: ['Tạo môi trường làm việc cho các nhà nghiên cứu.', 'Góp phần xây dựng năng lực nghiên cứu, phát triển.', 'Cung cấp các dịch vụ trong lĩnh vực công nghệ cao.', 'Sản xuất các sản phẩm có hàm lượng công nghệ cao.'],
+    answer: 1,
+    explanation: '(Bài 13) Khu công nghệ cao góp phần xây dựng năng lực nghiên cứu, phát triển trong lĩnh vực công nghệ cao.'
+  },
+  {
+    id: 'diali-b13-mcq-10', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Khu công nghệ cao thường được đặt ở',
+    options: ['những nơi có nguồn lao động đông.', 'những nơi thuận lợi về giao thông.', 'những vùng quanh cơ sở nghiên cứu.', 'những nơi có tài nguyên phong phú.'],
+    answer: 1,
+    explanation: '(Bài 13) Khu công nghệ cao đặt ở địa điểm thuận lợi về giao thông, có mối liên kết với các cơ sở nghiên cứu, đào tạo trình độ cao.'
+  },
+  {
+    id: 'diali-b13-mcq-11', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Hạ tầng kỹ thuật và dịch vụ của khu công nghệ cao cần đáp ứng',
+    options: ['yêu cầu sản xuất hàng hóa thông thường.', 'yêu cầu của dịch vụ công nghệ thông tin.', 'yêu cầu đặc thù về khoa học, nghiên cứu.', 'hoạt động nghiên cứu, ứng dụng, phát triển.'],
+    answer: 3,
+    explanation: '(Bài 13) Hạ tầng kĩ thuật và dịch vụ khu công nghệ cao đáp ứng yêu cầu của hoạt động nghiên cứu, ứng dụng, phát triển công nghệ cao (tr.100–101).'
+  },
+  {
+    id: 'diali-b13-mcq-12', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Tính đến nay, trên cả nước có bao nhiêu khu công nghệ cao?',
+    options: ['1.', '2.', '3.', '4.'],
+    answer: 3,
+    explanation: '(Bài 13) Theo bảng số liệu tr.100, cả nước có 4 khu công nghệ cao: Hoà Lạc, TP. Hồ Chí Minh, Đà Nẵng và Công nghệ sinh học Đồng Nai.'
+  },
+  {
+    id: 'diali-b13-mcq-13', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Khu công nghệ cao Hòa Lạc tập trung vào lĩnh vực',
+    options: ['công nghệ xây dựng, giao thông, linh kiện và chất vi mạch.', 'công nghệ nông nghiệp, thực phẩm, điện tử và chất bán dẫn.', 'công nghệ thông tin, sinh học, vật liệu mới và tự động hoá.', 'công nghệ thời trang, giải trí, thực phẩm và nông nghiệp.'],
+    answer: 2,
+    explanation: '(Bài 13) Khu công nghệ cao Hoà Lạc tập trung vào 4 lĩnh vực: công nghệ thông tin, sinh học, vật liệu mới và tự động hoá.'
+  },
+  {
+    id: 'diali-b13-mcq-14', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Việc phân chia các trung tâm công nghiệp ở nước ta thành trung tâm rất lớn, trung tâm lớn, trung tâm trung bình, trung tâm nhỏ là dựa vào',
+    options: ['vai trò.', 'diện tích.', 'vị trí địa lí.', 'giá trị sản xuất.'],
+    answer: 3,
+    explanation: '(Bài 13) Phân loại quy mô trung tâm công nghiệp dựa vào giá trị sản xuất công nghiệp.'
+  },
+  {
+    id: 'diali-b13-mcq-15', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Một trong những vấn đề cần quan tâm trong phát triển khu công nghiệp bền vững tại Việt Nam là',
+    options: ['phát triển tự động hóa và xây dựng hệ thống an ninh tiên tiến.', 'tăng trưởng kinh tế và các chính sách hỗ trợ doanh nghiệp nhỏ.', 'hiện trạng phát triển và các chính sách phát triển bền vững.', 'đánh giá tình hình xuất khẩu và nhập khẩu tại các khu này.'],
+    answer: 2,
+    explanation: '(Bài 13) Theo đáp án đề gốc: C (hiện trạng phát triển và các chính sách phát triển bền vững).'
+  },
+  {
+    id: 'diali-b13-mcq-16', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Một trong những giải pháp nhằm phát triển khu công nghiệp bền vững thời gian tới là',
+    options: ['tăng cường đầu tư vào hạ tầng giao thông và nhà ở cho công nhân.', 'hoàn thiện chính sách và mô hình phát triển, quản lý khu công nghiệp.', 'đẩy mạnh xuất khẩu và mở rộng thị trường đầu ra cho các sản phẩm.', 'nâng cao chất lượng lao động và thu hút nguồn vốn đầu tư bên ngoài.'],
+    answer: 1,
+    explanation: '(Bài 13) Theo đáp án đề gốc: B (hoàn thiện chính sách và mô hình phát triển, quản lí KCN theo hướng sinh thái, đô thị - dịch vụ).'
+  },
+  {
+    id: 'diali-b13-mcq-17', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Mục tiêu của việc xây dựng khu công nghiệp bền vững nhằm',
+    options: ['xây dựng khu công nghiệp hiện đại, tăng cường sản xuất hàng loạt.', 'tăng cường hợp tác với nước ngoài, mở rộng xuất khẩu hàng hóa.', 'tạo sức hấp dẫn đầu tư cạnh tranh quốc tế, thu hút vốn có chọn lọc.', 'cải thiện cơ sở hạ tầng sản xuất, nâng cao thu nhập cho công nhân.'],
+    answer: 2,
+    explanation: '(Bài 13) Theo đáp án đề gốc: C (tạo sức hấp dẫn đầu tư cạnh tranh quốc tế, thu hút vốn có chọn lọc).'
+  },
+  {
+    id: 'diali-b13-mcq-18', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nguyên nhân chính dẫn đến việc khu chế xuất, khu công nghiệp chưa thu hút được nhiều dự án lớn ở Thành phố Hồ Chí Minh là (trong PDF đánh số Câu 28)',
+    options: ['tiêu chí "lấp đầy" để giải quyết lao động thất nghiệp.', 'chính sách còn gây nhiều khó khăn cho doanh nghiệp.', 'chưa có sự chọn lọc các dự án đầu tư ngay từ lúc đầu.', 'đa số các dự án đầu tư chưa có quy mô nguồn vốn lớn.'],
+    answer: 1,
+    explanation: '(Bài 13) Theo bảng đáp án PDF (câu 18): B (chính sách còn gây nhiều khó khăn cho doanh nghiệp).'
+  },
+  // Bài 13 — Phần II: Đúng / Sai (4 câu)
+  {
+    id: 'diali-b13-tf-1', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Khu công nghiệp là khu vực có ranh giới địa lí xác định, chuyên sản xuất hàng công nghiệp và thực hiện dịch vụ cho sản xuất công nghiệp, được thành lập theo điều kiện, trình tự và thủ tục quy định tại Nghị định này." (Nguồn: Nghị định số 82/2018/NĐ-CP)',
+    statements: [
+      { text: 'Ở nước ta khu công nghiệp được hình thành gắn với quá trình công nghiệp hóa, hiện đại hóa.', answer: true },
+      { text: 'Các công ty, nhà máy trong khu công nghiệp ứng dụng mạnh mẽ thành tựu khoa học công nghệ vào sản xuất.', answer: true },
+      { text: 'Khu công nghiệp có vai trò thúc đẩy liên kết ngành và vùng, hiện đại hóa hệ thống kết cấu hạ tầng.', answer: true },
+      { text: 'Các khu công nghiệp ở nước ta đang hướng đến việc chú trọng trách nhiệm xã hội.', answer: true }
+    ],
+    explanation: '(Bài 13) Cả 4 ý đều đúng theo đặc điểm, vai trò và định hướng phát triển khu công nghiệp (tr.99).'
+  },
+  {
+    id: 'diali-b13-tf-2', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Khu chế xuất là khu công nghiệp chuyên sản xuất hàng xuất khẩu, thực hiện dịch vụ cho sản xuất hàng xuất khẩu và hoạt động xuất khẩu, được thành lập theo điều kiện, trình tự và thủ tục áp dụng đối với khu công nghiệp quy định tại Nghị định này." (Nguồn: Nghị định số 82/2018/NĐ-CP)',
+    statements: [
+      { text: 'Khu công nghiệp bao gồm nhiều loại hình khác nhau trong đó có khu chế xuất.', answer: true },
+      { text: 'Khu chế xuất giúp định hướng chuyên môn hóa trong sản xuất công nghiệp.', answer: false },
+      { text: 'Khu chế xuất góp phần xây dựng các ngành công nghiệp công nghệ cao làm động lực tăng trưởng và phát triển kinh tế.', answer: false },
+      { text: 'Khu chế xuất có vai trò quan trọng trong việc thúc đẩy thương mại và đầu tư, đẩy mạnh xuất khẩu, góp phần tăng nguồn thu ngân sách.', answer: true }
+    ],
+    explanation: '(Bài 13) a, d đúng. b) Sai (định hướng chuyên môn hoá là vai trò của trung tâm công nghiệp). c) Sai (xây dựng ngành công nghệ cao là vai trò của khu công nghệ cao).'
+  },
+  {
+    id: 'diali-b13-tf-3', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Khu công nghiệp sinh thái là một cộng đồng các doanh nghiệp sản xuất, dịch vụ hoạt động với mục tiêu bảo vệ môi trường. Hiện nay, mô hình phát triển này chính là giải pháp hiệu quả để xây dựng khu công nghiệp xanh, loại bỏ chất thải và giảm thiểu các tác động đến môi trường." (Nguồn: VIOIT)',
+    statements: [
+      { text: 'Phát triển khu công nghiệp sinh thái là hướng đến phát triển bền vững.', answer: true },
+      { text: 'Các doanh nghiệp trong khu công nghiệp sinh thái hợp tác với nhau để nâng cao hiệu quả kinh tế, xã hội toàn diện bằng việc quản lý tốt các vấn đề liên quan đến tài nguyên, môi trường.', answer: true },
+      { text: 'Khu công nghiệp bao gồm loại hình khu công nghiệp sinh thái và khu công nghiệp hỗ trợ.', answer: true },
+      { text: 'Tất cả các khu công nghiệp ở nước ta hiện nay đang chuyển đổi và xây dựng theo mô hình khu công nghiệp sinh thái.', answer: false }
+    ],
+    explanation: '(Bài 13) a, b, c đúng. d) Sai (chỉ đang chuyển đổi từng bước, còn có KCN đô thị dịch vụ, doanh nghiệp số, chính phủ số... không phải tất cả đều là KCN sinh thái).'
+  },
+  {
+    id: 'diali-b13-tf-4', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Đến nay, Khu công nghệ cao Hòa Lạc có 109 dự án đầu tư còn hiệu lực (trong đó có 95 dự án trong nước), với tổng vốn đầu tư đăng ký khoảng 115.500 tỷ đồng. Trong đó, có 74 dự án đầu tư vào phát triển công nghệ, sản xuất sản phẩm công nghệ cao: 33 dự án trong lĩnh vực công nghệ thông tin và điện tử viễn thông; 19 dự án trong lĩnh vực tự động hóa; 13 dự án trong lĩnh vực vật liệu mới; 9 dự án trong lĩnh vực công nghệ sinh học." (Nguồn: baovemoitruong.org.vn)',
+    statements: [
+      { text: 'Khu công nghệ cao Hòa Lạc có 14 dự án đầu tư nước ngoài còn hiệu lực.', answer: true },
+      { text: 'Số dự án đầu tư trong lĩnh vực công nghệ thông tin và điện tử viễn thông chiếm 44,6% dự án đầu tư còn hiệu lực.', answer: false },
+      { text: 'Khu công nghệ cao Hòa Lạc tập trung vào cả 4 lĩnh vực công nghệ thông tin, sinh học, vật liệu mới và tự động hoá.', answer: true },
+      { text: 'Khu công nghệ cao Hòa Lạc hiện tại vẫn gặp khó khăn trong quy hoạch phát triển do các quy định, chính sách chưa sát với thực tế, gây khó khăn cho doanh nghiệp.', answer: true }
+    ],
+    explanation: '(Bài 13) a) Đúng (109 − 95 = 14 dự án nước ngoài). b) Sai (33/109 ≈ 30,3%, không phải 44,6%; 33/74 ≈ 44,6% tổng dự án công nghệ cao thôi). c, d đúng.'
+  },
+  // Bài 13 — Phần III: Trả lời ngắn (3 câu)
+  {
+    id: 'diali-b13-short-1', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Biết số lượng các khu công nghiệp, khu chế xuất của vùng Đồng bằng sông Hồng năm 2006 là 22 khu, năm 2022 là 70 khu. Tính tốc độ tăng trưởng số lượng khu công nghiệp, khu chế xuất của vùng Đồng bằng sông Hồng trong giai đoạn 2006 - 2022 (làm tròn kết quả đến hàng đơn vị của %).',
+    answer: '318',
+    explanation: '(Bài 13) Tốc độ tăng trưởng = (70 / 22) × 100% ≈ 318,18% ≈ 318%.'
+  },
+  {
+    id: 'diali-b13-short-2', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Theo số liệu của Bộ Kế hoạch và Đầu tư, đến hết năm 2022 đã có 21 600 dự án đầu tư vào các khu công nghiệp đang hoạt động với tổng vốn đầu tư là 318 tỉ USD. Tính số vốn đầu tư trung bình cho mỗi dự án (làm tròn kết quả đến số thập phân thứ nhất của triệu USD).',
+    answer: '14.7',
+    explanation: '(Bài 13) 318 tỉ USD = 318 000 triệu USD. Trung bình mỗi dự án = 318 000 / 21 600 ≈ 14,72 ≈ 14,7 triệu USD.'
+  },
+  {
+    id: 'diali-b13-short-3', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Theo số liệu của Bộ Kế hoạch và Đầu tư, đến hết năm 2022 có hơn 21 600 dự án đầu tư vào các khu công nghiệp đang hoạt động trong đó có 11 200. Tính cơ cấu số dự án đầu tư nước ngoài vào các khu công nghiệp (làm tròn kết quả đến số thập phân thứ nhất của %).',
+    answer: '51.9',
+    explanation: '(Bài 13) Tỉ trọng = (11 200 / 21 600) × 100% ≈ 51,85% ≈ 51,9%.'
+  },
+
+  // --- BÀI 14: VAI TRÒ, CÁC NHÂN TỐ ẢNH HƯỞNG ĐẾN SỰ PHÁT TRIỂN VÀ PHÂN BỐ CÁC NGÀNH DỊCH VỤ (19 MCQ, 4 TF, 3 SHORT) ---
+  {
+    id: 'diali-b14-mcq-1', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Đối với đời sống xã hội, ngành dịch vụ có vai trò nào sau đây?',
+    options: ['Nâng cao trình độ sản xuất trong nước, tăng cường hội nhập.', 'Đẩy nhanh đổi mới sáng tạo, hỗ trợ các mô hình kinh tế mới.', 'Hỗ trợ thực hiện xóa đói, giảm nghèo ở miền núi và hải đảo.', 'Sử dụng hiệu quả tài nguyên thiên nhiên, bảo vệ môi trường.'],
+    answer: 2,
+    explanation: '(Bài 14) Đối với xã hội, dịch vụ tạo việc làm, nâng cao thu nhập và hỗ trợ xoá đói, giảm nghèo ở miền núi, hải đảo.'
+  },
+  {
+    id: 'diali-b14-mcq-2', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Đối với môi trường, ngành dịch vụ có vai trò nào sau đây?',
+    options: ['Nâng cao trình độ sản xuất trong nước, tăng cường hội nhập.', 'Hỗ trợ thực hiện xóa đói, giảm nghèo ở miền núi và hải đảo.', 'Đẩy nhanh đổi mới sáng tạo, hỗ trợ các mô hình kinh tế mới.', 'Sử dụng hiệu quả tài nguyên thiên nhiên, bảo vệ môi trường.'],
+    answer: 3,
+    explanation: '(Bài 14) Đối với môi trường, dịch vụ tác động tích cực đến việc sử dụng hiệu quả tài nguyên thiên nhiên, bảo vệ môi trường và phát triển bền vững.'
+  },
+  {
+    id: 'diali-b14-mcq-3', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Hoạt động dịch vụ phát triển mạnh ở khu vực nào sau đây?',
+    options: ['Trung du, miền núi.', 'Ven biển, các đảo.', 'Nông thôn, hải đảo.', 'Đồng bằng, đô thị.'],
+    answer: 3,
+    explanation: '(Bài 14) Hoạt động dịch vụ phát triển mạnh ở đồng bằng và các đô thị lớn nhờ dân đông, mức sống cao, hạ tầng tốt.'
+  },
+  {
+    id: 'diali-b14-mcq-4', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Ở nước ta, ngành dịch vụ phát triển mạnh ở các vùng nào sau đây?',
+    options: ['Trung du và miền núi Bắc Bộ.', 'Bắc Trung Bộ, Duyên hải Nam Trung Bộ.', 'Đồng bằng sông Cửu Long, Đông Nam Bộ.', 'Đông Nam Bộ, Đồng bằng sông Hồng.'],
+    answer: 3,
+    explanation: '(Bài 14) Đông Nam Bộ và Đồng bằng sông Hồng là hai vùng phát triển mạnh nhất các hoạt động dịch vụ của nước ta.'
+  },
+  {
+    id: 'diali-b14-mcq-6', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Tổng hợp các yếu tố ảnh hưởng đến sự phát triển và phân bố ngành dịch vụ ở nước ta là',
+    options: ['vị trí địa lí, điều kiện tự nhiên, điều kiện kinh tế - xã hội.', 'điều kiện tự nhiên, tài nguyên thiên nhiên, kinh tế - xã hội.', 'điều kiện kinh tế - xã hội, vị trí địa lí, nguồn vốn đầu tư.', 'tình hình kinh tế - xã hội, tự nhiên, vốn đầu tư nước ngoài.'],
+    answer: 0,
+    explanation: '(Bài 14) Các nhân tố ảnh hưởng tổng hợp gồm: vị trí địa lí, điều kiện tự nhiên (tài nguyên thiên nhiên) và điều kiện kinh tế - xã hội.'
+  },
+  {
+    id: 'diali-b14-mcq-7', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Yếu tố nào dưới đây giúp nước ta thuận lợi mở rộng thị trường xuất nhập khẩu, liên kết khu vực các tuyến du lịch, cung ứng dịch vụ...?',
+    options: ['Dân cư.', 'Thị trường.', 'Vị trí.', 'Chính sách.'],
+    answer: 2,
+    explanation: '(Bài 14) Vị trí địa lí nằm trong khu vực phát triển năng động, trên ngã tư đường hàng hải và hàng không quốc tế tạo thuận lợi cho thương mại, GTVT, du lịch.'
+  },
+  {
+    id: 'diali-b14-mcq-8', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Yếu tố nào dưới đây giúp nước ta phát triển nhiều loại hình du lịch đa dạng?',
+    options: ['Dân cư.', 'Hạ tầng.', 'Vị trí.', 'Địa hình.'],
+    answer: 3,
+    explanation: '(Bài 14) Địa hình đa dạng kết hợp khung cảnh thiên nhiên đẹp giúp phát triển nhiều loại hình du lịch trên núi, biển đảo.'
+  },
+  {
+    id: 'diali-b14-mcq-9', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Địa hình nước ta ảnh hưởng như thế nào đến việc phát triển ngành du lịch?',
+    options: ['Địa hình bị chia cắt khó khăn cho việc di chuyển.', 'Gây khó khăn cho việc xây dựng đường giao thông.', 'Thuận lợi phát triển loại hình du lịch núi, biển đảo.', 'Chỉ ảnh hưởng đến việc xây dựng các cảng nước sâu.'],
+    answer: 2,
+    explanation: '(Bài 14) Địa hình đa dạng kết hợp cảnh quan đẹp tạo thuận lợi phát triển các loại hình du lịch núi, biển đảo.'
+  },
+  {
+    id: 'diali-b14-mcq-10', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Yếu tố nào dưới đây giúp cho hoạt động dịch vụ diễn ra quanh năm?',
+    options: ['Dân cư.', 'Khí hậu.', 'Vị trí.', 'Địa hình.'],
+    answer: 1,
+    explanation: '(Bài 14) Khí hậu nhiệt đới ẩm gió mùa giúp các hoạt động dịch vụ diễn ra thuận lợi quanh năm.'
+  },
+  {
+    id: 'diali-b14-mcq-11', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Yếu tố nào dưới đây tạo điều kiện phát triển giao thông đường thủy và buôn bán, du lịch trên sông?',
+    options: ['Sông hồ.', 'Khí hậu.', 'Vị trí.', 'Địa hình.'],
+    answer: 0,
+    explanation: '(Bài 14) Mạng lưới sông, hồ dày đặc tạo điều kiện phát triển giao thông đường thuỷ, buôn bán và du lịch trên sông.'
+  },
+  {
+    id: 'diali-b14-mcq-12', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các vườn quốc gia như Cúc Phương, Bạch Mã, Côn Đảo thuận lợi cho loại hình du lịch nào?',
+    options: ['Du lịch nghỉ dưỡng.', 'Du lịch sinh thái.', 'Du lịch mạo hiểm.', 'Du lịch văn hoá.'],
+    answer: 1,
+    explanation: '(Bài 14) Hệ thống các vườn quốc gia là cơ sở để phát triển du lịch sinh thái.'
+  },
+  {
+    id: 'diali-b14-mcq-13', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Yếu tố nào sau đây có tác động mạnh mẽ đến sự phân bố ngành dịch vụ?',
+    options: ['Vị trí địa lí và tài nguyên thiên nhiên.', 'Lịch sử văn hóa, chính sách phát triển.', 'Giao thông vận tải, tài nguyên nước.', 'Sự phân bố dân cư, phát triển kinh tế.'],
+    answer: 3,
+    explanation: '(Bài 14) Sự phân bố dân cư và trình độ phát triển kinh tế là nhân tố quyết định sự phát triển và phân bố ngành dịch vụ.'
+  },
+  {
+    id: 'diali-b14-mcq-14', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Trình độ phát triển kinh tế ảnh hưởng đến sự phát triển của ngành dịch vụ thông qua',
+    options: ['quy mô, chất lượng và phân bố dịch vụ.', 'quy mô, cơ cấu và chất lượng dịch vụ.', 'phân bố, quy mô và cơ cấu dịch vụ.', 'chất lượng, phân bố và quy mô dịch vụ.'],
+    answer: 1,
+    explanation: '(Bài 14) Trình độ phát triển kinh tế là nhân tố chủ yếu ảnh hưởng tới quy mô, cơ cấu và chất lượng dịch vụ (tr.106).'
+  },
+  {
+    id: 'diali-b14-mcq-15', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Điều gì gây trở ngại cho việc hội nhập và nâng cao hiệu quả của các ngành dịch vụ ở một số vùng và địa phương?',
+    options: ['Sự khác biệt về trình độ phát triển.', 'Sự thiếu hụt nguồn cung lao động.', 'Sự cạnh tranh từ nước láng giềng.', 'Cơ sở hạ tầng chưa có sự phát triển.'],
+    answer: 0,
+    explanation: '(Bài 14) Trình độ phát triển kinh tế giữa các nơi có sự khác nhau gây trở ngại cho việc hội nhập và nâng cao hiệu quả ngành dịch vụ (tr.106).'
+  },
+  {
+    id: 'diali-b14-mcq-16', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Sự phân bố các ngành dịch vụ tiêu dùng thường gắn bó mật thiết với',
+    options: ['trung tâm công nghiệp.', 'ngành kinh tế mũi nhọn.', 'sự phân bố dân cư.', 'ngành kinh tế trọng điểm.'],
+    answer: 2,
+    explanation: '(Bài 14) Dịch vụ tiêu dùng phục vụ trực tiếp nhu cầu người dân nên gắn bó mật thiết với sự phân bố dân cư.'
+  },
+  {
+    id: 'diali-b14-mcq-17', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nhân tố nào dưới đây thúc đẩy nâng cao chất lượng dịch vụ mà mở rộng loại hình dịch vụ?',
+    options: ['Dân cư.', 'Thị trường.', 'Vị trí địa lí.', 'Chính sách.'],
+    answer: 1,
+    explanation: '(Bài 14) Thị trường trong nước lớn và đa dạng, nhu cầu tăng thúc đẩy nâng cao chất lượng và mở rộng các loại hình dịch vụ (tr.107).'
+  },
+  {
+    id: 'diali-b14-mcq-18', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nhân tố nào dưới đây góp phần thu hút vốn đầu tư và nâng cao chất lượng, hiệu quả ngành dịch vụ?',
+    options: ['Khoa học - công nghệ.', 'Vị trí, điều kiện tự nhiên.', 'Cơ sở vật chất - kĩ thuật.', 'Đường lối chính sách.'],
+    answer: 2,
+    explanation: '(Bài 14) Cơ sở hạ tầng, cơ sở vật chất - kĩ thuật không ngừng nâng cấp giúp thu hút đầu tư và nâng cao chất lượng, hiệu quả ngành dịch vụ (tr.106–107).'
+  },
+  {
+    id: 'diali-b14-mcq-19', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nhân tố nào sau đây làm thay đổi phương thức sản xuất và xuất hiện nhiều loại hình dịch vụ mới?',
+    options: ['Vị trí địa lí, thị trường.', 'Chính sách phát triển.', 'Đặc điểm dân số.', 'Khoa học - công nghệ.'],
+    answer: 3,
+    explanation: '(Bài 14) Thành tựu khoa học - công nghệ, công nghệ số, kinh tế số làm thay đổi toàn diện phương thức sản xuất và xuất hiện nhiều loại hình dịch vụ mới.'
+  },
+  {
+    id: 'diali-b14-mcq-20', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Những cải cách chính sách nào cần thiết để khai phá tiềm năng của khu vực dịch vụ ở Việt Nam?',
+    options: ['Giảm sự cạnh tranh trong nước, tăng cường đầu tư nước ngoài.', 'Tăng cường quy mô doanh nghiệp, đẩy mạnh việc cạnh tranh.', 'Xóa bỏ rào cản về thương mại, tăng cường khả năng cạnh tranh.', 'Phát triển các ngành dịch vụ có giá trị tăng cao, thu hút vốn đầu tư.'],
+    answer: 2,
+    explanation: '(Bài 14) Theo bảng đáp án đề gốc: C (xoá bỏ rào cản về thương mại, tăng cường khả năng cạnh tranh).'
+  },
+  // Bài 14 — Phần II: Đúng / Sai (4 câu)
+  {
+    id: 'diali-b14-tf-1', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Ngành dịch vụ đóng vai trò quan trọng đối với việc tạo ra GDP của cả nước. Các hoạt động dịch vụ như du lịch, giáo dục, y tế, ngân hàng và các dịch vụ khác đóng góp lớn vào tổng sản phẩm quốc nội. Cùng với sự phát triển của nền kinh tế, ngành dịch vụ đã chiếm một tỉ trọng ngày càng lớn trong GDP, phản ánh sự chuyển đổi từ kinh tế sản xuất sang kinh tế dịch vụ của đất nước."',
+    statements: [
+      { text: 'Ngành dịch vụ góp phần thúc đẩy công nghiệp hóa, hiện đại hóa.', answer: true },
+      { text: 'Khu vực sản xuất vật chất trong nước ngày càng giảm sút, đóng góp không đáng kể vào GDP.', answer: false },
+      { text: 'Hoạt động của ngành dịch vụ giúp đẩy nhanh đổi mới sáng tạo và hỗ trợ các mô hình kinh tế mới.', answer: true },
+      { text: 'Sự chuyển đổi sang kinh tế dịch vụ làm mất cân đối trong thu nhập GDP.', answer: false }
+    ],
+    explanation: '(Bài 14) a, c đúng. b) Sai (công nghiệp - xây dựng vẫn đóng góp lớn và tăng trưởng mạnh). d) Sai (phản ánh xu hướng chuyển dịch tích cực).'
+  },
+  {
+    id: 'diali-b14-tf-2', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Khi thu nhập của người dân tăng lên, nhu cầu về các dịch vụ như du lịch, y tế, giáo dục và tài chính cũng tăng theo. Đặc biệt, ở các đô thị lớn như Hà Nội và TP. Hồ Chí Minh, nhu cầu về các dịch vụ tiện ích, giải trí và chăm sóc sức khỏe rất cao, tạo điều kiện cho ngành dịch vụ phát triển mạnh mẽ."',
+    statements: [
+      { text: 'Ở nước ta các đô thị lớn thường là các trung tâm dịch vụ lớn.', answer: true },
+      { text: 'Dân cư đông đúc, mức thu nhập của người dân cao ở thành thị đã làm phong phú thêm các hoạt động dịch vụ.', answer: true },
+      { text: 'Điều kiện kinh tế - xã hội có ảnh hưởng quyết định đến sự phát triển và phân bố của ngành dịch vụ.', answer: true },
+      { text: 'Sử dụng công nghệ hiện đại, công nghệ số trong ngành dịch vụ không làm thay đổi toàn diện hoạt động dịch vụ ở nước ta.', answer: false }
+    ],
+    explanation: '(Bài 14) a, b, c đúng. d) Sai (công nghệ hiện đại, công nghệ số làm thay đổi toàn diện hoạt động dịch vụ từ sản xuất đến cung ứng).'
+  },
+  {
+    id: 'diali-b14-tf-3', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Điểm sáng của bức tranh kinh tế là khu vực dịch vụ được khôi phục và tăng trưởng mạnh mẽ. Năm 2023, khu vực dịch vụ tăng 7,29%, đóng góp 49,91% vào tổng cơ cấu GDP của nền kinh tế. Một số ngành dịch vụ thị trường có tỉ trọng lớn, đóng góp nhiều vào tốc độ tăng tổng giá trị tăng thêm toàn nền kinh tế như: Bán buôn và bán lẻ tăng 8,82% so với năm trước; ngành vận tải, kho bãi tăng 9,18%; hoạt động tài chính, ngân hàng và bảo hiểm tăng 6,24%; dịch vụ lưu trú và ăn uống tăng 12,24%." (Nguồn: vnmedia.vn)',
+    statements: [
+      { text: 'Ngành dịch vụ có đóng góp lớn nhất trong tổng cơ cấu GDP của nền kinh tế nước ta năm 2023.', answer: true },
+      { text: 'Trong số các ngành dịch vụ, dịch vụ bán buôn bán lẻ có mức tăng trưởng lớn nhất.', answer: false },
+      { text: 'Ngành dịch vụ lưu trú và ăn uống có mức tăng mạnh là do sự phục hồi và phát triển mạnh của ngành du lịch sau thời gian dịch bệnh.', answer: true },
+      { text: 'Các ngành dịch vụ đều đạt mức tăng trưởng cao tuy nhiên vẫn chưa thể trở thành bệ đỡ của nền kinh tế do tính chất không ổn định của ngành.', answer: false }
+    ],
+    explanation: '(Bài 14) a) Đúng (49,91%). b) Sai (lưu trú và ăn uống tăng mạnh nhất: 12,24% > 8,82%). c) Đúng. d) Sai.'
+  },
+  {
+    id: 'diali-b14-tf-4', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Theo bảng xếp hạng của Agility 2022, thị trường logistics Việt Nam được xếp hạng thứ 11 trong nhóm 50 thị trường logistics mới nổi toàn cầu. Tỉ lệ tăng trưởng kép hàng năm (CAGR) giai đoạn 2022 - 2027 của thị trường logistics Việt Nam được dự báo đạt mức 5,5%. Ông Đào Trọng Khoa, Phó Chủ tịch VLA cũng cho biết, ngành dịch vụ logistics Việt Nam trong thời gian vừa qua tăng trưởng ở mức 14% - 16%, là mức rất cao so với bình quân thế giới từ 4% - 5%." (Nguồn: vla.com.vn)',
+    statements: [
+      { text: 'Ngành logistic của Việt Nam có tốc độ tăng trưởng nhanh.', answer: true },
+      { text: 'Thương mại điện tử phát triển thúc đẩy các hình thức dịch vụ logistics tiên tiến.', answer: true },
+      { text: 'Ngành dịch vụ logistics ứng dụng khoa học - công nghệ, đổi mới, sáng tạo và thực hiện chuyển đổi số rất hiệu quả nên khả năng cạnh tranh cao.', answer: false },
+      { text: 'Thách thức rất lớn đối với ngành logistics hiện nay là chuyển đổi mô hình kinh doanh.', answer: true }
+    ],
+    explanation: '(Bài 14) a, b, d đúng. c) Sai (theo đáp án đề gốc: S — chuyển đổi số và năng lực cạnh tranh logistics vẫn đang tiếp tục hoàn thiện).'
+  },
+  // Bài 14 — Phần III: Trả lời ngắn (3 câu)
+  {
+    id: 'diali-b14-short-1', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Giá trị sản xuất của ngành dịch vụ trong cơ cấu GDP của nước ta năm 2022 là 2 404 506 tỉ đồng, năm 2023 là 2 568 458 tỉ đồng. Tính chỉ số phát triển của ngành dịch vụ năm 2023 so với năm 2022 (làm tròn kết quả đến hàng đơn vị của %).',
+    answer: '107',
+    explanation: '(Bài 14) Chỉ số phát triển = (2 568 458 / 2 404 506) × 100% ≈ 106,82% ≈ 107%.'
+  },
+  {
+    id: 'diali-b14-short-2', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Năm 2022, tổng giá trị sản phẩm ngành dịch vụ nước ta là 3 932,5 nghìn tỉ đồng, trong đó dịch vụ vận tải, kho bãi đạt 442,4 nghìn tỉ đồng. Tính tỉ trọng giá trị ngành dịch vụ vận tải, kho bãi trong cơ cấu giá trị sản phẩm ngành dịch vụ nước ta (làm tròn kết quả đến hàng đơn vị của %).',
+    answer: '11',
+    explanation: '(Bài 14) Tỉ trọng = (442,4 / 3 932,5) × 100% ≈ 11,25% ≈ 11%.'
+  },
+  {
+    id: 'diali-b14-short-3', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Năm 2020, tổng GDP nước ta là 7 592 nghìn tỉ đồng, trong đó GDP của dịch vụ chiếm 44,3%. Tính giá trị GDP của ngành dịch vụ năm 2020 (làm tròn kết quả đến hàng đơn vị của nghìn tỉ đồng).',
+    answer: '3363',
+    explanation: '(Bài 14) Giá trị GDP dịch vụ = 7 592 × 44,3% ≈ 3 363,26 ≈ 3 363 nghìn tỉ đồng.'
+  },
+
+  // --- BÀI 15: GIAO THÔNG VẬN TẢI VÀ BƯU CHÍNH VIỄN THÔNG (25 MCQ, 5 TF, 5 SHORT) ---
+  {
+    id: 'diali-b15-mcq-1', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Ở nước ta, loại đường có khối lượng vận chuyển hành khách và hàng hoá lớn nhất là',
+    options: ['đường biển.', 'đường ô tô.', 'đường sắt.', 'đường hàng không.'],
+    answer: 1,
+    explanation: '(Bài 15) Đường ô tô là loại hình giao thông có khối lượng vận chuyển hành khách và hàng hoá lớn nhất nước ta.'
+  },
+  {
+    id: 'diali-b15-mcq-2', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Trục đường bộ xuyên quốc gia có ý nghĩa thúc đẩy phát triển kinh tế - xã hội của phía tây nước ta là',
+    options: ['đường Hồ Chí Minh.', 'quốc lộ 9.', 'quốc lộ 26.', 'đường 14C.'],
+    answer: 0,
+    explanation: '(Bài 15) Đường Hồ Chí Minh có ý nghĩa thúc đẩy phát triển kinh tế - xã hội dải đất phía tây đất nước.'
+  },
+  {
+    id: 'diali-b15-mcq-3', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Có giá trị hàng đầu trong việc tạo mối liên kết kinh tế quan trọng giữa các vùng của nước ta là các tuyến',
+    options: ['giao thông hướng bắc - nam.', 'giao thông hướng tây - đông.', 'đường biển hướng quốc tế.', 'vận tải biển chuyên môn hoá.'],
+    answer: 0,
+    explanation: '(Bài 15) Theo bảng đáp án đề gốc: A (các tuyến giao thông hướng bắc - nam như Quốc lộ 1, đường Hồ Chí Minh, đường sắt Thống Nhất).'
+  },
+  {
+    id: 'diali-b15-mcq-4', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Tuyến đường bộ nào quan trọng nhất ở nước ta?',
+    options: ['Quốc lộ 18.', 'Quốc lộ 1.', 'Quốc lộ 5.', 'Quốc lộ 14.'],
+    answer: 1,
+    explanation: '(Bài 15) Quốc lộ 1 ở phía đông là tuyến đường xương sống của hệ thống đường bộ nước ta.'
+  },
+  {
+    id: 'diali-b15-mcq-5', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Hoạt động vận tải nào tiêu thụ năng lượng lớn nhất trong ngành giao thông vận tải?',
+    options: ['Vận tải đường sắt.', 'Vận tải đường bộ.', 'Vận tải đường thủy.', 'Vận tải hàng không.'],
+    answer: 1,
+    explanation: '(Bài 15) Theo bảng đáp án đề gốc: B (vận tải đường bộ chiếm khối lượng vận chuyển lớn nhất nên tổng lượng năng lượng tiêu thụ rất cao).'
+  },
+  {
+    id: 'diali-b15-mcq-6', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Chất lượng hạ tầng và an toàn đường sắt được nâng lên là do',
+    options: ['tốc độ di chuyển được cải thiện.', 'phương tiện đang được nâng cấp.', 'nâng cao trình độ đội ngũ phục vụ.', 'ứng dụng khoa học - công nghệ.'],
+    answer: 3,
+    explanation: '(Bài 15) Chất lượng hạ tầng và an toàn đường sắt được nâng lên nhờ hiện đại hoá, ứng dụng thành tựu khoa học - công nghệ (tr.111 & tr.114).'
+  },
+  {
+    id: 'diali-b15-mcq-7', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các tuyến đường sắt nước ta chủ yếu bắt đầu từ',
+    options: ['Hải Phòng.', 'Hà Nội.', 'Đà Nẵng.', 'Thành phố Hồ Chí Minh.'],
+    answer: 1,
+    explanation: '(Bài 15) Các tuyến đường sắt tập trung chủ yếu ở miền Bắc, phần lớn xuất phát từ đầu mối Hà Nội (Hà Nội - Hải Phòng, Hà Nội - Lào Cai, Hà Nội - Lạng Sơn, Thống Nhất).'
+  },
+  {
+    id: 'diali-b15-mcq-8', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các tuyến đường sắt ở nước ta tập trung nhiều nhất ở vùng nào sau đây?',
+    options: ['Tây Nguyên.', 'Đồng bằng sông Cửu Long.', 'Đông Nam Bộ.', 'Đồng bằng sông Hồng.'],
+    answer: 3,
+    explanation: '(Bài 15) Các tuyến đường sắt nước ta tập trung nhiều nhất ở miền Bắc, đặc biệt là vùng Đồng bằng sông Hồng.'
+  },
+  {
+    id: 'diali-b15-mcq-9', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Tuyến vận tải đường sắt quan trọng nhất nước ta là',
+    options: ['Hà Nội - Đồng Đăng.', 'đường sắt Thống Nhất.', 'Hà Nội - Lào Cai.', 'Hà Nội - Hải Phòng.'],
+    answer: 1,
+    explanation: '(Bài 15) Đường sắt Bắc - Nam (đường sắt Thống Nhất) là tuyến đường sắt trục chính quan trọng nhất nước ta.'
+  },
+  {
+    id: 'diali-b15-mcq-10', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các tuyến đường sắt cao tốc và đường sắt đô thị được phát triển ở',
+    options: ['Hà Nội và Hải Phòng.', 'Hải Phòng và TP. Hồ Chí Minh.', 'Đà Nẵng và TP. Hồ Chí Minh.', 'Hà Nội và TP. Hồ Chí Minh.'],
+    answer: 3,
+    explanation: '(Bài 15) Đường sắt đô thị được phát triển ở Hà Nội (Cát Linh - Hà Đông) và TP. Hồ Chí Minh (Bến Thành - Suối Tiên).'
+  },
+  {
+    id: 'diali-b15-mcq-11', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Trong vận tải hành khách và hàng hoá, giao thông vận tải đường sắt là loại hình',
+    options: ['có vai trò quan trọng nhất trong các loại.', 'chiếm tỉ trọng cao và có xu hướng giảm.', 'có tỉ trọng cao hơn các loại đường khác.', 'chiếm tỉ trọng thấp và có xu hướng tăng.'],
+    answer: 3,
+    explanation: '(Bài 15) Theo bảng đáp án đề gốc: D (chiếm tỉ trọng thấp trong tổng khối lượng vận chuyển).'
+  },
+  {
+    id: 'diali-b15-mcq-12', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các tuyến đường thuỷ nội địa ở khu vực phía bắc kết nối trung tâm kinh tế Hà Nội với cảng biển cửa ngõ quốc tế',
+    options: ['Thái Nguyên.', 'Nam Định.', 'Hải Phòng.', 'Quảng Ninh.'],
+    answer: 2,
+    explanation: '(Bài 15) Các tuyến thuỷ nội địa phía Bắc kết nối trung tâm kinh tế Hà Nội với cảng biển cửa ngõ quốc tế Hải Phòng (tr.111).'
+  },
+  {
+    id: 'diali-b15-mcq-13', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cảng sông lớn ở khu vực phía nam nước ta là',
+    options: ['Khuyến Lương.', 'Gia Đức.', 'Cống Sơn.', 'Long Bình.'],
+    answer: 3,
+    explanation: '(Bài 15) Ở phía Nam có các cảng sông lớn là Long Bình (TP. Hồ Chí Minh), Bến Lức (Long An) (tr.111).'
+  },
+  {
+    id: 'diali-b15-mcq-14', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Ngành vận tải đường biển chiếm tỉ trọng lớn nhất trong cơ cấu khối lượng luân chuyển hàng hóa ở nước ta chủ yếu là do',
+    options: ['vận chuyển trên các tuyến có chiều dài lớn.', 'có thời gian vận chuyển hàng hóa kéo dài.', 'chở được những hàng hóa nặng, cồng kềnh.', 'có các đội tàu vận chuyển hàng trọng tải lớn.'],
+    answer: 0,
+    explanation: '(Bài 15) Đường biển đứng đầu về khối lượng luân chuyển hàng hoá chủ yếu do vận chuyển trên các tuyến có chiều dài lớn (tr.114).'
+  },
+  {
+    id: 'diali-b15-mcq-15', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Hai cảng loại đặc biệt ở nước ta hiện nay là',
+    options: ['Hải Phòng và Bà Rịa - Vũng Tàu.', 'Vân Phong và Bà Rịa - Vũng Tàu.', 'Quy Nhơn và Bà Rịa - Vũng Tàu.', 'Chân Mây và Bà Rịa - Vũng Tàu.'],
+    answer: 0,
+    explanation: '(Bài 15) Hai cảng biển loại đặc biệt của nước ta là Hải Phòng và Bà Rịa - Vũng Tàu (tr.112).'
+  },
+  {
+    id: 'diali-b15-mcq-16', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Yếu tố nào sau đây là chủ yếu thúc đẩy việc phát triển giao thông vận tải biển nước ta hiện nay?',
+    options: ['Vùng biển rộng, bờ biển dài.', 'Nhiều vũng, vịnh sâu, kín gió.', 'Hoạt động du lịch phát triển.', 'Hội nhập toàn cầu sâu, rộng.'],
+    answer: 3,
+    explanation: '(Bài 15) Hội nhập toàn cầu sâu rộng, mở rộng xuất nhập khẩu với các nước là nhân tố chủ yếu thúc đẩy vận tải biển phát triển (tr.114).'
+  },
+  {
+    id: 'diali-b15-mcq-17', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Đối với giao thông vận tải biển hiện nay, giảm chi phí logistics là rất cần thiết vì',
+    options: ['chi phí cao, giảm khả năng cạnh tranh hàng hóa.', 'giảm chi phí, tiết kiệm chi phí thủ tục hành chính.', 'giảm thủ tục hành chính, thuận lợi cho doanh nghiệp.', 'tạo thuận lợi cho doanh nghiệp, thu hút vốn đầu tư.'],
+    answer: 0,
+    explanation: '(Bài 15) Theo bảng đáp án đề gốc: A (hiện nay chi phí logistics còn cao làm giảm khả năng cạnh tranh của hàng hoá nên rất cần giảm chi phí).'
+  },
+  {
+    id: 'diali-b15-mcq-18', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các cảng hàng không là cửa ngõ quốc tế và đầu mối vận tải hàng không lớn của nước ta là',
+    options: ['Nội Bài, Phú Bài, Tân Sơn Nhất.', 'Nội Bài, Cần Thơ, Tân Sơn Nhất.', 'Nội Bài, Đà Nẵng, Tân Sơn Nhất.', 'Nội Bài, Vân Đồn, Tân Sơn Nhất.'],
+    answer: 2,
+    explanation: '(Bài 15) Ba cảng hàng không quốc tế lớn nhất nước ta là Nội Bài (Hà Nội), Đà Nẵng và Tân Sơn Nhất (TP. Hồ Chí Minh).'
+  },
+  {
+    id: 'diali-b15-mcq-19', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Số lượng hành khách vận chuyển đường hàng không',
+    options: ['thứ 4 trong các loại đường.', 'đứng thứ hai sau đường bộ.', 'đứng thứ hai sau đường biển.', 'đứng sau đường bộ, đường biển.'],
+    answer: 1,
+    explanation: '(Bài 15) Theo mục kiến thức vận dụng tr.114: vận tải hàng không có số lượng hành khách vận chuyển chỉ đứng sau ngành vận tải đường bộ.'
+  },
+  {
+    id: 'diali-b15-mcq-20', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Các doanh nghiệp vận tải hiện nay',
+    options: ['tăng nhanh về số lượng, cải thiện tốt về chất lượng.', 'giảm sút về số lượng, chất lượng không có thay đổi.', 'không thay đổi số lượng, chất lượng vẫn giữ nguyên.', 'tăng nhanh về số lượng, chất lượng không thay đổi.'],
+    answer: 0,
+    explanation: '(Bài 15) Các doanh nghiệp vận tải phát triển nhanh về số lượng và không ngừng cải thiện chất lượng dịch vụ.'
+  },
+  {
+    id: 'diali-b15-mcq-21', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nhận định nào sau đây đúng với tình hình phát triển của ngành bưu chính viễn thông ở nước ta hiện nay?',
+    options: ['Ngành đóng vai trò quan trọng vào mục tiêu chuyển đổi số quốc gia.', 'Mạng lưới bưu chính chỉ phát triển và phân bố ở các thành phố lớn.', 'Ngành viễn thông có lịch sử phát triển lâu đời, các loại hình đa dạng.', 'Chuyển phát nhanh là loại hình dịch vụ mới của ngành viễn thông.'],
+    answer: 0,
+    explanation: '(Bài 15) Bưu chính viễn thông đang phát triển theo hướng chuyển đổi số và đóng vai trò quan trọng trong chuyển đổi số quốc gia.'
+  },
+  {
+    id: 'diali-b15-mcq-22', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Khó khăn chung mà các doanh nghiệp bưu chính thường gặp trong quá trình hiện đại hóa mạng lưới cung cấp dịch vụ là gì?',
+    options: ['Thiếu hụt tài chính, thiếu sự hỗ trợ từ Chính phủ.', 'Vấn đề con người, chuyển đổi quy trình làm việc.', 'Khả năng tiếp thu công nghệ, quy trình làm việc.', 'Tư tưởng bao cấp, khả năng sáng tạo của công nhân.'],
+    answer: 1,
+    explanation: '(Bài 15) Theo bảng đáp án đề gốc: B (vấn đề con người và chuyển đổi quy trình làm việc).'
+  },
+  {
+    id: 'diali-b15-mcq-23', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nguyên nhân chủ yếu làm cho ngành giao thông vận tải và thông tin liên lạc nước ta có vai trò đặc biệt quan trọng là do',
+    options: ['kinh tế - xã hội đang phát triển theo chiều rộng.', 'sự mở cửa, hội nhập, phát triển kinh tế thị trường.', 'đời sống của nhân dân đang dần được ổn định.', 'nhu cầu phát triển kinh tế - xã hội vùng núi.'],
+    answer: 1,
+    explanation: '(Bài 15) Theo tr.113: nguyên nhân chủ yếu là do sự mở cửa, hội nhập và phát triển kinh tế thị trường.'
+  },
+  {
+    id: 'diali-b15-mcq-24', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Nước ta phải phát triển ngành viễn thông chủ yếu là do',
+    options: ['xu thế mở cửa, phục vụ cho ngành du lịch biển.', 'xu thế hội nhập, tiếp cận nền văn minh hiện đại.', 'phục vụ nhu cầu người dân, hoạt động sản xuất.', 'phục vụ ngành hàng không và giao thông vận tải.'],
+    answer: 1,
+    explanation: '(Bài 15) Theo bảng đáp án đề gốc: B (đáp ứng xu thế mở cửa, hội nhập và nâng cao chất lượng cuộc sống).'
+  },
+  {
+    id: 'diali-b15-mcq-25', type: 'mcq', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Hướng phát triển ngành viễn thông nước ta tập trung vào',
+    options: ['dịch vụ điện thoại, Internet, dịch vụ mạng.', 'doanh thu viễn thông, hạ tầng, an ninh mạng.', 'chuyển đổi số, công nghệ cao, an ninh mạng.', 'vệ tinh, cáp quang, mạng viễn thông quốc tế.'],
+    answer: 2,
+    explanation: '(Bài 15) Hướng phát triển ngành viễn thông nước ta là đẩy mạnh chuyển đổi số, đầu tư vào công nghệ cao và đảm bảo an ninh mạng (tr.113 & tr.115).'
+  },
+  // Bài 15 — Phần II: Đúng / Sai (5 câu)
+  {
+    id: 'diali-b15-tf-1', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Tin từ Cục Hàng hải Việt Nam, 10 tháng đầu năm 2023, tổng khối lượng hàng hóa thông qua cảng biển đang có chiều hướng thay đổi tích cực. Theo đó, khối lượng hàng hóa thông qua cảng biển ước đạt 624,559 triệu tấn, tăng 3% so với cùng kỳ năm 2022." (Nguồn: baochinhphu.vn)',
+    statements: [
+      { text: 'Ngành vận tải đường biển đứng đầu các ngành vận tải ở nước ta về khối lượng vận chuyển hàng hóa.', answer: false },
+      { text: 'Hệ thống cảng biển nước ta không ngừng phát triển phục vụ xuất, nhập khẩu hàng hóa.', answer: true },
+      { text: 'Vùng Bắc Trung Bộ là nơi lý tưởng nhất nước ta xây cảng nước sâu.', answer: false },
+      { text: 'Vận tải đường biển có đóng góp quan trọng cho sự tăng trưởng của nền kinh tế nước nhà.', answer: true }
+    ],
+    explanation: '(Bài 15) a) Sai (đường biển đứng đầu về khối lượng luân chuyển; đường bộ đứng đầu về khối lượng vận chuyển). b, d đúng. c) Sai (Duyên hải Nam Trung Bộ có nhiều vũng, vịnh sâu thuận lợi xây cảng nước sâu nhất).'
+  },
+  {
+    id: 'diali-b15-tf-2', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Đến đầu tháng 8/2024, sau 3,5 năm khởi công xây dựng, hình hài dự án Cảng hàng không quốc tế Long Thành đang dần lộ diện. Đây là đại công trình đồ sộ nhất trong lịch sử ngành giao thông vận tải, xây dựng nước ta. Dự kiến, sân bay Long Thành sẽ hoàn thành, đưa vào khai thác trong năm 2026." (Nguồn: baoxaydung.com.vn)',
+    statements: [
+      { text: 'Với mức công suất lên đến 100 triệu hành khách/năm, Long Thành sẽ trở thành sân bay lớn nhất nước ta trong tương lai.', answer: true },
+      { text: 'Sân bay Long Thành nằm ở Thành phố Hồ Chí Minh.', answer: false },
+      { text: 'Sân bay đi vào hoạt động sẽ có đóng góp không nhỏ vào quy mô GDP nước ta và tạo ra nhiều việc làm.', answer: true },
+      { text: 'Vận tải hàng không ở nước ta có tốc độ phát triển nhanh về số lượng hành khách vận chuyển (chỉ đứng sau ngành vận tải đường bộ và đường biển).', answer: false }
+    ],
+    explanation: '(Bài 15) a, c đúng. b) Sai (Sân bay Long Thành nằm ở tỉnh Đồng Nai). d) Sai (vận tải hành khách hàng không chỉ đứng sau đường bộ).'
+  },
+  {
+    id: 'diali-b15-tf-3', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Dự án đường sắt đô thị Cát Linh - Hà Đông có tổng chiều dài tuyến chính 13,05 km, toàn bộ đi trên cao. Công trình được thiết kế tốc độ tối đa 80 km/h, tốc độ khai thác 35 km/h. Thời gian chạy tàu từ Cát Linh đến Hà Đông và ngược lại là 23,63 phút. Dự án đã đưa vào vận hành thương mại từ ngày 6/11/2021." (Nguồn: taichinhdoanhnghiep.net.vn)',
+    statements: [
+      { text: 'Đường sắt đô thị Cát Linh - Hà Đông nằm ở thành phố Hải Phòng.', answer: false },
+      { text: 'Đường sắt đô thị là một kiểu vận tải hành khách đường sắt có tốc độ cao hơn nhiều so với đường sắt thông thường.', answer: false },
+      { text: 'Đường sắt đô thị bao gồm đường tàu điện ngầm, đường tàu điện đi trên mặt đất, đường tàu điện trên cao, đường xe điện bánh sắt và đường sắt một ray tự động dẫn hướng.', answer: true },
+      { text: 'Hoạt động của đường sắt đô thị thúc đẩy phát triển giao thông công cộng, mở ra không gian phát triển đô thị theo đúng xu thế của các nước trên thế giới.', answer: true }
+    ],
+    explanation: '(Bài 15) a) Sai (nằm ở Hà Nội). b) Sai (đáp án đề gốc: S — tốc độ khai thác chỉ ~35 km/h, tối đa 80 km/h). c, d đúng.'
+  },
+  {
+    id: 'diali-b15-tf-4', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"Ngày 1/7/2024 vừa qua, tại trụ sở tập đoàn Mediterranean Shipping Company S.A (MSC) tại Geneva - Thụy Sỹ, Công ty cổ phần Cảng Hải Phòng đã kí kết thỏa thuận thành lập liên doanh khai thác cảng với Công ty Terminal Investment Limited (TIL), công ty con chuyên về khai thác và đầu tư cảng container của MSC." (Nguồn: haiphongport.com.vn)',
+    statements: [
+      { text: 'Thỏa thuận này thuộc lĩnh vực phát triển cơ sở hạ tầng cảng biển và dịch vụ logistics.', answer: true },
+      { text: 'Thỏa thuận liên doanh này mở ra nhiều cơ hội hợp tác mới, góp phần thúc đẩy phát triển ngành hàng hải Việt Nam.', answer: true },
+      { text: 'Thỏa thuận này giúp đáp ứng nhu cầu xuất nhập khẩu hàng hóa của khu vực miền Bắc trực tiếp đến các thị trường châu Âu, châu Mỹ.', answer: true },
+      { text: 'Thỏa thuận này nhằm mục đích đáp ứng nhu cầu đi lại của khách nội địa và quốc tế, thúc đẩy kinh tế cả nước phát triển.', answer: false }
+    ],
+    explanation: '(Bài 15) a, b, c đúng. d) Sai (chủ yếu phục vụ vận tải hàng hoá container xuất nhập khẩu, không phải đi lại hành khách).'
+  },
+  {
+    id: 'diali-b15-tf-5', type: 'tf', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho thông tin sau:\n"CEO Tim Cook đã công bố một tính năng mạnh mẽ trên thế hệ iPhone 16 sắp tới. Trong cuộc họp với các nhà đầu tư, ông cho biết Apple Intelligence sẽ được tích hợp vào các thiết bị Apple sau khi iPhone 16 được phát hành. Apple Intelligence như một hệ thống AI tiên tiến, kết hợp các mô hình AI mạnh mẽ vào sản phẩm của Apple." (Nguồn: mytour.vn)',
+    statements: [
+      { text: 'Điện thoại di động, điện thoại thông minh ngày càng được dùng phổ biến ở nước ta.', answer: true },
+      { text: 'Xu thế các dòng sản phẩm điện thoại ngày càng tích hợp nhiều tính năng mới, hiện đại.', answer: true },
+      { text: 'Các hãng điện thoại, các nhà mạng lớn liên tục đổ bộ vào nước ta trong thời gian gần đây khiến các hãng điện thoại và nhà mạng Việt Nam gần như mất hết thị phần.', answer: false },
+      { text: 'Điều này cho thấy ngành viễn thông nước ta cần phải đảm bảo tốt vấn đề an ninh mạng.', answer: true }
+    ],
+    explanation: '(Bài 15) a, b, d đúng. c) Sai (các nhà mạng Việt Nam như Viettel, VNPT, MobiFone vẫn chiếm thị phần áp đảo trong nước).'
+  },
+  // Bài 15 — Phần III: Trả lời ngắn (5 câu)
+  {
+    id: 'diali-b15-short-1', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Năm 2020 khối lượng vận chuyển hàng hoá của đường sắt là 5,2 triệu tấn, khối lượng luân chuyển là 388,9 triệu tấn/km. Vậy cự li vận chuyển trung bình của đường sắt nước ta năm 2020 là bao nhiêu? (Làm tròn kết quả đến số thập phân thứ nhất của km)',
+    answer: '74.8',
+    explanation: '(Bài 15) Cự li vận chuyển trung bình = 388,9 / 5,2 ≈ 74,79 ≈ 74,8 km.'
+  },
+  {
+    id: 'diali-b15-short-2', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Năm 2022, khối lượng luân chuyển hàng hoá của loại hình giao thông đường biển nước ta là 191 249,27 triệu tấn/km, cự li vận chuyển trung bình là 2 141 km. Tính khối lượng vận tải hàng hoá của loại hình giao thông đường biển nước ta năm 2022 (làm tròn kết quả đến số thập phân thứ nhất của triệu tấn).',
+    answer: '89.3',
+    explanation: '(Bài 15) Khối lượng vận chuyển = 191 249,27 / 2 141 ≈ 89,33 ≈ 89,3 triệu tấn.'
+  },
+  {
+    id: 'diali-b15-short-3', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Năm 2021, vận tải hành khách đạt 2 387,3 triệu lượt khách vận chuyển trong đó vận tải bằng đường bộ đạt 2 306,4 triệu lượt khách vận chuyển. Tính tỉ trọng lượt khách vận chuyển bằng đường bộ (làm tròn đến hàng đơn vị của %).',
+    answer: '97',
+    explanation: '(Bài 15) Tỉ trọng = (2 306,4 / 2 387,3) × 100% ≈ 96,61% ≈ 97%.'
+  },
+  {
+    id: 'diali-b15-short-4', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Cho bảng khối lượng hàng hoá luân chuyển phân theo ngành vận tải năm 2019–2021 (triệu tấn/km): Đường bộ (2019: 76 529,1; 2021: 74 579,8); Đường thuỷ nội địa (2019: 55 998,1; 2021: 54 025,2); Đường biển (2019: 154 753,2; 2021: 156 248,8); Đường hàng không (2019: 6 218,7; 2021: 14 051,1).\nCăn cứ vào bảng số liệu trên, cho biết tốc độ tăng trưởng của đường hàng không năm 2021 nhiều hơn đường bộ bao nhiêu %? (Làm tròn kết quả đến hàng đơn vị của %).',
+    answer: '128',
+    explanation: '(Bài 15) Hàng không: (14 051,1 / 6 218,7) × 100% ≈ 225,95%. Đường bộ: (74 579,8 / 76 529,1) × 100% ≈ 97,45%. Chênh lệch = 225,95 − 97,45 ≈ 128,5% ≈ 128% (theo bảng đáp án PDF).'
+  },
+  {
+    id: 'diali-b15-short-5', type: 'short', topic: 'Đề 5 (Bài 13–15)',
+    question: 'Biết rằng bản đồ có tỉ lệ là 1: 600 000 và khoảng cách từ Hưng Yên đến Hà Nội đo được trên bản đồ là 5,5 cm. Hãy cho biết khoảng cách thực tế từ Hưng Yên đến Hà Nội là bao nhiêu km? (làm tròn kết quả đến hàng đơn vị của km).',
+    answer: '33',
+    explanation: '(Bài 15) 1 cm trên bản đồ ứng với 600 000 cm = 6 km thực tế. Khoảng cách thực tế = 5,5 × 6 = 33 km.'
   }
 ];
