@@ -388,7 +388,8 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b1-tf-1",
     "type": "tf",
     "topic": "Đề 1 (Bài 1–3)",
-    "title": "Câu 26: Cho hình ảnh sau:\nHình 1: Sơ đồ mặt cắt khái quát các vùng biển Việt Nam (Theo Luật Biển Việt Nam 2012): Đất liền → Nội thuỷ (phía trong đường cơ sở) → Lãnh hải (12 hải lí) → Vùng tiếp giáp lãnh hải (12 hải lí) → Vùng đặc quyền kinh tế (Lãnh hải + Vùng đặc quyền kinh tế = 200 hải lí tính từ đường cơ sở) → Biển cả. Phía dưới đáy biển là Thềm lục địa. (Ghi chú: 1 hải lí = 1852 m).",
+    "title": "Câu 26: Cho hình ảnh sau:",
+    "image": "data/bai-tap/assets/diali-b1-vung-bien.png",
     "statements": [
       {
         "text": "Vùng biển nước ta bao gồm 4 bộ phận nội thủy, lãnh hải, vùng tiếp giáp lãnh hải và vùng đặc quyền kinh tế.",
@@ -1164,7 +1165,14 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b2-short-1",
     "type": "short",
     "topic": "Đề 1 (Bài 1–3)",
-    "title": "Câu 72: Cho bảng số liệu:\nNHIỆT ĐỘ TRUNG BÌNH CÁC THÁNG TẠI HÀ NỘI NĂM 2022 (Đơn vị: °C)\nTháng: I: 18,6 | II: 15,3 | III: 23,4 | IV: 24,8 | V: 26,8 | VI: 31,4 | VII: 30,6 | VIII: 29,9 | IX: 29,0 | X: 26,2 | XI: 26,0 | XII: 17,8\n(Nguồn: Niên giám Thống kê Việt Nam, 2022)\nCăn cứ vào bảng số liệu trên, tính nhiệt độ trung bình năm của Hà Nội năm 2022? (Làm tròn kết quả đến hàng đơn vị của °C).",
+    "title": "Câu 72: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, tính nhiệt độ trung bình năm của Hà Nội năm 2022? (Làm tròn kết quả đến hàng đơn vị của °C).",
+    "table": {
+      "title": "NHIỆT ĐỘ TRUNG BÌNH CÁC THÁNG TẠI HÀ NỘI NĂM 2022",
+      "unit": "(Đơn vị: °C)",
+      "headers": ["Tháng", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"],
+      "rows": [["Nhiệt độ", "18,6", "15,3", "23,4", "24,8", "26,8", "31,4", "30,6", "29,9", "29,0", "26,2", "26,0", "17,8"]],
+      "source": "(Nguồn: Niên giám Thống kê Việt Nam, 2022)"
+    },
     "formula": "Đáp án: 25",
     "note": "(Bài 2) Tổng nhiệt độ 12 tháng = 299,8°C. Nhiệt độ trung bình năm = 299,8 / 12 ≈ 24,98°C ≈ 25°C. (Lưu ý: bảng đáp án PDF ghi 25,9 là lỗi đánh máy)."
   },
@@ -1776,7 +1784,14 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b3-short-2",
     "type": "short",
     "topic": "Đề 1 (Bài 1–3)",
-    "title": "Câu 111: Cho bảng số liệu:\nLƯỢNG MƯA CÁC THÁNG NĂM 2024 TẠI VINH (Đơn vị: mm)\nTháng: 1: 110,5 | 2: 32,1 | 3: 55,2 | 4: 14,2 | 5: 150,1 | 6: 60,2 | 7: 224,0 | 8: 22,2 | 9: 882,5 | 10: 403,2 | 11: 148,5 | 12: 43,4\n(Nguồn: Niên giám Thống kê năm 2024,)\nCăn cứ vào bảng số liệu trên, tính tổng lượng mưa trong mùa mưa tại Vinh năm 2024 (làm tròn kết quả đến hàng đơn vị của mm).",
+    "title": "Câu 111: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, tính tổng lượng mưa trong mùa mưa tại Vinh năm 2024 (làm tròn kết quả đến hàng đơn vị của mm).",
+    "table": {
+      "title": "LƯỢNG MƯA CÁC THÁNG NĂM 2024 TẠI VINH",
+      "unit": "(Đơn vị: mm)",
+      "headers": ["Tháng", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+      "rows": [["Lượng mưa", "110,5", "32,1", "55,2", "14,2", "150,1", "60,2", "224,0", "22,2", "882,5", "403,2", "148,5", "43,4"]],
+      "source": "(Nguồn: Niên giám Thống kê năm 2024)"
+    },
     "formula": "Đáp án: 2146",
     "note": "(Bài 3) Tổng lượng mưa cả năm tại Vinh = 110,5 + 32,1 + 55,2 + 14,2 + 150,1 + 60,2 + 224,0 + 22,2 + 882,5 + 403,2 + 148,5 + 43,4 = 2146,1 ≈ 2146 mm (đề gốc hỏi tổng lượng mưa mùa mưa nhưng đáp án lấy tổng cả năm)."
   },
@@ -1784,7 +1799,14 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b3-short-3",
     "type": "short",
     "topic": "Đề 1 (Bài 1–3)",
-    "title": "Câu 112: Cho bảng số liệu:\nLƯỢNG MƯA CÁC THÁNG NĂM 2024 TẠI ĐÀ NẴNG (Đơn vị: mm)\nTháng: 1: 38,3 | 2: 8,2 | 3: 0,9 | 4: 4,1 | 5: 205,5 | 6: 27,7 | 7: 164,7 | 8: 56,9 | 9: 370,0 | 10: 681,7 | 11: 608,9 | 12: 443\n(Nguồn: Niên giám Thống kê năm 2024)\nCăn cứ vào bảng số liệu trên, cho biết lượng mưa trung bình trong năm 2024 đạt bao nhiêu mm? (làm tròn kết quả đến hàng đơn vị của mm).",
+    "title": "Câu 112: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, cho biết lượng mưa trung bình trong năm 2024 đạt bao nhiêu mm? (làm tròn kết quả đến hàng đơn vị của mm).",
+    "table": {
+      "title": "LƯỢNG MƯA CÁC THÁNG NĂM 2024 TẠI ĐÀ NẴNG",
+      "unit": "(Đơn vị: mm)",
+      "headers": ["Tháng", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+      "rows": [["Lượng mưa", "38,3", "8,2", "0,9", "4,1", "205,5", "27,7", "164,7", "56,9", "370,0", "681,7", "608,9", "443"]],
+      "source": "(Nguồn: Niên giám Thống kê năm 2024)"
+    },
     "formula": "Đáp án: 218",
     "note": "(Bài 3) Tổng lượng mưa = 2609,9 mm. Trung bình tháng = 2609,9 / 12 ≈ 217,49 ≈ 218 mm (theo bảng đáp án đề cương)."
   },
@@ -2599,7 +2621,17 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b5-short-2",
     "type": "short",
     "topic": "Đề 2 (Bài 4–6)",
-    "title": "Câu 163: Cho bảng số liệu:\nSỐ DÂN CỦA NƯỚC TA PHÂN THEO GIỚI TÍNH, GIAI ĐOẠN 2015- 2023 (Đơn vị: Triệu người)\nNăm 2015: Nam 45,8; Nữ 46,4 | Năm 2020: Nam 48,6; Nữ 49,0 | Năm 2022: Nam 49,6; Nữ 49,9 | Năm 2023: Nam 50,0; Nữ 50,3\n(Nguồn: Niên giám thống kê Việt Nam 2024)\nCăn cứ vào bảng số liệu trên, cho biết số dân nam năm 2023 tăng thêm so với năm 2015 nhiều hơn số dân nữ tăng thêm là bao nhiêu triệu người? (Làm tròn kết quả đến 1 chữ số thập phân của triệu người)",
+    "title": "Câu 163: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, cho biết số dân nam năm 2023 tăng thêm so với năm 2015 nhiều hơn số dân nữ tăng thêm là bao nhiêu triệu người? (Làm tròn kết quả đến 1 chữ số thập phân của triệu người)",
+    "table": {
+      "title": "SỐ DÂN CỦA NƯỚC TA PHÂN THEO GIỚI TÍNH, GIAI ĐOẠN 2015 - 2023",
+      "unit": "(Đơn vị: Triệu người)",
+      "headers": ["Năm", "2015", "2020", "2022", "2023"],
+      "rows": [
+        ["Nam", "45,8", "48,6", "49,6", "50,0"],
+        ["Nữ", "46,4", "49,0", "49,9", "50,3"]
+      ],
+      "source": "(Nguồn: Niên giám thống kê Việt Nam 2024)"
+    },
     "formula": "Đáp án: 0.3",
     "note": "(Bài 5) Nam tăng: 50,0 − 45,8 = 4,2 triệu người. Nữ tăng: 50,3 − 46,4 = 3,9 triệu người. Chênh lệch = 4,2 − 3,9 = 0,3 triệu người. (Lưu ý: bảng đáp án PDF ghi nhầm 0,6)."
   },
@@ -2623,7 +2655,17 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b5-short-5",
     "type": "short",
     "topic": "Đề 2 (Bài 4–6)",
-    "title": "Câu 166: Cho bảng số liệu:\nSỐ DÂN CỦA NƯỚC TA PHÂN THEO GIỚI TÍNH, GIAI ĐOẠN 2015 - 2023 (Đơn vị: Triệu người)\nNăm 2015: Nam 45,8; Nữ 46,4 | Năm 2020: Nam 48,6; Nữ 49,0 | Năm 2022: Nam 49,6; Nữ 49,9 | Năm 2023: Nam 50,0; Nữ 50,3\n(Nguồn: Niên giám thống kê Việt Nam 2022, NXB Thống kê, năm 2023)\nCăn cứ vào bảng số liệu trên, cho biết tốc độ tăng trưởng số dân nam của nước ta năm 2023 so với năm 2015 lớn hơn bao nhiêu % so với nữ ? (Làm tròn kết quả đến 1 chữ số thập phân của %)",
+    "title": "Câu 166: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, cho biết tốc độ tăng trưởng số dân nam của nước ta năm 2023 so với năm 2015 lớn hơn bao nhiêu % so với nữ ? (Làm tròn kết quả đến 1 chữ số thập phân của %)",
+    "table": {
+      "title": "SỐ DÂN CỦA NƯỚC TA PHÂN THEO GIỚI TÍNH, GIAI ĐOẠN 2015 - 2023",
+      "unit": "(Đơn vị: Triệu người)",
+      "headers": ["Năm", "2015", "2020", "2022", "2023"],
+      "rows": [
+        ["Nam", "45,8", "48,6", "49,6", "50,0"],
+        ["Nữ", "46,4", "49,0", "49,9", "50,3"]
+      ],
+      "source": "(Nguồn: Niên giám thống kê Việt Nam 2022, NXB Thống kê, năm 2023)"
+    },
     "formula": "Đáp án: 0.8",
     "note": "(Bài 5) Tốc độ tăng trưởng nam: (50,0 / 45,8) × 100% ≈ 109,17%. Nữ: (50,3 / 46,4) × 100% ≈ 108,41%. Chênh lệch = 109,17 − 108,41 = 0,76% ≈ 0,8%. (Khớp với gợi ý giải trong PDF; bảng đáp án PDF in nhầm 1,7)."
   },
@@ -3454,7 +3496,17 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b7-short-3",
     "type": "short",
     "topic": "Đề 3 (Bài 7–9)",
-    "title": "Câu 220: Cho bảng số liệu:\nDÂN SỐ PHÂN THEO THÀNH THỊ VÀ NÔNG THÔN CỦA NƯỚC TA, GIAI ĐOẠN 2010 - 2023 (Đơn vị: Nghìn người)\nNăm 2010: Thành thị 26 460,5; Nông thôn 60 606,8 | Năm 2016: Thành thị 31 397,0; Nông thôn 61 853,7 | Năm 2023: Thành thị 38 248,7; Nông thôn 62 060,5\n(Nguồn: Niên giám thống kê, năm 2024)\nCăn cứ vào bảng số liệu trên, cho biết tốc độ tăng trưởng dân số thành thị của nước ta năm 2023 so với năm 2010 cao hơn bao nhiêu % so với tốc độ tăng trưởng dân số nông thôn? (Làm tròn kết quả đến hàng đơn vị của %).",
+    "title": "Câu 220: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, cho biết tốc độ tăng trưởng dân số thành thị của nước ta năm 2023 so với năm 2010 cao hơn bao nhiêu % so với tốc độ tăng trưởng dân số nông thôn? (Làm tròn kết quả đến hàng đơn vị của %).",
+    "table": {
+      "title": "DÂN SỐ PHÂN THEO THÀNH THỊ VÀ NÔNG THÔN CỦA NƯỚC TA, GIAI ĐOẠN 2010 - 2023",
+      "unit": "(Đơn vị: Nghìn người)",
+      "headers": ["Năm", "2010", "2016", "2023"],
+      "rows": [
+        ["Dân số thành thị", "26 460,5", "31 397,0", "38 248,7"],
+        ["Dân số nông thôn", "60 606,8", "61 853,7", "62 060,5"]
+      ],
+      "source": "(Nguồn: Niên giám thống kê, năm 2024)"
+    },
     "formula": "Đáp án: 42",
     "note": "(Bài 7) Thành thị: (38 248,7 / 26 460,5) × 100% ≈ 144,55%. Nông thôn: (62 060,5 / 60 606,8) × 100% ≈ 102,40%. Chênh lệch = 144,55 − 102,40 ≈ 42,15% ≈ 42%."
   },
@@ -3462,7 +3514,17 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b7-short-4",
     "type": "short",
     "topic": "Đề 3 (Bài 7–9)",
-    "title": "Câu 221: Cho bảng số liệu:\nTỔNG SỐ DÂN VÀ SỐ DÂN THÀNH THỊ CỦA NƯỚC TA, GIAI ĐOẠN 2020 - 2023 (Đơn vị: Nghìn người)\nNăm 2020: Tổng số dân 97 582,7; Số dân thành thị 35 867,2 | Năm 2021: Tổng số dân 98 506,2; Số dân thành thị 36 564,7 | Năm 2023: Tổng số dân 100 309,2; Số dân thành thị 38 248,7\n(Nguồn: Niên giám thống kê, năm 2024)\nCăn cứ vào bảng số liệu trên, cho biết tỉ trọng dân thành thị của nước ta năm 2021 ít hơn tỉ lệ dân nông thôn bao nhiêu %? (Làm tròn kết quả đến 1 chữ số thập phân của %).",
+    "title": "Câu 221: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, cho biết tỉ trọng dân thành thị của nước ta năm 2021 ít hơn tỉ lệ dân nông thôn bao nhiêu %? (Làm tròn kết quả đến 1 chữ số thập phân của %).",
+    "table": {
+      "title": "TỔNG SỐ DÂN VÀ SỐ DÂN THÀNH THỊ CỦA NƯỚC TA, GIAI ĐOẠN 2020 - 2023",
+      "unit": "(Đơn vị: Nghìn người)",
+      "headers": ["Năm", "2020", "2021", "2023"],
+      "rows": [
+        ["Tổng số dân", "97 582,7", "98 506,2", "100 309,2"],
+        ["Số dân thành thị", "35 867,2", "36 564,7", "38 248,7"]
+      ],
+      "source": "(Nguồn: Niên giám thống kê, năm 2024)"
+    },
     "formula": "Đáp án: 25.8",
     "note": "(Bài 7) Năm 2021: Tỉ lệ thành thị = (36 564,7 / 98 506,2) × 100% ≈ 37,12%. Tỉ lệ nông thôn = 100% − 37,12% = 62,88%. Ít hơn: 62,88 − 37,12 = 25,76% ≈ 25,8%. (Lưu ý: bảng đáp án PDF ghi 23,7 là tính cho năm 2023)."
   },
@@ -3890,7 +3952,19 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b8-short-3",
     "type": "short",
     "topic": "Đề 3 (Bài 7–9)",
-    "title": "Câu 248: Cho bảng số liệu:\nTỔNG SẢN PHẨM TRONG NƯỚC THEO GIÁ THỰC TẾ PHÂN THEO KHU VỰC KINH TẾ NƯỚC TA, NĂM 2015 VÀ 2021 (Đơn vị: Nghìn tỉ đồng)\nNăm 2015: Nông, lâm nghiệp và thủy sản 751,4; Công nghiệp và xây dựng 1778,9; Dịch vụ 2190,4; Thuế sản phẩm trừ trợ cấp sản phẩm 470,6.\nNăm 2021: Nông, lâm nghiệp và thủy sản 1065,1; Công nghiệp và xây dựng 3177,9; Dịch vụ 3494,3; Thuế sản phẩm trừ trợ cấp sản phẩm 742,4.\n(Nguồn: Niên giám Thống kê Việt Nam 2022, https://www.gso.gov.vn)\nCăn cứ vào bảng số liệu trên, cho biết tổng GDP của nước ta năm 2021 tăng thêm bao nhiêu % so với năm 2015? (Làm tròn kết quả đến hàng đơn vị của %)",
+    "title": "Câu 248: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, cho biết tổng GDP của nước ta năm 2021 tăng thêm bao nhiêu % so với năm 2015? (Làm tròn kết quả đến hàng đơn vị của %)",
+    "table": {
+      "title": "TỔNG SẢN PHẨM TRONG NƯỚC THEO GIÁ THỰC TẾ PHÂN THEO KHU VỰC KINH TẾ NƯỚC TA, NĂM 2015 VÀ 2021",
+      "unit": "(Đơn vị: Nghìn tỉ đồng)",
+      "headers": ["Năm", "2015", "2021"],
+      "rows": [
+        ["Nông, lâm nghiệp và thủy sản", "751,4", "1065,1"],
+        ["Công nghiệp và xây dựng", "1778,9", "3177,9"],
+        ["Dịch vụ", "2190,4", "3494,3"],
+        ["Thuế sản phẩm trừ trợ cấp sản phẩm", "470,6", "742,4"]
+      ],
+      "source": "(Nguồn: Niên giám Thống kê Việt Nam 2022, https://www.gso.gov.vn)"
+    },
     "formula": "Đáp án: 63",
     "note": "(Bài 8) Tổng GDP 2015 = 5 191,3 nghìn tỉ đồng. Tổng GDP 2021 = 8 479,7 nghìn tỉ đồng. Mức tăng = (8 479,7 / 5 191,3 − 1) × 100% ≈ 63,3% ≈ 63%."
   },
@@ -5868,7 +5942,17 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b12-short-1",
     "type": "short",
     "topic": "Đề 4 (Bài 10–12)",
-    "title": "Câu 372: Cho bảng số liệu sản lượng giày, dép da và giày thể thao năm 2019 và 2024 (triệu đôi): Giày, dép da: 2019 là 301,8; 2024 là 880,0. Giày thể thao: 2019 là 332,1; 2024 là 953,1.\nCăn cứ vào bảng số liệu, cho biết tốc độ tăng trưởng năm 2024 so với năm 2019 của giày, dép da cao hơn giày thể thao bao nhiêu % (làm tròn kết quả đến 1 số thập phân của %).",
+    "title": "Câu 372: Cho bảng số liệu:\nCăn cứ vào bảng số liệu, cho biết tốc độ tăng trưởng năm 2024 so với năm 2019 của giày, dép da cao hơn giày thể thao bao nhiêu % (làm tròn kết quả đến 1 số thập phân của %).",
+    "table": {
+      "title": "SẢN LƯỢNG GIÀY, DÉP DA VÀ GIÀY THỂ THAO CỦA NƯỚC TA NĂM 2019 VÀ 2024",
+      "unit": "(Đơn vị: Triệu đôi)",
+      "headers": ["Năm", "2019", "2024"],
+      "rows": [
+        ["Giày, dép da", "301,8", "880,0"],
+        ["Giày thể thao", "332,1", "953,1"]
+      ],
+      "source": "(Nguồn: Niên giám thống kê Việt Nam, năm 2024)"
+    },
     "formula": "Đáp án: 4.6",
     "note": "(Bài 12) Giày, dép da: (880,0 / 301,8) × 100% ≈ 291,58%. Giày thể thao: (953,1 / 332,1) × 100% ≈ 286,99%. Chênh lệch = 291,58 − 286,99 = 4,59% ≈ 4,6%."
   },
@@ -7240,7 +7324,18 @@ window.TLT12_FORMULAS.diali = [
     "id": "diali-ct-b15-short-4",
     "type": "short",
     "topic": "Đề 5 (Bài 13–15)",
-    "title": "Câu 460: Cho bảng khối lượng hàng hoá luân chuyển phân theo ngành vận tải năm 2019–2021 (triệu tấn/km): Đường bộ (2019: 76 529,1; 2021: 74 579,8); Đường thuỷ nội địa (2019: 55 998,1; 2021: 54 025,2); Đường biển (2019: 154 753,2; 2021: 156 248,8); Đường hàng không (2019: 6 218,7; 2021: 14 051,1).\nCăn cứ vào bảng số liệu trên, cho biết tốc độ tăng trưởng của đường hàng không năm 2021 nhiều hơn đường bộ bao nhiêu %? (Làm tròn kết quả đến hàng đơn vị của %).",
+    "title": "Câu 460: Cho bảng số liệu:\nCăn cứ vào bảng số liệu trên, cho biết tốc độ tăng trưởng của đường hàng không năm 2021 nhiều hơn đường bộ bao nhiêu %? (Làm tròn kết quả đến hàng đơn vị của %).",
+    "table": {
+      "title": "KHỐI LƯỢNG HÀNG HÓA LUÂN CHUYỂN PHÂN THEO NGÀNH VẬN TẢI CỦA NƯỚC TA GIAI ĐOẠN 2019 - 2021",
+      "unit": "(Đơn vị: Triệu tấn/km)",
+      "headers": ["Năm", "Đường bộ", "Đường thủy nội địa", "Đường biển", "Đường hàng không"],
+      "rows": [
+        ["2019", "76 529,1", "55 998,1", "154 753,2", "6 218,7"],
+        ["2020", "73 503,2", "52 862,2", "152 586,7", "3 562,0"],
+        ["2021", "74 579,8", "54 025,2", "156 248,8", "14 051,1"]
+      ],
+      "source": "(Nguồn: Niên giám thống kê Việt Nam 2021, NXB Thống kê, năm 2022)"
+    },
     "formula": "Đáp án: 128",
     "note": "(Bài 15) Hàng không: (14 051,1 / 6 218,7) × 100% ≈ 225,95%. Đường bộ: (74 579,8 / 76 529,1) × 100% ≈ 97,45%. Chênh lệch = 225,95 − 97,45 ≈ 128,5% ≈ 128% (theo bảng đáp án PDF)."
   },
