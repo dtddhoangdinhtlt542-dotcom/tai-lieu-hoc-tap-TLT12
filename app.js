@@ -98,6 +98,7 @@
     biology: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>',
     law: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>',
     geo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>',
+    tech: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg>',
   };
 
   /* ------------------------------------------------------------------------
@@ -112,7 +113,7 @@
     quizTypeFilter: 'all', // all | mcq | tf | short
     quizTopicFilter: 'all',
     quizMode: 'practice', // practice | exam
-    questionsShuffled: false,
+    shuffleMode: 'off', // off | in-set | cross-set
     questions: [],
     currentIndex: 0,
     answers: {}, // qId -> number | {0:bool,1:bool,...} | string
@@ -161,6 +162,11 @@
 
   function getSubject(id) {
     return SUBJECTS.find(function (s) { return s.id === id; }) || null;
+  }
+
+  function supportsMode(subject, mode) {
+    if (!subject) return false;
+    return mode === 'baitap' ? true : !subject.onlyQuiz;
   }
 
   function readStorage(key, fallback) {
@@ -325,10 +331,33 @@
     });
   }
 
+  function getCrossSetQuizPool() {
+    var pool = getActiveExercisesPool();
+    return pool.filter(function (q) {
+      if (state.quizTypeFilter !== 'all' && q.type !== state.quizTypeFilter) return false;
+      return true;
+    });
+  }
+
+  function getOtherSetsCount() {
+    if (state.quizTopicFilter === 'all') return 0;
+    var pool = getActiveExercisesPool();
+    var count = 0;
+    pool.forEach(function (q) {
+      if (state.quizTypeFilter !== 'all' && q.type !== state.quizTypeFilter) return;
+      if ((q.topic || 'Chung') !== state.quizTopicFilter) count++;
+    });
+    return count;
+  }
+
+  function getActiveShufflePool(mode) {
+    return mode === 'cross-set' ? getCrossSetQuizPool() : getFilteredQuizPool();
+  }
+
   function rebuildQuizQuestions() {
-    var filtered = getFilteredQuizPool();
+    var basePool = getActiveShufflePool(state.shuffleMode);
     // Only reorder questions; never modify options (A/B/C/D) or statements
-    state.questions = state.questionsShuffled ? shuffleArray(filtered) : filtered;
+    state.questions = state.shuffleMode === 'off' ? basePool : shuffleArray(basePool);
     state.currentIndex = 0;
     state.answers = {};
     state.checked = {};
@@ -336,21 +365,32 @@
     state.reviewOnlyWrong = false;
   }
 
-  function toggleShuffleQuestions() {
-    if (state.questionsShuffled) {
-      state.questions = getFilteredQuizPool();
-      state.questionsShuffled = false;
+  function setShuffleMode(mode) {
+    if (mode !== 'off' && mode !== 'in-set' && mode !== 'cross-set') return;
+    var targetPool = getActiveShufflePool(mode);
+    if (mode === 'off') {
+      state.shuffleMode = 'off';
+      state.questions = targetPool;
       state.currentIndex = 0;
-      showToast('Đã tắt trộn câu hỏi.');
+      showToast('Đã tắt trộn câu hỏi — giữ nguyên thứ tự gốc của đề.');
       render();
       return;
     }
-    if (state.questions.length <= 1) return;
+    if (targetPool.length <= 1) return;
     // Shuffle question list only, preserving A/B/C/D options and existing answers (keyed by q.id)
-    state.questions = shuffleArray(state.questions);
-    state.questionsShuffled = true;
+    state.shuffleMode = mode;
+    state.questions = shuffleArray(targetPool);
     state.currentIndex = 0;
-    showToast('Đã bật trộn câu hỏi (giữ nguyên đáp án ABCD).');
+    if (mode === 'in-set') {
+      showToast('Phần 1: Đã trộn ' + targetPool.length + ' câu trong đề (giữ nguyên ABCD).');
+    } else {
+      var extraCount = getOtherSetsCount();
+      if (extraCount > 0) {
+        showToast('Phần 2: Đã trộn đề này + ' + extraCount + ' câu từ đề khác (tổng ' + targetPool.length + ' câu).');
+      } else {
+        showToast('Phần 2: Đã trộn toàn bộ ' + targetPool.length + ' câu từ tất cả các đề.');
+      }
+    }
     render();
   }
 
@@ -379,14 +419,14 @@
         state.subjectId = parts[1];
         state.quizTypeFilter = 'all';
         state.quizTopicFilter = 'all';
-        state.questionsShuffled = false;
+        state.shuffleMode = 'off';
         rebuildQuizQuestions();
       } else {
         state.view = 'baitap';
         state.subjectId = null;
       }
     } else if (parts[0] === 'cong-thuc') {
-      if (parts[1] && getSubject(parts[1])) {
+      if (parts[1] && supportsMode(getSubject(parts[1]), 'congthuc')) {
         state.view = 'formula';
         state.subjectId = parts[1];
         state.formulaSearch = '';
@@ -434,7 +474,7 @@
      ------------------------------------------------------------------------ */
   function renderHome() {
     var totalQ = SUBJECTS.reduce(function (sum, s) { return sum + getRealExercises(s.id).length; }, 0);
-    var totalF = SUBJECTS.reduce(function (sum, s) { return sum + getRealFormulas(s.id).length; }, 0);
+    var totalF = SUBJECTS.filter(function (s) { return supportsMode(s, 'congthuc'); }).reduce(function (sum, s) { return sum + getRealFormulas(s.id).length; }, 0);
     var subjectChips = SUBJECTS.map(function (s) {
       return '<span class="tag-chip">' + escapeHtml(s.name) + '</span>';
     }).join('');
@@ -444,7 +484,7 @@
       '  <div class="hero">' +
       '    <div class="hero-badge">' + ICONS.sparkles + '<span>Tài liệu ôn tập lớp 12</span></div>' +
       '    <h1>Tài liệu học tập <span class="hero-accent">TLT12</span></h1>' +
-      '    <p>Chọn chế độ học nhanh trên máy tính và điện thoại. Gồm 6 môn học trọng tâm theo định dạng đề thi mới.</p>' +
+      '    <p>Chọn chế độ học nhanh trên máy tính và điện thoại. Gồm ' + SUBJECTS.length + ' môn học trọng tâm theo định dạng đề thi mới.</p>' +
       '  </div>' +
       '  <div class="home-actions">' +
       '    <button type="button" class="portal-card portal-card--quiz" data-go="#/bai-tap">' +
@@ -471,7 +511,7 @@
       '    </button>' +
       '  </div>' +
       '  <div class="home-strip">' +
-      '    <span class="home-strip-label">6 môn hỗ trợ:</span>' +
+      '    <span class="home-strip-label">' + SUBJECTS.length + ' môn hỗ trợ:</span>' +
       subjectChips +
       '  </div>' +
       '</section>';
@@ -483,7 +523,7 @@
   function renderSubjects(mode) {
     var isQuiz = mode === 'baitap';
     var bestScores = readStorage(STORAGE_KEY_SCORES, {});
-    var cards = SUBJECTS.map(function (s) {
+    var cards = SUBJECTS.filter(function (s) { return supportsMode(s, mode); }).map(function (s) {
       var count = isQuiz ? getRealExercises(s.id).length : getRealFormulas(s.id).length;
       var metaText = isQuiz
         ? (count > 0 ? count + ' câu hỏi' : 'Sẵn sàng thêm bài')
@@ -828,12 +868,20 @@
       ? '<button type="button" class="btn btn-accent" id="btn-check-q">Kiểm tra đáp án</button>'
       : '';
 
+    var inSetPoolCount = getFilteredQuizPool().length;
+    var crossSetPoolCount = getCrossSetQuizPool().length;
+    var otherSetsCount = getOtherSetsCount();
+    var canShuffleInSet = inSetPoolCount > 1;
+    var canShuffleCrossSet = topics.length > 1 && crossSetPoolCount > 1;
+    var crossLabel = otherSetsCount > 0 ? '+ Đề khác (' + otherSetsCount + ')' : '+ Đề khác';
+
     var shuffleControlsHtml =
-      '<button type="button" class="shuffle-btn' + (state.questionsShuffled ? ' is-active' : '') + '" id="btn-shuffle-questions"' +
-      ' aria-pressed="' + (state.questionsShuffled ? 'true' : 'false') + '"' +
-      (filtered.length <= 1 && !state.questionsShuffled ? ' disabled' : '') +
-      ' title="Bật/tắt đổi vị trí câu hỏi (giữ nguyên đáp án A, B, C, D)" aria-label="Bật hoặc tắt trộn câu hỏi, giữ nguyên đáp án A B C D">' +
-      ICONS.shuffle + '<span>' + (state.questionsShuffled ? 'Trộn câu: Bật' : 'Trộn câu: Tắt') + '</span></button>';
+      '<div class="shuffle-group" role="group" aria-label="Chế độ trộn câu hỏi">' +
+      '  <span class="shuffle-label" title="Trộn câu hỏi (giữ nguyên đáp án A, B, C, D)">' + ICONS.shuffle + '<span>Trộn:</span></span>' +
+      '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'off' ? ' is-active' : '') + '" data-shuffle="off" aria-pressed="' + (state.shuffleMode === 'off' ? 'true' : 'false') + '" title="Giữ nguyên thứ tự câu hỏi gốc">Tắt</button>' +
+      '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'in-set' ? ' is-active' : '') + '" data-shuffle="in-set" aria-pressed="' + (state.shuffleMode === 'in-set' ? 'true' : 'false') + '"' + (!canShuffleInSet ? ' disabled' : '') + ' title="Phần 1: Trộn thứ tự các câu trong đề đang chọn (giữ nguyên ABCD)">Trong đề</button>' +
+      '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'cross-set' ? ' is-active' : '') + '" data-shuffle="cross-set" aria-pressed="' + (state.shuffleMode === 'cross-set' ? 'true' : 'false') + '"' + (!canShuffleCrossSet ? ' disabled' : '') + ' title="Phần 2: Trộn đề đang chọn kèm thêm các câu từ những đề khác (giữ nguyên ABCD)">' + escapeHtml(crossLabel) + '</button>' +
+      '</div>';
 
     appEl.innerHTML =
       '<section class="view-enter ' + subject.colorClass + '">' +
@@ -958,7 +1006,10 @@
 
     var stars = readStorage(STORAGE_KEY_STARS, {});
     var topicsSet = {};
-    pool.forEach(function (f) { topicsSet[f.topic || 'Chung'] = true; });
+    pool.forEach(function (f) {
+      var t = f.topic || 'Chung';
+      topicsSet[t] = (topicsSet[t] || 0) + 1;
+    });
     var topics = Object.keys(topicsSet);
 
     var qNorm = normalizeText(state.formulaSearch);
@@ -966,31 +1017,75 @@
       if (state.formulaTopic !== 'all' && (f.topic || 'Chung') !== state.formulaTopic) return false;
       if (state.formulaStarredOnly && !stars[f.id]) return false;
       if (!qNorm) return true;
-      var hay = normalizeText([f.title, f.topic, f.formula, f.note, f.example].join(' '));
+      var hay = normalizeText([
+        f.title,
+        f.topic,
+        f.formula,
+        Array.isArray(f.options) ? f.options.join(' ') : '',
+        Array.isArray(f.statements) ? f.statements.map(function (st) { return st.text; }).join(' ') : '',
+        f.note,
+        f.example,
+      ].join(' '));
       return hay.indexOf(qNorm) !== -1;
     });
 
     var topicChips =
-      '<button type="button" class="chip ' + (state.formulaTopic === 'all' ? 'is-active' : '') + '" data-ftopic="all">Tất cả</button>' +
+      '<button type="button" class="chip ' + (state.formulaTopic === 'all' ? 'is-active' : '') + '" data-ftopic="all">Tất cả <span class="chip-count">' + pool.length + '</span></button>' +
       topics.map(function (t) {
-        return '<button type="button" class="chip ' + (state.formulaTopic === t ? 'is-active' : '') + '" data-ftopic="' + escapeHtml(t) + '">' + escapeHtml(t) + '</button>';
+        return '<button type="button" class="chip ' + (state.formulaTopic === t ? 'is-active' : '') + '" data-ftopic="' + escapeHtml(t) + '">' + escapeHtml(t) + ' <span class="chip-count">' + topicsSet[t] + '</span></button>';
       }).join('');
 
+    var optLetters = ['A', 'B', 'C', 'D'];
+    var tfLabels = ['a', 'b', 'c', 'd', 'e', 'f'];
     var cardsHtml = filtered.length
       ? '<div class="formula-grid">' + filtered.map(function (f) {
           var isStarred = !!stars[f.id];
+          var bodyContent = '';
+          if (Array.isArray(f.options) && f.options.length > 0) {
+            var correctIdx = getMcqAnswerIndex(f.answer);
+            bodyContent = '<div class="formula-options">' + f.options.map(function (opt, idx) {
+              var isRight = idx === correctIdx;
+              return (
+                '<div class="formula-opt' + (isRight ? ' is-correct' : '') + '">' +
+                '  <span class="formula-opt-key">' + (optLetters[idx] || idx + 1) + '</span>' +
+                '  <span class="formula-opt-text">' + escapeHtml(opt) + '</span>' +
+                (isRight ? '<span class="formula-opt-check" aria-label="Đáp án đúng">' + ICONS.check + '</span>' : '') +
+                '</div>'
+              );
+            }).join('') + '</div>';
+          } else if (Array.isArray(f.statements) && f.statements.length > 0) {
+            bodyContent = '<div class="formula-options">' + f.statements.map(function (st, idx) {
+              var isTrue = !!st.answer;
+              return (
+                '<div class="formula-opt ' + (isTrue ? 'is-correct' : 'is-wrong') + '">' +
+                '  <span class="formula-opt-key">' + (tfLabels[idx] || idx + 1) + '</span>' +
+                '  <span class="formula-opt-text">' + escapeHtml(st.text) + '</span>' +
+                '  <span class="formula-tf-tag ' + (isTrue ? 'is-true' : 'is-false') + '">' + (isTrue ? 'Đúng' : 'Sai') + '</span>' +
+                '</div>'
+              );
+            }).join('') + '</div>';
+          } else {
+            bodyContent = '<div class="formula-box">' + escapeHtml(f.formula) + '</div>';
+          }
+          var typeBadgeHtml = f.type
+            ? '<span class="badge badge-topic">' + escapeHtml(getQuestionTypeLabel(f.type)) + '</span>'
+            : '';
           return (
             '<article class="formula-card">' +
             '  <div class="formula-head">' +
             '    <div>' +
             '      <h3 class="formula-title">' + escapeHtml(f.title) + '</h3>' +
-            '      <span class="badge badge-type">' + escapeHtml(f.topic || 'Chung') + '</span>' +
+            '      <div class="q-badges">' +
+            '        <span class="badge badge-type">' + escapeHtml(f.topic || 'Chung') + '</span>' +
+            typeBadgeHtml +
+            '      </div>' +
             '    </div>' +
             '    <button type="button" class="star-btn ' + (isStarred ? 'is-starred' : '') + '" data-star="' + escapeHtml(f.id) + '" aria-label="' + (isStarred ? 'Bỏ lưu công thức' : 'Lưu công thức') + '">' +
             (isStarred ? ICONS.starFill : ICONS.star) +
             '    </button>' +
             '  </div>' +
-            '  <div class="formula-box">' + escapeHtml(f.formula) + '</div>' +
+            (f.image ? '<img class="q-image" src="' + escapeHtml(f.image) + '" alt="Hình minh họa ' + escapeHtml(f.title) + '" />' : '') +
+            bodyContent +
             (f.note ? '<p class="formula-note">' + escapeHtml(f.note) + '</p>' : '') +
             (f.example ? '<div class="formula-example">' + escapeHtml(f.example) + '</div>' : '') +
             '</article>'
@@ -1099,7 +1194,7 @@
       state.demoMode = true;
       state.quizTypeFilter = 'all';
       state.quizTopicFilter = 'all';
-      state.questionsShuffled = false;
+      state.shuffleMode = 'off';
       rebuildQuizQuestions();
       render();
       return;
@@ -1114,7 +1209,7 @@
     }
     if (e.target.closest('#btn-exit-demo')) {
       state.demoMode = false;
-      state.questionsShuffled = false;
+      state.shuffleMode = 'off';
       if (state.view === 'quiz') rebuildQuizQuestions();
       render();
       return;
@@ -1135,8 +1230,9 @@
       render();
       return;
     }
-    if (e.target.closest('#btn-shuffle-questions')) {
-      toggleShuffleQuestions();
+    var shuffleOptBtn = e.target.closest('[data-shuffle]');
+    if (shuffleOptBtn && !shuffleOptBtn.disabled) {
+      setShuffleMode(shuffleOptBtn.getAttribute('data-shuffle'));
       return;
     }
     if (e.target.closest('#btn-reset-filter')) {
@@ -1280,6 +1376,9 @@
   appEl.addEventListener('change', function (e) {
     if (e.target.id === 'quiz-topic-select') {
       state.quizTopicFilter = e.target.value;
+      if (state.shuffleMode === 'cross-set' && e.target.value !== 'all') {
+        state.shuffleMode = 'off';
+      }
       rebuildQuizQuestions();
       render();
     }

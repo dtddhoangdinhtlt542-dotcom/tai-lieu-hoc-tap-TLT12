@@ -48,6 +48,13 @@ window.TLT12_SUBJECTS = [
     icon: 'geo',
     colorClass: 'subj-diali',
   },
+  {
+    id: 'congnghe',
+    name: 'Công nghệ',
+    fullName: 'Công nghệ lớp 12',
+    icon: 'tech',
+    colorClass: 'subj-congnghe',
+  },
 ];
 
 window.TLT12_EXERCISES = window.TLT12_EXERCISES || {};
