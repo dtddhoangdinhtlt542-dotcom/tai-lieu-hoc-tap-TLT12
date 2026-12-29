@@ -322,36 +322,134 @@
     return arr;
   }
 
-  function getFilteredQuizPool() {
+  function getTypeFilteredPool() {
     var pool = getActiveExercisesPool();
     return pool.filter(function (q) {
       if (state.quizTypeFilter !== 'all' && q.type !== state.quizTypeFilter) return false;
+      return true;
+    });
+  }
+
+  function getFilteredQuizPool() {
+    return getTypeFilteredPool().filter(function (q) {
       if (state.quizTopicFilter !== 'all' && (q.topic || 'Chung') !== state.quizTopicFilter) return false;
       return true;
     });
   }
 
-  function getCrossSetQuizPool() {
-    var pool = getActiveExercisesPool();
-    return pool.filter(function (q) {
-      if (state.quizTypeFilter !== 'all' && q.type !== state.quizTypeFilter) return false;
-      return true;
+  function getAvailableTopics(pool) {
+    var seen = {};
+    var list = [];
+    pool.forEach(function (q) {
+      var t = q.topic || 'Chung';
+      if (!seen[t]) {
+        seen[t] = true;
+        list.push(t);
+      }
+    });
+    return list;
+  }
+
+  function resolveSingleSetTopic(typePool) {
+    if (state.quizTopicFilter !== 'all') return state.quizTopicFilter;
+    var available = getAvailableTopics(typePool);
+    return available.length > 0 ? available[0] : null;
+  }
+
+  function getTopicSetPool(topic) {
+    return getTypeFilteredPool().filter(function (q) {
+      return (q.topic || 'Chung') === topic;
     });
   }
 
-  function getOtherSetsCount() {
-    if (state.quizTopicFilter === 'all') return 0;
-    var pool = getActiveExercisesPool();
-    var count = 0;
-    pool.forEach(function (q) {
-      if (state.quizTypeFilter !== 'all' && q.type !== state.quizTypeFilter) return;
-      if ((q.topic || 'Chung') !== state.quizTopicFilter) count++;
+  function getOtherTopicGroups(baseTopic) {
+    var groups = {};
+    var order = [];
+    getTypeFilteredPool().forEach(function (q) {
+      var t = q.topic || 'Chung';
+      if (t === baseTopic) return;
+      if (!groups[t]) {
+        groups[t] = [];
+        order.push(t);
+      }
+      groups[t].push(q);
     });
-    return count;
+    return { groups: groups, topics: order };
+  }
+
+  function getCrossSetTargetCounts(otherTopics, groups, baseCount) {
+    if (otherTopics.length === 0) return { maxTotal: 0, perTopic: 0 };
+    var maxTotal = baseCount < 20 ? 4 : 8;
+    var perTopic;
+    if (otherTopics.length === 1) {
+      perTopic = baseCount < 20 ? 2 : 3;
+    } else {
+      perTopic = baseCount < 20 ? 1 : 2;
+    }
+    return { maxTotal: maxTotal, perTopic: perTopic };
+  }
+
+  function getCrossSetExtraCount(baseTopic, baseCount) {
+    var info = getOtherTopicGroups(baseTopic);
+    if (info.topics.length === 0 || baseCount <= 1) return 0;
+    var cfg = getCrossSetTargetCounts(info.topics, info.groups, baseCount);
+    var total = 0;
+    info.topics.forEach(function (t) {
+      total += Math.min(cfg.perTopic, info.groups[t].length);
+    });
+    return Math.min(total, cfg.maxTotal, Math.max(0, baseCount - 1));
+  }
+
+  function pickFewFromOtherSets(baseTopic, baseCount) {
+    var info = getOtherTopicGroups(baseTopic);
+    if (info.topics.length === 0 || baseCount <= 1) return [];
+    var cfg = getCrossSetTargetCounts(info.topics, info.groups, baseCount);
+    var limit = Math.min(cfg.maxTotal, Math.max(0, baseCount - 1));
+    var picked = [];
+    var shuffledTopics = info.topics.length > 1 ? shuffleArray(info.topics) : info.topics.slice();
+    var shuffledBuckets = {};
+    shuffledTopics.forEach(function (t) {
+      shuffledBuckets[t] = info.groups[t].length > 1 ? shuffleArray(info.groups[t]) : info.groups[t].slice();
+    });
+
+    // Round-robin pick so replacement questions are spread across other exams
+    for (var round = 0; round < cfg.perTopic && picked.length < limit; round++) {
+      for (var i = 0; i < shuffledTopics.length && picked.length < limit; i++) {
+        var bucket = shuffledBuckets[shuffledTopics[i]];
+        if (round < bucket.length) {
+          picked.push(bucket[round]);
+        }
+      }
+    }
+    return picked;
+  }
+
+  function buildCrossSetPool(baseTopic, baseList) {
+    var extraList = pickFewFromOtherSets(baseTopic, baseList.length);
+    if (extraList.length === 0) {
+      return { list: baseList.slice(), keptCount: baseList.length, replacedCount: 0 };
+    }
+    var replaceCount = Math.min(extraList.length, Math.max(0, baseList.length - 1));
+    if (replaceCount === 0) {
+      return { list: baseList.slice(), keptCount: baseList.length, replacedCount: 0 };
+    }
+    var chosenExtras = extraList.slice(0, replaceCount);
+    var keptBase = shuffleArray(baseList).slice(0, baseList.length - replaceCount);
+    return {
+      list: keptBase.concat(chosenExtras),
+      keptCount: keptBase.length,
+      replacedCount: chosenExtras.length,
+    };
   }
 
   function getActiveShufflePool(mode) {
-    return mode === 'cross-set' ? getCrossSetQuizPool() : getFilteredQuizPool();
+    if (mode === 'off') return getFilteredQuizPool();
+    var typePool = getTypeFilteredPool();
+    var targetTopic = resolveSingleSetTopic(typePool);
+    if (!targetTopic) return getFilteredQuizPool();
+    var baseList = getTopicSetPool(targetTopic);
+    if (mode === 'in-set') return baseList;
+    return buildCrossSetPool(targetTopic, baseList).list;
   }
 
   function rebuildQuizQuestions() {
@@ -367,29 +465,41 @@
 
   function setShuffleMode(mode) {
     if (mode !== 'off' && mode !== 'in-set' && mode !== 'cross-set') return;
-    var targetPool = getActiveShufflePool(mode);
     if (mode === 'off') {
       state.shuffleMode = 'off';
-      state.questions = targetPool;
+      state.questions = getFilteredQuizPool();
       state.currentIndex = 0;
       showToast('Đã tắt trộn câu hỏi — giữ nguyên thứ tự gốc của đề.');
       render();
       return;
     }
-    if (targetPool.length <= 1) return;
+
+    var typePool = getTypeFilteredPool();
+    var targetTopic = resolveSingleSetTopic(typePool);
+    if (!targetTopic) return;
+
+    var baseList = getTopicSetPool(targetTopic);
+    var swapResult = mode === 'cross-set'
+      ? buildCrossSetPool(targetTopic, baseList)
+      : { list: baseList, keptCount: baseList.length, replacedCount: 0 };
+    var combined = swapResult.list;
+    if (combined.length <= 1) return;
+
+    // Lock the selected single exam so the user clearly sees which set is being shuffled
+    if (state.quizTopicFilter === 'all') {
+      state.quizTopicFilter = targetTopic;
+    }
+
     // Shuffle question list only, preserving A/B/C/D options and existing answers (keyed by q.id)
     state.shuffleMode = mode;
-    state.questions = shuffleArray(targetPool);
+    state.questions = shuffleArray(combined);
     state.currentIndex = 0;
     if (mode === 'in-set') {
-      showToast('Phần 1: Đã trộn ' + targetPool.length + ' câu trong đề (giữ nguyên ABCD).');
+      showToast('Phần 1: Đã trộn ' + baseList.length + ' câu trong "' + targetTopic + '" (giữ nguyên ABCD).');
+    } else if (swapResult.replacedCount > 0) {
+      showToast('Phần 2: Đã thay ' + swapResult.replacedCount + ' câu trong "' + targetTopic + '" bằng câu từ đề khác (giữ nguyên ' + combined.length + ' câu, ABCD).');
     } else {
-      var extraCount = getOtherSetsCount();
-      if (extraCount > 0) {
-        showToast('Phần 2: Đã trộn đề này + ' + extraCount + ' câu từ đề khác (tổng ' + targetPool.length + ' câu).');
-      } else {
-        showToast('Phần 2: Đã trộn toàn bộ ' + targetPool.length + ' câu từ tất cả các đề.');
-      }
+      showToast('Phần 2: Không có đề khác cùng dạng câu hỏi — đã trộn ' + baseList.length + ' câu trong "' + targetTopic + '".');
     }
     render();
   }
@@ -868,19 +978,22 @@
       ? '<button type="button" class="btn btn-accent" id="btn-check-q">Kiểm tra đáp án</button>'
       : '';
 
-    var inSetPoolCount = getFilteredQuizPool().length;
-    var crossSetPoolCount = getCrossSetQuizPool().length;
-    var otherSetsCount = getOtherSetsCount();
+    var targetTopic = resolveSingleSetTopic(getTypeFilteredPool());
+    var inSetPoolCount = targetTopic ? getTopicSetPool(targetTopic).length : getFilteredQuizPool().length;
+    var estimatedSwapCount = targetTopic ? getCrossSetExtraCount(targetTopic, inSetPoolCount) : 0;
+    var activeSwapCount = (state.shuffleMode === 'cross-set' && targetTopic)
+      ? state.questions.filter(function (item) { return (item.topic || 'Chung') !== targetTopic; }).length
+      : estimatedSwapCount;
     var canShuffleInSet = inSetPoolCount > 1;
-    var canShuffleCrossSet = topics.length > 1 && crossSetPoolCount > 1;
-    var crossLabel = otherSetsCount > 0 ? '+ Đề khác (' + otherSetsCount + ')' : '+ Đề khác';
+    var canShuffleCrossSet = estimatedSwapCount > 0 && inSetPoolCount > 1;
+    var crossLabel = activeSwapCount > 0 ? 'Đổi ' + activeSwapCount + ' câu' : 'Đổi câu';
 
     var shuffleControlsHtml =
       '<div class="shuffle-group" role="group" aria-label="Chế độ trộn câu hỏi">' +
       '  <span class="shuffle-label" title="Trộn câu hỏi (giữ nguyên đáp án A, B, C, D)">' + ICONS.shuffle + '<span>Trộn:</span></span>' +
       '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'off' ? ' is-active' : '') + '" data-shuffle="off" aria-pressed="' + (state.shuffleMode === 'off' ? 'true' : 'false') + '" title="Giữ nguyên thứ tự câu hỏi gốc">Tắt</button>' +
-      '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'in-set' ? ' is-active' : '') + '" data-shuffle="in-set" aria-pressed="' + (state.shuffleMode === 'in-set' ? 'true' : 'false') + '"' + (!canShuffleInSet ? ' disabled' : '') + ' title="Phần 1: Trộn thứ tự các câu trong đề đang chọn (giữ nguyên ABCD)">Trong đề</button>' +
-      '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'cross-set' ? ' is-active' : '') + '" data-shuffle="cross-set" aria-pressed="' + (state.shuffleMode === 'cross-set' ? 'true' : 'false') + '"' + (!canShuffleCrossSet ? ' disabled' : '') + ' title="Phần 2: Trộn đề đang chọn kèm thêm các câu từ những đề khác (giữ nguyên ABCD)">' + escapeHtml(crossLabel) + '</button>' +
+      '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'in-set' ? ' is-active' : '') + '" data-shuffle="in-set" aria-pressed="' + (state.shuffleMode === 'in-set' ? 'true' : 'false') + '"' + (!canShuffleInSet ? ' disabled' : '') + ' title="Phần 1: Trộn thứ tự các câu trong 1 đề (giữ nguyên ABCD)">Trong đề</button>' +
+      '  <button type="button" class="shuffle-opt' + (state.shuffleMode === 'cross-set' ? ' is-active' : '') + '" data-shuffle="cross-set" aria-pressed="' + (state.shuffleMode === 'cross-set' ? 'true' : 'false') + '"' + (!canShuffleCrossSet ? ' disabled' : '') + ' title="Phần 2: Thay ngẫu nhiên vài câu trong đề bằng câu từ đề khác (giữ nguyên số câu và ABCD)">' + escapeHtml(crossLabel) + '</button>' +
       '</div>';
 
     appEl.innerHTML =
@@ -1376,7 +1489,7 @@
   appEl.addEventListener('change', function (e) {
     if (e.target.id === 'quiz-topic-select') {
       state.quizTopicFilter = e.target.value;
-      if (state.shuffleMode === 'cross-set' && e.target.value !== 'all') {
+      if (e.target.value === 'all') {
         state.shuffleMode = 'off';
       }
       rebuildQuizQuestions();
