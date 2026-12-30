@@ -1,21 +1,373 @@
 /**
  * Bài tập môn VẬT LÍ (TLT12)
- *
- * Mỗi chủ đề là một ngăn chứa riêng: đặt tên ngăn bằng thuộc tính topic.
- * Các câu hỏi cùng topic sẽ tự được gom vào cùng một chủ đề trong giao diện.
- * Không tạo object lồng nhau; hệ thống đọc danh sách câu hỏi dạng mảng.
- *
- * Ví dụ thêm câu hỏi:
- * {
- *   id: 'li-chuong1-1',
- *   type: 'mcq', // 'mcq' | 'tf' | 'short'
- *   topic: 'Chương 1 — Tên chủ đề',
- *   question: 'Nội dung câu hỏi...',
- *   options: ['A', 'B', 'C', 'D'],
- *   answer: 0,
- * }
+ * Nguồn: Kiểm tra cuối kì I lớp 12 GDTHPT năm học 2025 – 2026 — Sở GD&ĐT TP. Cần Thơ — Mã đề 2201
+ * Tổng cộng: 28 câu:
+ *   - 'Đề CK1 - Mã đề 2201': 28 câu (18 câu 4 lựa chọn, 4 câu Đúng/Sai, 6 câu Trả lời ngắn)
+ * Cho biết: T(K) = t(°C) + 273.
  */
 window.TLT12_EXERCISES.li = [
-  // Ngăn chứa chủ đề 1: thêm câu hỏi với topic: 'Tên chủ đề'
-  // Ngăn chứa chủ đề 2: thêm câu hỏi với topic: 'Tên chủ đề'
+  /* ========================================================================
+     PHẦN I: TRẮC NGHIỆM 4 LỰA CHỌN (18 câu)
+     ======================================================================== */
+  {
+    id: 'li-ck1-2201-mcq-1',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Hóa hơi và ngưng tụ là các hình thức chuyển thể giữa',
+    options: [
+      'chất lỏng và chất khí.',
+      'chất lỏng và chất rắn.',
+      'chất khí và chất rắn.',
+      'chất rắn, chất lỏng và chất khí.',
+    ],
+    answer: 0,
+    explanation: 'Hóa hơi là sự chuyển từ thể lỏng sang thể khí; ngưng tụ là sự chuyển ngược lại từ thể khí sang thể lỏng.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-2',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Nội năng của một vật phụ thuộc vào',
+    options: [
+      'khối lượng và thể tích của vật.',
+      'khối lượng và tốc độ của vật.',
+      'nhiệt độ và thể tích của vật.',
+      'nhiệt độ và khối lượng của vật.',
+    ],
+    answer: 2,
+    explanation: 'Nội năng của một vật là tổng động năng và thế năng của các phân tử cấu tạo nên vật nên phụ thuộc vào nhiệt độ và thể tích của vật.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-3',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một vật rắn đồng chất có khối lượng $m$ và nhiệt nóng chảy riêng $\\lambda$. Từ lúc bắt đầu nóng chảy, nhiệt lượng cần cung cấp để vật rắn nóng chảy hoàn toàn được xác định bằng biểu thức',
+    options: [
+      '$Q = \\dfrac{m}{\\lambda}$',
+      '$Q = \\dfrac{\\lambda}{m}$',
+      '$Q = \\lambda \\cdot m^2$',
+      '$Q = \\lambda \\cdot m$',
+    ],
+    answer: 3,
+    explanation: 'Nhiệt lượng cần cung cấp để vật rắn có khối lượng $m$ nóng chảy hoàn toàn ở nhiệt độ nóng chảy là $Q = \\lambda \\cdot m$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-4',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Hệ thức nào sau đây phù hợp với quá trình làm lạnh một khối khí và giữ nguyên thể tích?',
+    options: [
+      '$\\Delta U = Q$ với $Q > 0$.',
+      '$\\Delta U = A$ với $A > 0$.',
+      '$\\Delta U = Q$ với $Q < 0$.',
+      '$\\Delta U = A$ với $A < 0$.',
+    ],
+    answer: 2,
+    explanation: 'Quá trình giữ nguyên thể tích (đẳng tích) nên khí không thực hiện hay nhận công ($A = 0$). Làm lạnh khối khí nghĩa là khí truyền nhiệt lượng ra ngoài nên $Q < 0$. Theo định luật I nhiệt động lực học: $\\Delta U = Q$ với $Q < 0$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-5',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Nhiệt dung riêng của một chất là nhiệt lượng cần cung cấp',
+    options: [
+      'cho 1 kg chất đó để nhiệt độ sôi của nó tăng thêm 1 K.',
+      'cho chất đó để nhiệt độ của nó tăng thêm 1 K.',
+      'cho 1 kg chất đó để nhiệt độ của nó tăng thêm 1 K.',
+      'cho chất đó để nhiệt độ sôi của nó tăng thêm 1 K.',
+    ],
+    answer: 2,
+    explanation: 'Nhiệt dung riêng $c$ của một chất có giá trị bằng nhiệt lượng cần cung cấp cho $1\\,\\text{kg}$ chất đó để nhiệt độ của nó tăng thêm $1\\,\\text{K}$ (hoặc $1^\\circ\\text{C}$).',
+  },
+  {
+    id: 'li-ck1-2201-mcq-6',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Đối với một lượng khí xác định, khi áp suất của khí được giữ không đổi thì',
+    options: [
+      'áp suất tỉ lệ thuận với nhiệt độ.',
+      'áp suất tỉ lệ nghịch với nhiệt độ.',
+      'thể tích tỉ lệ nghịch với nhiệt độ tuyệt đối.',
+      'thể tích tỉ lệ thuận với nhiệt độ tuyệt đối.',
+    ],
+    answer: 3,
+    explanation: 'Theo định luật Charles, trong quá trình đẳng áp của một lượng khí xác định, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối ($\\dfrac{V}{T} = \\text{hằng số}$).',
+  },
+  {
+    id: 'li-ck1-2201-mcq-7',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Trong hệ toạ độ $(V - T)$, đường đẳng áp là',
+    options: [
+      'đường hypebol.',
+      'đường thẳng kéo dài qua gốc tọa độ.',
+      'đường thẳng song song với trục OV.',
+      'đường thẳng song song với trục OT.',
+    ],
+    answer: 1,
+    explanation: 'Vì $V = \\text{const} \\cdot T$ (với $T$ tính theo Kelvin), nên trong hệ toạ độ $(V - T)$ đường đẳng áp là đường thẳng có đường kéo dài đi qua gốc tọa độ.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-8',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một vật được làm lạnh từ $20^\\circ\\text{C}$ xuống $10^\\circ\\text{C}$. Quá trình làm lạnh đó, nhiệt độ của vật trong thang Kelvin đã giảm',
+    options: [
+      '$10\\,\\text{K}$.',
+      '$293\\,\\text{K}$.',
+      '$30\\,\\text{K}$.',
+      '$283\\,\\text{K}$.',
+    ],
+    answer: 0,
+    explanation: 'Mỗi độ chia trên thang Celsius bằng đúng một độ chia trên thang Kelvin nên $\\Delta T = \\Delta t = 20 - 10 = 10\\,\\text{K}$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-9',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Trong quá trình biến đổi trạng thái của một lượng khí xác định, gọi $V_1$ và $T_1$ là thể tích và nhiệt độ tuyệt đối của khối khí lúc đầu, $V_2$ và $T_2$ là thể tích và nhiệt độ tuyệt đối của khối khí lúc sau. Nếu áp suất được giữ không đổi thì',
+    options: [
+      '$\\dfrac{V_1}{T_1 + 273} = \\dfrac{V_2}{T_2 + 273}$',
+      '$\\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2}$',
+      '$\\dfrac{V_1}{T_1 - 273} = \\dfrac{V_2}{T_2 - 273}$',
+      '$\\dfrac{V_1}{T_2} = \\dfrac{V_2}{T_1}$',
+    ],
+    answer: 1,
+    explanation: 'Định luật Charles áp dụng cho nhiệt độ tuyệt đối $T_1, T_2$ (đơn vị Kelvin): $\\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2}$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-10',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Đối với một lượng khí xác định, khi nhiệt độ của khí tăng thì',
+    options: [
+      'tốc độ chuyển động của các phân tử khí tăng sau đó giảm.',
+      'tốc độ chuyển động của các phân tử khí không thay đổi.',
+      'tốc độ chuyển động của các phân tử khí giảm.',
+      'tốc độ chuyển động của các phân tử khí tăng.',
+    ],
+    answer: 3,
+    explanation: 'Nhiệt độ của khí càng cao thì động năng tịnh tiến trung bình và tốc độ chuyển động nhiệt của các phân tử khí càng lớn.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-11',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Nhiệt độ là đại lượng đặc trưng cho động năng tịnh tiến trung bình của phân tử. Động năng tịnh tiến trung bình của các phân tử cấu tạo nên vật càng lớn thì',
+    options: [
+      'thể tích của vật càng bé.',
+      'nhiệt độ của vật càng cao.',
+      'thể tích của vật càng lớn.',
+      'nhiệt độ của vật càng thấp.',
+    ],
+    answer: 1,
+    explanation: 'Theo công thức $\\overline{E}_đ = \\dfrac{3}{2} kT$, động năng tịnh tiến trung bình của phân tử càng lớn thì nhiệt độ $T$ của vật càng cao.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-12',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Công thức liên hệ giữa hằng số Boltzmann ($k$), số Avogadro ($N_A$) và hằng số khí lí tưởng ($R$) là',
+    options: [
+      '$k = \\dfrac{1}{R \\cdot N_A}$',
+      '$k = \\dfrac{N_A}{R}$',
+      '$k = \\dfrac{R}{N_A}$',
+      '$k = R \\cdot N_A$.',
+    ],
+    answer: 2,
+    explanation: 'Mối liên hệ giữa ba hằng số vật lí là $k = \\dfrac{R}{N_A} \\approx 1{,}38 \\cdot 10^{-23}\\,\\text{J/K}$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-13',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một xilanh kín chứa khí lí tưởng, ở trạng thái ban đầu khí có nhiệt độ $300\\,\\text{K}$, áp suất $1{,}2 \\cdot 10^5\\,\\text{Pa}$ và thể tích $0{,}48\\,\\text{lít}$. Khí được nén đến khi thể tích còn $0{,}06\\,\\text{lít}$ và nhiệt độ khi đó là $600\\,\\text{K}$. Áp suất của khí sau khi nén là',
+    options: [
+      '$19{,}2 \\cdot 10^5\\,\\text{Pa}$.',
+      '$0{,}7 \\cdot 10^5\\,\\text{Pa}$.',
+      '$13{,}5 \\cdot 10^5\\,\\text{Pa}$.',
+      '$6{,}5 \\cdot 10^5\\,\\text{Pa}$.',
+    ],
+    answer: 0,
+    explanation: 'Áp dụng phương trình trạng thái của khí lí tưởng: $\\dfrac{p_1 V_1}{T_1} = \\dfrac{p_2 V_2}{T_2} \\Rightarrow p_2 = \\dfrac{1{,}2 \\cdot 10^5 \\cdot 0{,}48 \\cdot 600}{300 \\cdot 0{,}06} = 19{,}2 \\cdot 10^5\\,\\text{Pa}$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-14',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một bình kín có thể tích $4\\,\\text{lít}$ chứa khí lí tưởng, áp suất và nhiệt độ của khí trong bình là $1{,}5 \\cdot 10^5\\,\\text{Pa}$ và $27^\\circ\\text{C}$. Biết hằng số khí lí tưởng $R = 8{,}31\\,\\text{J/(mol}\\cdot\\text{K)}$. Số mol khí trong bình là',
+    options: [
+      '$2{,}67\\,\\text{mol}$.',
+      '$2{,}41\\,\\text{mol}$.',
+      '$0{,}27\\,\\text{mol}$.',
+      '$0{,}24\\,\\text{mol}$.',
+    ],
+    answer: 3,
+    explanation: 'Đổi đơn vị: $V = 4\\,\\text{lít} = 4 \\cdot 10^{-3}\\,\\text{m}^3$, $T = 27 + 273 = 300\\,\\text{K}$. Từ $pV = nRT \\Rightarrow n = \\dfrac{1{,}5 \\cdot 10^5 \\cdot 4 \\cdot 10^{-3}}{8{,}31 \\cdot 300} = \\dfrac{600}{2493} \\approx 0{,}24\\,\\text{mol}$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-15',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Theo thang nhiệt độ Celsius, từ nhiệt độ đóng băng đến nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn được chia thành',
+    options: [
+      '100 phần bằng nhau, mỗi phần là $1^\\circ\\text{C}$.',
+      '10 phần bằng nhau, mỗi phần là $2^\\circ\\text{C}$.',
+      '10 phần bằng nhau, mỗi phần là $1^\\circ\\text{C}$.',
+      '100 phần bằng nhau, mỗi phần là $2^\\circ\\text{C}$.',
+    ],
+    answer: 0,
+    explanation: 'Trong thang Celsius, mốc $0^\\circ\\text{C}$ là nhiệt độ đóng băng và mốc $100^\\circ\\text{C}$ là nhiệt độ sôi của nước tinh khiết ở áp suất tiêu chuẩn; khoảng giữa được chia thành 100 phần bằng nhau, mỗi phần là $1^\\circ\\text{C}$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-16',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Chuyển động Brown chứng tỏ rằng',
+    options: [
+      'chất khí được cấu tạo từ các phân tử chuyển động hỗn loạn không ngừng. Nhiệt độ càng cao các phân tử chuyển động càng nhanh.',
+      'chất khí được cấu tạo từ các phân tử chuyển động thẳng đều theo một hướng. Chuyển động càng nhanh thì nhiệt độ khí càng cao.',
+      'chất khí được cấu tạo từ các phân tử chuyển động do trọng lực tác dụng lên các phân tử. Nhiệt độ càng cao chuyển động càng nhanh.',
+      'chất khí được cấu tạo từ các phân tử chuyển động hỗn loạn không ngừng. Nhiệt độ không ảnh hưởng đến chuyển động của các phân tử.',
+    ],
+    answer: 0,
+    explanation: 'Chuyển động Brown là bằng chứng thực nghiệm chứng tỏ các phân tử khí (hoặc lỏng) chuyển động hỗn loạn không ngừng, và nhiệt độ càng cao thì các phân tử chuyển động càng nhanh.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-17',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một vật đồng chất có khối lượng $0{,}5\\,\\text{kg}$ và nhiệt dung riêng là $440\\,\\text{J/(kg}\\cdot\\text{K)}$. Nhiệt độ ban đầu của vật là $20^\\circ\\text{C}$. Để nhiệt độ của vật tăng đến $60^\\circ\\text{C}$ thì cần cung cấp cho vật một nhiệt lượng là',
+    options: [
+      '$8{,}8\\,\\text{kJ}$.',
+      '$17{,}6\\,\\text{kJ}$.',
+      '$13{,}2\\,\\text{kJ}$.',
+      '$4{,}4\\,\\text{kJ}$.',
+    ],
+    answer: 0,
+    explanation: 'Ta có $Q = m c \\Delta t = 0{,}5 \\cdot 440 \\cdot (60 - 20) = 8800\\,\\text{J} = 8{,}8\\,\\text{kJ}$.',
+  },
+  {
+    id: 'li-ck1-2201-mcq-18',
+    type: 'mcq',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Theo mô hình động học phân tử thì',
+    options: [
+      'các phân tử luôn chuyển động không ngừng.',
+      'giữa các phân tử chỉ có lực hút mà không có lực đẩy.',
+      'giữa các phân tử không có khoảng cách.',
+      'giữa các phân tử chỉ có lực đẩy mà không có lực hút.',
+    ],
+    answer: 0,
+    explanation: 'Theo mô hình động học phân tử: các chất được cấu tạo từ các phân tử, giữa chúng có khoảng cách, các phân tử chuyển động hỗn loạn không ngừng và giữa chúng đồng thời có cả lực hút và lực đẩy.',
+  },
+
+  /* ========================================================================
+     PHẦN II: CÂU TRẮC NGHIỆM ĐÚNG / SAI (4 câu)
+     ======================================================================== */
+  {
+    id: 'li-ck1-2201-tf-1',
+    type: 'tf',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Cung cấp nhiệt lượng $Q = 1{,}5\\,\\text{J}$ cho một khối khí trong một xilanh đặt nằm ngang. Chất khí nở ra đẩy pit-tông dịch chuyển một đoạn $5\\,\\text{cm}$. Biết lực ma sát giữa pit-tông và xilanh có độ lớn $20\\,\\text{N}$ và coi pit-tông chuyển động thẳng đều.',
+    statements: [
+      { text: 'Vì khí thực hiện công nên $A < 0$.', answer: true },
+      { text: 'Độ biến thiên nội năng của khí ($\\Delta U$) được xác định theo công thức $\\Delta U = A + Q$ với $A$ là công mà khí thực hiện.', answer: false },
+      { text: 'Độ lớn của công mà khí thực hiện là $1\\,\\text{J}$.', answer: true },
+      { text: 'Nội năng của khí giảm $0{,}5\\,\\text{J}$.', answer: false },
+    ],
+    explanation: 'a) Đúng: theo quy ước dấu của hệ thức $\\Delta U = A + Q$, khi khí sinh công thì $A < 0$.\nb) Sai: trong $\\Delta U = A + Q$, $A$ là công mà khối khí nhận được (nếu gọi $A$ là công khí thực hiện thì $\\Delta U = Q - A$).\nc) Đúng: pit-tông chuyển động thẳng đều nên $F = F_{\\text{ms}} = 20\\,\\text{N}$, suy ra $|A| = F \\cdot s = 20 \\cdot 0{,}05 = 1\\,\\text{J}$.\nd) Sai: $\\Delta U = Q + A = 1{,}5 + (-1) = +0{,}5\\,\\text{J} > 0$ nên nội năng của khí tăng $0{,}5\\,\\text{J}$.',
+  },
+  {
+    id: 'li-ck1-2201-tf-2',
+    type: 'tf',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Nung nóng một vật rắn từ nhiệt độ $0^\\circ\\text{C}$. Đồ thị bên dưới biểu diễn sự thay đổi nhiệt độ của vật theo nhiệt lượng mà vật nhận được. Biết nhiệt dung riêng của chất làm vật ở thể rắn là $200\\,\\text{J/(kg}\\cdot\\text{K)}$.',
+    image: 'data/bai-tap/assets/li-ck1-2201-do-thi.png',
+    statements: [
+      { text: 'Vật rắn nóng chảy ở nhiệt độ $180^\\circ\\text{C}$.', answer: true },
+      { text: 'Nhiệt lượng cần cung cấp để vật nóng chảy hoàn toàn là $800\\,\\text{J}$.', answer: false },
+      { text: 'Vật rắn có khối lượng là $18\\,\\text{g}$.', answer: false },
+      { text: 'Chất làm vật có nhiệt nóng chảy riêng là $5 \\cdot 10^4\\,\\text{J/kg}$.', answer: false },
+    ],
+    explanation: 'Đọc các mốc trên đồ thị (mỗi ô ngang $= 500\\,\\text{J}$, các điểm chấm lần lượt ở $0\\,\\text{J}$, $800\\,\\text{J}$, $1800\\,\\text{J}$, $2400\\,\\text{J}$):\na) Đúng: đoạn nằm ngang ứng với quá trình nóng chảy ở $180^\\circ\\text{C}$.\nb) Sai: nhiệt lượng để vật nóng chảy hoàn toàn là $Q_{\\text{nc}} = 1800 - 800 = 1000\\,\\text{J}$ ($800\\,\\text{J}$ chỉ là nhiệt lượng làm nóng vật rắn từ $0^\\circ\\text{C}$ lên $180^\\circ\\text{C}$).\nc) Sai: $Q_1 = m c \\Delta t \\Rightarrow m = \\dfrac{800}{200 \\cdot (180 - 0)} = \\dfrac{1}{45}\\,\\text{kg} \\approx 22{,}2\\,\\text{g} \\ne 18\\,\\text{g}$.\nd) Sai: $\\lambda = \\dfrac{Q_{\\text{nc}}}{m} = \\dfrac{1000}{1/45} = 45\\,000\\,\\text{J/kg} = 4{,}5 \\cdot 10^4\\,\\text{J/kg} \\ne 5 \\cdot 10^4\\,\\text{J/kg}$.',
+  },
+  {
+    id: 'li-ck1-2201-tf-3',
+    type: 'tf',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một bình kín chứa $500\\,\\text{g}$ khí helium ở áp suất $5 \\cdot 10^5\\,\\text{Pa}$ và nhiệt độ $27^\\circ\\text{C}$. Biết khối lượng mol của nguyên tử helium là $2\\,\\text{g/mol}$, hằng số khí lí tưởng $R = 8{,}31\\,\\text{J/(mol}\\cdot\\text{K)}$ và xem khí helium là khí lí tưởng.',
+    statements: [
+      { text: 'Số mol khí helium có trong bình là $250\\,\\text{mol}$.', answer: true },
+      { text: 'Các thông số trạng thái của khối khí liên hệ nhau qua phương trình $pV = nRT$.', answer: true },
+      { text: 'Thể tích của bình kín là $623{,}25\\,\\text{lít}$.', answer: false },
+      { text: 'Khi van của bình được mở ra, $200\\,\\text{g}$ khí helium bị thoát ra ngoài. Áp suất trong bình giảm xuống còn $2 \\cdot 10^5\\,\\text{Pa}$. Khi đó nhiệt độ của khí trong bình là $200^\\circ\\text{C}$.', answer: false },
+    ],
+    explanation: 'Tính theo số liệu đề bài cho ($M = 2\\,\\text{g/mol}$, $T_1 = 27 + 273 = 300\\,\\text{K}$):\na) Đúng: $n_1 = \\dfrac{m_1}{M} = \\dfrac{500}{2} = 250\\,\\text{mol}$.\nb) Đúng: phương trình Clapeyron của khí lí tưởng là $pV = nRT$.\nc) Sai: $V = \\dfrac{n_1 R T_1}{p_1} = \\dfrac{250 \\cdot 8{,}31 \\cdot 300}{5 \\cdot 10^5} = 1{,}2465\\,\\text{m}^3 = 1246{,}5\\,\\text{lít} \\ne 623{,}25\\,\\text{lít}$.\nd) Sai: sau khi thoát $200\\,\\text{g}$, còn lại $m_2 = 300\\,\\text{g} \\Rightarrow n_2 = 150\\,\\text{mol}$. Do bình kín nên $V$ không đổi: $T_2 = T_1 \\cdot \\dfrac{p_2 n_1}{p_1 n_2} = 300 \\cdot \\dfrac{2 \\cdot 10^5 \\cdot 250}{5 \\cdot 10^5 \\cdot 150} = 200\\,\\text{K} \\Rightarrow t_2 = 200 - 273 = -73^\\circ\\text{C} \\ne 200^\\circ\\text{C}$.',
+  },
+  {
+    id: 'li-ck1-2201-tf-4',
+    type: 'tf',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một bình chứa khí nitrogen ở nhiệt độ $0^\\circ\\text{C}$, áp suất khí trong bình là $2 \\cdot 10^5\\,\\text{Pa}$. Biết hằng số Boltzmann $k = 1{,}38 \\cdot 10^{-23}\\,\\text{J/K}$ và xem khí nitrogen là khí lí tưởng.',
+    statements: [
+      { text: 'Áp suất khí trong bình được xác định bằng biểu thức $p = \\dfrac{2}{3} kT$.', answer: false },
+      { text: 'Áp suất khí tác dụng lên thành bình phụ thuộc vào động năng tịnh tiến trung bình của phân tử.', answer: true },
+      { text: 'Khi nhiệt độ tuyệt đối tăng lên 2 lần thì động năng tịnh tiến trung bình của phân tử tăng lên 4 lần.', answer: false },
+      { text: 'Động năng tịnh tiến trung bình của phân tử khí nitrogen là $6{,}21 \\cdot 10^{-21}\\,\\text{J}$.', answer: false },
+    ],
+    explanation: 'a) Sai: công thức đúng là $p = \\dfrac{2}{3} \\mu \\overline{E}_đ = \\mu k T$ (thiếu mật độ phân tử $\\mu = \\dfrac{N}{V}$).\nb) Đúng: theo $p = \\dfrac{2}{3} \\mu \\overline{E}_đ$, áp suất tỉ lệ với động năng tịnh tiến trung bình của phân tử.\nc) Sai: $\\overline{E}_đ = \\dfrac{3}{2} kT$ tỉ lệ thuận với $T$ nên khi $T$ tăng 2 lần thì $\\overline{E}_đ$ chỉ tăng 2 lần.\nd) Sai: ở $0^\\circ\\text{C}$ ($T = 273\\,\\text{K}$), $\\overline{E}_đ = \\dfrac{3}{2} \\cdot 1{,}38 \\cdot 10^{-23} \\cdot 273 \\approx 5{,}65 \\cdot 10^{-21}\\,\\text{J} \\ne 6{,}21 \\cdot 10^{-21}\\,\\text{J}$.',
+  },
+
+  /* ========================================================================
+     PHẦN III: TRẢ LỜI NGẮN (6 câu)
+     ======================================================================== */
+  {
+    id: 'li-ck1-2201-short-1',
+    type: 'short',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Để bơm khí vào một chiếc lốp xe máy, người ta dùng một tay bơm có dung tích mỗi lần bơm là $0{,}4\\,\\text{lít}$. Biết áp suất khí quyển là $1\\,\\text{atm}$. Sau 31 lần bơm thì áp suất trong lốp đạt giá trị là $2\\,\\text{atm}$. Xem như ban đầu trong lốp xe không chứa khí, không khí được xem là khí lí tưởng, nhiệt độ khí được giữ không đổi trong toàn bộ quá trình bơm. Thể tích của lốp xe sau khi bơm là bao nhiêu lít?',
+    answer: '6.2',
+    explanation: 'Tổng thể tích không khí ở áp suất $p_1 = 1\\,\\text{atm}$ được bơm vào lốp là $V_1 = 31 \\cdot 0{,}4 = 12{,}4\\,\\text{lít}$. Do nhiệt độ không đổi, áp dụng định luật Boyle: $p_1 V_1 = p_2 V_2 \\Rightarrow V_2 = \\dfrac{1 \\cdot 12{,}4}{2} = 6{,}2\\,\\text{lít}$.',
+  },
+  {
+    id: 'li-ck1-2201-short-2',
+    type: 'short',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Trong một xilanh hình trụ có pit-tông di chuyển được, khi nhận nhiệt lượng thì khí trong xilanh dãn nở và thực hiện công có độ lớn $2{,}1\\,\\text{kJ}$ để đẩy pit-tông dịch chuyển. Biết nội năng của khí tăng $1{,}1\\,\\text{kJ}$. Nhiệt lượng đã cung cấp cho khối khí là bao nhiêu kilôjun (kJ)?',
+    answer: '3.2',
+    explanation: 'Khí thực hiện công nên $A = -2{,}1\\,\\text{kJ}$, nội năng tăng nên $\\Delta U = +1{,}1\\,\\text{kJ}$. Áp dụng định luật I nhiệt động lực học: $\\Delta U = A + Q \\Rightarrow Q = \\Delta U - A = 1{,}1 - (-2{,}1) = 3{,}2\\,\\text{kJ}$.',
+  },
+  {
+    id: 'li-ck1-2201-short-3',
+    type: 'short',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một ấm điện có công suất $1800\\,\\text{W}$ được dùng để đun sôi nước. Biết nhiệt hoá hơi riêng của nước là $2{,}3 \\cdot 10^6\\,\\text{J/kg}$. Giả sử không có mất mát năng lượng nhiệt và toàn bộ điện năng tiêu thụ được chuyển hóa thành nhiệt lượng thì sau $10\\,\\text{phút}$ kể từ lúc nước sôi, có bao nhiêu gam hơi nước được tạo thành (làm tròn kết quả đến chữ số hàng đơn vị)?',
+    answer: '470',
+    explanation: 'Thời gian $t = 10\\,\\text{phút} = 600\\,\\text{s}$. Nhiệt lượng ấm cung cấp: $Q = P \\cdot t = 1800 \\cdot 600 = 1\\,080\\,000\\,\\text{J}$. Khối lượng nước hoá hơi: $m = \\dfrac{Q}{L} = \\dfrac{1\\,080\\,000}{2{,}3 \\cdot 10^6} \\approx 0{,}4696\\,\\text{kg} \\approx 469{,}6\\,\\text{g} \\approx 470\\,\\text{g}$.',
+  },
+  {
+    id: 'li-ck1-2201-short-4',
+    type: 'short',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một mẫu khí neon được chứa trong một xilanh ở $27^\\circ\\text{C}$. Biết hằng số Boltzmann $k = 1{,}38 \\cdot 10^{-23}\\,\\text{J/K}$. Động năng tịnh tiến trung bình của các nguyên tử neon ở nhiệt độ nói trên là $x \\cdot 10^{-21}\\,\\text{J}$. Tính giá trị của $x$.',
+    answer: '6.21',
+    explanation: 'Đổi nhiệt độ: $T = 27 + 273 = 300\\,\\text{K}$. Động năng tịnh tiến trung bình: $\\overline{E}_đ = \\dfrac{3}{2} kT = \\dfrac{3}{2} \\cdot 1{,}38 \\cdot 10^{-23} \\cdot 300 = 6{,}21 \\cdot 10^{-21}\\,\\text{J} \\Rightarrow x = 6{,}21$.',
+  },
+  {
+    id: 'li-ck1-2201-short-5',
+    type: 'short',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một tấm kim loại có khối lượng $2\\,\\text{kg}$, khi nhận nhiệt lượng $7600\\,\\text{J}$ thì nhiệt độ tăng thêm $10^\\circ\\text{C}$. Nhiệt dung riêng của kim loại trên là bao nhiêu $\\text{J/(kg}\\cdot\\text{K)}$?',
+    answer: '380',
+    explanation: 'Ta có $Q = m c \\Delta t \\Rightarrow c = \\dfrac{Q}{m \\Delta t} = \\dfrac{7600}{2 \\cdot 10} = 380\\,\\text{J/(kg}\\cdot\\text{K)}$.',
+  },
+  {
+    id: 'li-ck1-2201-short-6',
+    type: 'short',
+    topic: 'Đề CK1 - Mã đề 2201',
+    question: 'Một cái bơm chứa $1{,}2\\,\\text{lít}$ không khí (xem như khí lí tưởng) ở nhiệt độ $27^\\circ\\text{C}$ và áp suất $10^5\\,\\text{Pa}$. Khi tiến hành nén để thể tích của khí giảm còn $0{,}2\\,\\text{lít}$. Nhiệt độ của khí trong bơm sau khi nén là $32^\\circ\\text{C}$. Áp suất khí trong bơm là bao nhiêu kilôpascal (kPa)?',
+    answer: '610',
+    explanation: 'Đổi đơn vị: $p_1 = 10^5\\,\\text{Pa} = 100\\,\\text{kPa}$, $T_1 = 27 + 273 = 300\\,\\text{K}$, $T_2 = 32 + 273 = 305\\,\\text{K}$. Áp dụng phương trình trạng thái: $\\dfrac{p_1 V_1}{T_1} = \\dfrac{p_2 V_2}{T_2} \\Rightarrow p_2 = \\dfrac{100 \\cdot 1{,}2 \\cdot 305}{300 \\cdot 0{,}2} = 610\\,\\text{kPa}$.',
+  },
 ];
